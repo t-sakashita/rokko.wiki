@@ -1,0 +1,15 @@
+::
+
+  cmake_minimum_required(VERSION 2.8)
+  project(ELPA NONE)
+  enable_language(Fortran)
+  option(BUILD_SHARED_LIBS "Build shared libraries" ON)
+  find_package(MPI)
+  set(SOURCES src/elpa1.f90 src/elpa2.f90 src/elpa2_kernels/elpa2_kernels_complex.f90  src/elpa2_kernels/elpa2_kernels_real.f90 src/elpa_qr/elpa_pdgeqrf.f90 src/elpa_qr/elpa_pdlarfb.f90 src/elpa_qr/elpa_qrkernels.f90 src/elpa_qr/tum_utils.f90)
+  add_library(libelpa ${SOURCES})
+  target_link_libraries(libelpa ${SCALAPACK_LIB})
+  set(TARGETS read_real read_real_gen test_complex test_complex2 test_complex_gen test_real test_real2 test_real_gen)
+  foreach(t ${TARGETS})
+    add_executable(${t} test/${t}.f90 test/read_test_parameters.f90)
+    target_link_libraries(${t} libelpa)
+  endforeach(t ${TARGETS})
