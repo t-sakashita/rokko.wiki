@@ -7,6 +7,11 @@
      `make F90='openmpif90 -O3 -g' LIBS='-lscalapack -framework veclib' F90OPT='$(F90)'`
 
 * beta version
+ * MacOSX
+
+            make F90='openmpif90 -O3 -g' \
+            F90OPT='$(F90)' CCOPT='$(CC) -funsafe-loop-optimizations -funsafe-math-optimizations -ftree-vect-loop-version -ftree-vectorize' \
+            LIBS='-lscalapack -lstdc++ -framework vecLib '
 
 * development version
  * MacOSX
