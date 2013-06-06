@@ -13,3 +13,7 @@
 * MacOSX
 
 `make CC="gcc-mp-4.7 -O3" CCOPT="gcc-mp-4.7 -O3" F90="openmpif90 -O3 -ffree-line-length-none" F90OPT="openmpif90 -O3 -ffree-line-length-none" LIBS="-L$HOME/opt/rokko/lib -lscalapack -framework vecLib"`
+
+* Using CMakeLists.txt
+
+`cmake -DCMAKE_C_COMPILER=openmpicc -DCMAKE_Fortran_COMPILER=openmpif90 -DSCALAPACK_LIB="-L$HOME/opt/rokko/lib -lscalapack -Wl,-framework -Wl,vecLib" ~/elpa_lib/ELPA_2011.12`
