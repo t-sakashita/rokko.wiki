@@ -1,8 +1,8 @@
-::
+ToDo: support for AVX ::
 
   cmake_minimum_required(VERSION 2.8)
   project(ELPA NONE)
-  enable_language(C Fortran)
+  enable_language(Fortran)
   option(BUILD_SHARED_LIBS "Build shared libraries" ON)
   find_package(MPI)
   set(SOURCES src/elpa1.f90 src/elpa2.f90 src/elpa2_kernels/elpa2_kernels_complex.f90 src/elpa2_kernels/elpa2_kernels_real.f90)
