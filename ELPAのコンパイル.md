@@ -5,7 +5,7 @@
 
 * gfortran on MacOSX
 
-`make F90='openmpif90 -O3 -g' LIBS='-lscalapack -llapack -lblas' F90OPT=$F90`
+`make F90='openmpif90 -O3 -g' LIBS='-lscalapack -llapack -framework veclib' F90OPT='$(F90)'`
 
 * beta version
 
