@@ -17,8 +17,8 @@
 * beta version
  * MacOSX
 
-            make F90='openmpif90 -O3 -g' \
-            F90OPT='$(F90)' CCOPT='$(CC) -funsafe-loop-optimizations -funsafe-math-optimizations -ftree-vect-loop-version -ftree-vectorize' \
+            make F90='openmpif90 -O3 -g' F90OPT='$(F90)' CC='gcc -O3 -g' \
+            CCOPT='$(CC) -funsafe-loop-optimizations -funsafe-math-optimizations -ftree-vect-loop-version -ftree-vectorize' \
             LIBS='-lscalapack -lstdc++ -framework vecLib '
 
 * development version
