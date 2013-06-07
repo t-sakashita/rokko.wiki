@@ -8,12 +8,11 @@
  * MacOSX
 
      `make F90='mpif90 -O3 -g' LIBS='-lscalapack -framework veclib' F90OPT='$(F90)'`
-
-   * test passed
-     * openmpi (GCC 4.7.2)
-     * mpich (GCC 4.7.2)
-   * test failed
-     * openmpi (GCC 4.8.1)   :   Segmentation fault
+       * test passed
+         * openmpi (GCC 4.7.2)
+         * mpich (GCC 4.7.2)
+       * test failed
+         * openmpi (GCC 4.8.1) : Segmentation fault
 
 * beta version
  * MacOSX
