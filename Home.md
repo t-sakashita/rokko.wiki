@@ -1,4 +1,4 @@
 Welcome to the rokko wiki!
 
-* [Rokkoが利用するライブラリのインストールされているコンピュータとそのインストール場所](wiki/preinstall)
+* [Rokkoが利用するライブラリのインストールされているコンピュータとそのインストール場所](wiki/PreInstall)
 * [ELPAのコンパイル](wiki/ELPA%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%AB)
