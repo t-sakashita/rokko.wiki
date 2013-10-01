@@ -16,6 +16,9 @@
    * SLEPc 3.4.2 [2013/10/01]
    * Anasazi (Trilinos 11.4.1) [2013/10/01]
 * psi.issp.u-tokyo.ac.jp: /opt/nano/alps/rokko
+   * Elemental 0.8.0 [2013/10/01]
+   * Elpa 201305 [2013/10/01]
+   * EigenExa 1.3 [2013/10/01]
 * maki.issp.u-tokyo.ac.jp: /global/nano/alps/rokko
    * Elemental 0.8.0 [2013/09/21]
    * Elpa 201305 [2013/09/21]
@@ -26,4 +29,5 @@
 * kashiwa.issp.u-tokyo.ac.jp: /opt/nano/alps/rokko
    * Elemental 0.8.0 [2013/10/01]
    * Elpa 201305 [2013/10/01]
+   * EigenExa 1.3 [2013/10/01]
 * k.aics.riken.jp: /data/share002/rokko
