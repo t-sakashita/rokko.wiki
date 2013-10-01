@@ -31,8 +31,8 @@
    * SLEPc 3.4.2 [未]
    * Anasazi (Trilinos 11.4.1) [未]
 * k.aics.riken.jp: /data/share002/rokko
-   * Elemental 0.8.0 [未]
-   * Elpa 201305 [2013/09/21]
+   * Elemental 0.8.0 [2013/10/01]
+   * Elpa 201305 [2013/10/01]
    * EigenExa 1.3 [2013/10/01]
    * PETSc 3.4.2 [未]
    * SLEPc 3.4.2 [未]
