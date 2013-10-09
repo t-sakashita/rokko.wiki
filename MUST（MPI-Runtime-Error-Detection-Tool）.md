@@ -8,6 +8,7 @@
 
 ### GTIのインストール@phi
 以下を追加し、extern "C"を阻止しないと、コンパイルエラー
+
     #define _EXTERN_C_
 
     export GTI_HOME=$HOME/install
