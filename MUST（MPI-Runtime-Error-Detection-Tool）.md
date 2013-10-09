@@ -7,6 +7,9 @@
     make install
 
 ### GTIのインストール@phi
+
+    export PnMPI_HOME=$HOME/install
+
 以下を追加し、extern "C"を阻止しないと、コンパイルエラー
 
     #define _EXTERN_C_
