@@ -52,3 +52,5 @@ zsh: exit 2     make VERBOSE=1
 mpiccをmpicxxにして、この部分だけ手でコマンド実行
 
     [@no-MacBook-Air build_saka]$ cd /Users/sakashitatatsuya/Downloads/pnmpi/build_saka/modules/datatype && /opt/local/bin/mpicxx  -DDBGLEVEL=0 -Ddtprint_EXPORTS -g -fPIC -I/Users/sakashitatatsuya/Downloads/pnmpi/src -I/Users/sakashitatatsuya/Downloads/pnmpi/build_saka/src -I/opt/local/include/mpich-gcc48    -o CMakeFiles/dtprint.dir/dtprint.c.o   -c /Users/sakashitatatsuya/Downloads/pnmpi/modules/datatype/dtprint.c
+
+[@sakashita-no-MacBook-Air build_saka]$ cd /Users/sakashitatatsuya/Downloads/pnmpi/build_saka/modules/sample && /opt/local/bin/mpicxx  -DDBGLEVEL=0 -Dsample1_non_patched_EXPORTS -g -fPIC -I/Users/sakashitatatsuya/Downloads/pnmpi/src -I/Users/sakashitatatsuya/Downloads/pnmpi/build_saka/src -I/opt/local/include/mpich-gcc48    -o CMakeFiles/sample1-non-patched.dir/sample1.c.o   -c /Users/sakashitatatsuya/Downloads/pnmpi/modules/sample/sample1.c
