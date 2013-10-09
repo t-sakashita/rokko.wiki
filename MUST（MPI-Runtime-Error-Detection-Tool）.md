@@ -27,3 +27,4 @@
 
 
 ## インストール@MacBook
+CC=gcc CXX=g++ FC=gfortran cmake -D CMAKE_INSTALL_PREFIX=$HOME/install -D MPI_C_COMPILER=mpicc -D MPI_CXX_COMPILER=mpicxx -D MPI_Fortran_COMPILER=mpif90 -D CMAKE_BUILD_TYPE=Debug ..
