@@ -14,3 +14,5 @@ export GTI_HOME=$HOME/install
 CC=mpicc CXX=mpicxx FC=mpif90 cmake -D CMAKE_INSTALL_PREFIX=$HOME/install -D CMAKE_BUILD_TYPE=Release -DPnMPI_INSTALL_PREFIX=$HOME/install ..
 make
 make install
+
+export PATH=$PATH:$HOME/install
