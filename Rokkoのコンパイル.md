@@ -12,7 +12,6 @@
 rokkoのmiscディレクトリにあるpythonスクリプトcmake-configを以下のように実行する：
 
     ./cmake-config rokko ~/development/rokko
-
-cd rokko
-make
+    cd rokko
+    make
 
