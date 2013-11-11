@@ -1,4 +1,4 @@
-#build-rokko.conf
+###build-rokko.conf
     [option]
     SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
     ELEMENTAL_DIR: /opt/nano/rokko
@@ -11,7 +11,7 @@
 実行方法
 rokkoのmiscディレクトリにあるpythonスクリプトcmake-configを以下のように実行する：
 
-./cmake-config rokko ~/development/rokko
+    ./cmake-config rokko ~/development/rokko
 
 cd rokko
 make
