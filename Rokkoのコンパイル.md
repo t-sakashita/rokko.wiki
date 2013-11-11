@@ -1,4 +1,4 @@
-build-rokko.conf
+#build-rokko.conf
     [option]
     SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
     ELEMENTAL_DIR: /opt/nano/rokko
