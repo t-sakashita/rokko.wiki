@@ -6,8 +6,10 @@
 | Elemental | 0.8.0   | ○   | ○   |  ○  |   ○     |    ○ | ○       | ○    |
 | Elpa      | 201305  | ○   | ○   |  ○  |   ○     |    ○ | ○       | ○    |
 | EigenExa  | 1.3     | ○   | ○   |  ○  |   ○     |    ○ | ○       | ○    |
-| PETSc     | 3.4.2   | ○   | ○   |     |         |    ○ | ○       | ○    |
+| PETSc     | 3.4.2   |     | ○   |     |         |    ○ | ○       | ○    |
+| PETSc     | 3.4.3   | ○   |     |     |         |      |         |      |
 | SLEPc     | 3.4.2   | ○   | ○   |     |         |      |         | ○    |
+| SLEPc     | 3.4.3   |     |     |     |         |      |         |      |
 | Anasazi   | 11.4.2  | ○   | ○   |     |         |    ○ | ○       | ○    |
 
 * mac: Mac OS X (mac+gcc47+veclib+openmpi): /opt/rokko
