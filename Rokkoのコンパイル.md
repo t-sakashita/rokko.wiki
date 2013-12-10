@@ -1,3 +1,5 @@
+rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-configを用いる．
+
 ###build-rokko.conf
     [option]
     SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
@@ -14,4 +16,3 @@ rokkoのmiscディレクトリにあるpythonスクリプトcmake-configを以�
     ./cmake-config rokko ~/development/rokko
     cd rokko
     make
-
