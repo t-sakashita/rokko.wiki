@@ -1,5 +1,5 @@
 | ライブラリ | 関数・クラス名 | 固有値のみ | 入力行列 | 固有ベクトル | 作業領域 |
-|:---------|:------|:---------|:--------|:-------|
+|:---------|:------|:---------|:--------|:-------|:-------|
 | LAPACK | dsyev | 可 | 破壊 | 入力行列を上書き | 要 |
 | Eigen3 | SelfAdjointEigenSolver::SelfAdjointEigenSolver(…) | 可 | 非破壊 | SelfAdjointEigenSolver::eigenvectors() |
 | ScaLapack | pdsyev | 可 | 破壊 | 入力行列とは別の行列に格納 | 要 |
