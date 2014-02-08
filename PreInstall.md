@@ -12,7 +12,7 @@
 | SLEPc     | 3.4.3   | ○   |     |     |         |      |         |      |
 | Anasazi   | 11.4.2  | ○   | ○   |     |         |    ○ | ○       | ○    |
 
-* mac: Mac OS X (mac+gcc47+veclib+openmpi): /opt/rokko
+* mac: Mac OS X (mac+gcc48+veclib+openmpi): /opt/rokko
 * phi: phi.aics.riken.jp (intel+mkl): /opt/nano/rokko
 * psi: psi.issp.u-tokyo.ac.jp (intel_mkl): /opt/nano/alps/rokko
 * kashiwa: kashiwa.issp.u-tokyo.ac.jp (intel+mkl): /opt/nano/alps/rokko
