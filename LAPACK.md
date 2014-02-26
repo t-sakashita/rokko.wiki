@@ -9,9 +9,9 @@
 
 ## このライブラリを使用しているライブラリ、パッケージ
 
-* EigenExa, ELPA
-* ARPACK, BLOPEX, Elemental, ScaLAPACK, SLEPc
-* ALPS, SPINPACK
+* 固有値ソルバライブラリ: EigenExa, ELPA
+* 線形計算ライブラリ: ARPACK, BLOPEX, Elemental, ScaLAPACK, SLEPc
+* 厳密対角化パッケージ: ALPS, SPINPACK
 
 ## ホームページ
 
