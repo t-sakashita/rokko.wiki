@@ -23,7 +23,7 @@
     * Elemental
     * Fujitsu SSLII
     * Intel MKL
-    * [Netlib LAPACK](wiki/LAPACK)
+    * [Netlib LAPACK](LAPACK)
     * Netlib ScaLAPACK
     * SLEPc
 
