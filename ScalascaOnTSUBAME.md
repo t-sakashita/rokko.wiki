@@ -1,3 +1,5 @@
+# Scalascaによる性能測定@TSUBAME
+
 ### CMakeのコンパイラチェック時の問題
 CMakeには"skin mpicc"というコンパイラ名を渡すことはできない。CMakeによるコンパイラのチェック時にエラーとなる。  
 そこで、`skin -comp=none -user -v mpicxx "$@"`という内容のbashスクリプトskin_mpicxx.shを用意し、これをCMakeのオプションCMAKE_CXX_COMPILERに渡すとチェックが通った。  
