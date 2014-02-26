@@ -1,3 +1,5 @@
+# Rokkoのコンパイル
+
 ##「cmakeを実行するスクリプト」を生成
 
 rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-configを用いる．
