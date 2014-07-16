@@ -7,5 +7,5 @@ Welcome to the rokko wiki!
 * [固有値解法とソルバ](wiki/EigenvalueAlgorithms)
 
 * チュートリアル資料  
-  PDFファイル: http://sf.net/projects/rokko-tutorial/  
+  PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
