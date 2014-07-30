@@ -13,5 +13,5 @@ $ which mpicxx
 $ ls -la /opt/local/bin/mpicxx
 lrwxr-xr-x  1 root  admin  35  7 15 22:21 /opt/local/bin/mpicxx@ -> /opt/local/bin/mpicxx-openmpi-gcc48
 
-PETScとSLEPcのインストール
+###PETScとSLEPcのインストール
     sudo port install petsc +openmpi
