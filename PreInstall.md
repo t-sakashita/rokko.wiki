@@ -10,7 +10,7 @@
 | PETSc     | 3.4.3   | ○   | ○   |  ○  |         |      |         |      |
 | SLEPc     | 3.4.2   |     |     |     |         |      |         | ○    |
 | SLEPc     | 3.4.3   | ○   | ○   |  ○  |         |      |         |      |
-| Anasazi   | 11.4.2  | ○   | ○   |  ○  |         |    ○ | ○       | ○    |
+| Anasazi   | 11.8.1  |    |    |    |         |     |        |     |
 
 * mac: Mac OS X (mac+gcc48+veclib+openmpi): /opt/rokko
 * phi: phi.aics.riken.jp (intel+mkl): /opt/nano/rokko
