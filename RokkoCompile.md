@@ -1,5 +1,22 @@
 # Rokkoのコンパイル
 
+## CMake オプション
+
+### 固有値ライブラリの指定
+
+固有値ライブラリ(Scalapack, EigenExa, Elemental, Elpa, PETSc, SLEPc, Anasazi)は以下の順序で検索される
+
+* CMake変数 (固有値ライブラリ名)_DIR (例 ANASAZI_DIR)が設定されている場合にはそのディレクトリ
+* 上記の変数が指定されていない場合、以下の順序で検索
+
+    1. CMake変数 ROKKO_SOLVER_DIR
+    2. 環境変数 ROKKO_SOLVER_DIR
+    3. CMake変数 CMAKE_INSTALL_PREFIX
+    4. $HOME/opt/rokko/
+    5. $HOME/opt/
+    6. /opt/rokko/
+    7. /opt/
+
 ##「cmakeを実行するスクリプト」を生成
 
 rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-configを用いる．
