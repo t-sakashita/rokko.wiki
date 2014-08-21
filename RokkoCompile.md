@@ -6,7 +6,7 @@
 
 固有値ライブラリ(Scalapack, EigenExa, Elemental, Elpa, PETSc, SLEPc, Anasazi)は以下の順序で検索される
 
-* CMake変数 (固有値ライブラリ名)_DIR (例 ANASAZI_DIR)が設定されている場合にはそのディレクトリ
+* CMake変数 (固有値ライブラリ名)_DIR (SCALAPACK_DIR, EIGENEXA_DIR, ELEMENTAL_DIR, ELPA_DIR, PETSC_DIR, SLEPSC_DIR, ANASAZI_DIR)が設定されている場合にはそのディレクトリ
 * 上記の変数が指定されていない場合、以下の順序で検索
 
     1. CMake変数 ROKKO_SOLVER_DIR
