@@ -2,4 +2,5 @@
 
 Trilinosのドキュメント(Doxygen)生成方法
 > 
+cd trilinos-11.10.2-Source/doc
 ./build_docs.pl
