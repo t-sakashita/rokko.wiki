@@ -1,8 +1,15 @@
 # 開発者向け情報
 
-Trilinosのドキュメント(Doxygen)生成方法
+## Trilinosのドキュメント(Doxygen)生成方法
 
             cd trilinos-11.10.2-Source/doc
             ./build_docs.pl
 
 trilinos-11.10.2-Source/doc/htmlに作成されるindex.htmlをブラウザで開く。
+epetraのドキュメントは、なぜか生成できない。
+
+## Webからの閲覧
+http://trilinos.org/docs/r11.10/packages/epetra/doc/html/index.html
+上記のように、trilinos.orgでアクセスできる。
+なお、Google検索で出てくる昔のサーバtrilinos.sandia.govは死んでいる。
+
