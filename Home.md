@@ -9,3 +9,6 @@ Welcome to the rokko wiki!
 * チュートリアル資料  
   PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
+
+
+* [開発者向け情報](wiki/InfoDeveloper)
