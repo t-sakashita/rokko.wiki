@@ -11,4 +11,4 @@ Welcome to the rokko wiki!
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
 
 
-* [開発者向け情報](wiki/InfoDeveloper)
+* [Rokko開発者向け情報](wiki/InfoDeveloper)
