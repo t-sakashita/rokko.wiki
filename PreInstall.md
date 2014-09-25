@@ -15,7 +15,7 @@
 * mac: Mac OS X (mac-veclib): /opt/rokko
 * phi: phi.aics.riken.jp (intel-mkl): /opt/nano/rokko
 * psi: psi.issp.u-tokyo.ac.jp (intel-mkl): /opt/nano/alps/rokko
-* kashiwa: kashiwa.issp.u-tokyo.ac.jp (intel-mkl): /opt/nano/alps/rokko
-* maki: maki.issp.u-tokyo.ac.jp (fx10): /global/nano/alps/rokko
+* kashiwa: kashiwa.issp.u-tokyo.ac.jp (intel-mkl): /home/issp/materiapps/rokko
+* maki: maki.issp.u-tokyo.ac.jp (fx10): /global/app/materiapps/rokko
 * oakleaf: oakleaf-fx.cc.u-tokyo.ac.jp (fx10): /group/gc25/share/rokko
-* k: k.aics.riken.jp (fx10): /data/share002/rokko
+* k: k.aics.riken.jp (fx10): /opt/spire/alps/rokko
