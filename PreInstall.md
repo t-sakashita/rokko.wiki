@@ -3,19 +3,19 @@
 | library   | version | mac | phi | psi | kashiwa | maki | oakleaf | k    | 
 |-----------|---------|-----|-----|-----|---------|------|---------|------|
 | Scalapack | 2.0.2   | ○   | mkl | mkl | mkl     | SSL2 | SSL2    | SSL2 |
-| Elemental | 0.8.0   | ○   | ○   |  ○  |   ○     |    ○ | ○       | ○    |
-| Elpa      | 201305  | ○   | ○   |  ○  |   ○     |    ○ | ○       | ○    |
-| EigenExa  | 1.3     | ○   | ○   |  ○  |   ○     |    ○ | ○       | ○    |
+| Elemental | 0.84-p1 | ○   | ×   |     |         | ×    | ×       | ×    |
+| Elpa      | 201305  | ○   | ○   |  ○  |         |    ○ | ○       | ○    |
+| EigenExa  | 1.3     | ○   | ○   |  ○  |         |    ○ | ○       | ○    |
 | PETSc     | 3.4.2   |     |     |     |         |    ○ | ○       | ○    |
 | PETSc     | 3.4.3   | ○   | ○   |  ○  |         |      |         |      |
 | SLEPc     | 3.4.2   |     |     |     |         |      |         | ○    |
 | SLEPc     | 3.4.3   | ○   | ○   |  ○  |         |      |         |      |
 | Anasazi   | 11.8.1  |    |    |    |         |     |        |     |
 
-* mac: Mac OS X (mac+gcc48+veclib+openmpi): /opt/rokko
-* phi: phi.aics.riken.jp (intel+mkl): /opt/nano/rokko
-* psi: psi.issp.u-tokyo.ac.jp (intel+mkl): /opt/nano/alps/rokko
-* kashiwa: kashiwa.issp.u-tokyo.ac.jp (intel+mkl): /opt/nano/alps/rokko
+* mac: Mac OS X (mac-veclib): /opt/rokko
+* phi: phi.aics.riken.jp (intel-mkl): /opt/nano/rokko
+* psi: psi.issp.u-tokyo.ac.jp (intel-mkl): /opt/nano/alps/rokko
+* kashiwa: kashiwa.issp.u-tokyo.ac.jp (intel-mkl): /opt/nano/alps/rokko
 * maki: maki.issp.u-tokyo.ac.jp (fx10): /global/nano/alps/rokko
 * oakleaf: oakleaf-fx.cc.u-tokyo.ac.jp (fx10): /group/gc25/share/rokko
 * k: k.aics.riken.jp (fx10): /data/share002/rokko
