@@ -3,7 +3,7 @@
 | library   | version | mac | phi | psi | kashiwa | maki | oakleaf | k    | 
 |-----------|---------|-----|-----|-----|---------|------|---------|------|
 | Scalapack | 2.0.2   | ○   | mkl | mkl | mkl     | SSL2 | SSL2    | SSL2 |
-| Elemental | 0.84-p1 | ○   | ×   | ×   |         | ×    | ×       | ×    |
+| Elemental | 0.84-p1 | ○   | ×   | ×   | ×       | ×    | ×       | ×    |
 | Elpa      | 201305  | ○   | ○   |  ○  |         |    ○ | ○       | ○    |
 | EigenExa  | 1.3     | ○   | ○   |  ○  |         |    ○ | ○       | ○    |
 | PETSc     | 3.4.2   |     |     |     |         |    ○ | ○       | ○    |
