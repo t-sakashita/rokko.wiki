@@ -10,7 +10,7 @@
 | PETSc     | 3.5.2   | ○   | ○      |       | ○   | ○   |         |      |         |      |
 | SLEPc     | 3.4.2   |     |        |       |     |     |         |      |         |      |
 | SLEPc     | 3.5.1   | ○   | ○      |       | ○   | ○   |         |      |         |      |
-| Anasazi   | 11.10.2 | ○   | ○      |       | ○   |     |         |      |         |      |
+| Anasazi   | 11.10.2 | ○   | ○      |       | ○   | ○   |         |      |         |      |
 
 * mac: Mac OS X + GCC 4.8 (mac-veclib): /opt/rokko
 * centos: CentOS 6 + GCC 4.4 (centos): /opt/rokko
