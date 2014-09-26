@@ -2,17 +2,18 @@
 
 | library   | version | mac | centos | gcc49 | phi | psi | kashiwa | maki | oakleaf | k    | 
 |-----------|---------|-----|--------|-------|-----|-----|---------|------|---------|------|
-| Scalapack | 2.0.2   | ○   | rpm    |rpm    | mkl | mkl | mkl     | SSL2 | SSL2    | SSL2 |
+| Scalapack | 2.0.2   | ○   | rpm    | rpm   | mkl | mkl | mkl     | SSL2 | SSL2    | SSL2 |
 | Elemental | 0.84-p1 | ○   | ×      | ○     | ×   | ×   | ×       | ×    | ×       | ×    |
-| Elpa      | 201305  | ○   |        | ○     |  ○  |     |    ○    | ○    | ○       |      |
-| EigenExa  | 1.3     | ○   |       | ○   |  ○  |         |    ○ | ○       | ○    |
-| PETSc     | 3.4.2   |     |       |     |     |         |    ○ | ○       | ○    |
-| PETSc     | 3.4.3   | ○   |       | ○   |  ○  |         |      |         |      |
-| SLEPc     | 3.4.2   |     |       |     |     |         |      |         | ○    |
-| SLEPc     | 3.4.3   | ○   |       | ○   |  ○  |         |      |         |      |
-| Anasazi   | 11.8.1  |     |       |     |     |         |      |         |      |
+| Elpa      | 201305  | ○   | ○      | ×     |  ○  |     |    ○    | ○    | ○       |      |
+| EigenExa  | 1.3     | ○   |        |       |  ○  |     |    ○ | ○       | ○    |
+| PETSc     | 3.4.2   |     |        |       |     |     |    ○ | ○       | ○    |
+| PETSc     | 3.4.3   | ○   |        |       |  ○  |     |      |         |      |
+| SLEPc     | 3.4.2   |     |        |       |     |     |      |         | ○    |
+| SLEPc     | 3.4.3   | ○   |        |       |  ○  |     |      |         |      |
+| Anasazi   | 11.8.1  |     |        |       |     |     |      |         |      |
 
 * mac: Mac OS X (mac-veclib): /opt/rokko
+* centos: CentOS 6 + GCC 4.4 (centos): /opt/rokko
 * gcc49: CentOS 6 + GCC 4.9 (gcc49): /opt/rokko
 * phi: phi.aics.riken.jp (intel-mkl): /opt/nano/rokko
 * psi: psi.issp.u-tokyo.ac.jp (intel-mkl): /opt/nano/alps/rokko
