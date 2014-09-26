@@ -12,7 +12,7 @@
 | SLEPc     | 3.5.1   | ○   |        |       |    |     |      |         |      |
 | Anasazi   | 11.10.2 | ○   |        |       |     |     |      |         |      |
 
-* mac: Mac OS X (mac-veclib): /opt/rokko
+* mac: Mac OS X + GCC 4.8 (mac-veclib): /opt/rokko
 * centos: CentOS 6 + GCC 4.4 (centos): /opt/rokko
 * gcc49: CentOS 6 + GCC 4.9 (gcc49): /opt/rokko
 * phi: phi.aics.riken.jp (intel-mkl): /opt/nano/rokko
