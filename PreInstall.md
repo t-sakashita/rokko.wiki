@@ -15,9 +15,9 @@
 * mac: Mac OS X + GCC 4.8 (mac-veclib): /opt/rokko
 * centos: CentOS 6 + GCC 4.4 (centos): /opt/rokko
 * gcc49: CentOS 6 + GCC 4.9 (gcc49): /opt/rokko
-* phi: phi.aics.riken.jp (intel-mkl): /opt/nano/rokko
-* psi: psi.issp.u-tokyo.ac.jp (intel-mkl): /opt/nano/alps/rokko
-* kashiwa: kashiwa.issp.u-tokyo.ac.jp (intel-mkl): /home/issp/materiapps/rokko
+* phi: phi.aics.riken.jp Redhat-6.5 + icc-15 (intel-mkl): /opt/nano/rokko
+* psi: psi.issp.u-tokyo.ac.jp icc-13 (intel-mkl): /opt/nano/alps/rokko
+* kashiwa: kashiwa.issp.u-tokyo.ac.jp icc-13 (intel-mkl): /home/issp/materiapps/rokko
 * maki: maki.issp.u-tokyo.ac.jp (fx10): /global/app/materiapps/rokko
 * oakleaf: oakleaf-fx.cc.u-tokyo.ac.jp (fx10): /group/gc25/share/rokko
 * k: k.aics.riken.jp (fx10): /opt/spire/alps/rokko
