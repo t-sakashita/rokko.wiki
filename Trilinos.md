@@ -4,17 +4,14 @@
 
 ## 実装されている固有値問題の解法
 
-* [べき乗法](Power)
-* [逆べき乗法](InversePower)
 * [Rayleigh商反復法](RayleighQuatients)
-* [Lanczos法](Lanczos) （再直交化不要版）
 * [Krylov-Schur法](KrylovSchur)
 * [Generalized Davidson法](GeneralizedDavidson)
 * [Jacobi-Davidson法](JacobiDavidson)
 * [Rayleigh Quotient Conjugate Gradient法](RayleighQuotientConjugateGradient)
 * [Contour integral Sakurai-Sugiura法](Sakurai-Sugiura)
-* [部分空間法](SubspaceItertation)
-* [Arnoldi法(explicit restart)](Arnoldi)
+* [LOBPCG法](LOBPCG)
+* [Implicit Riemannian Trust Region法][ImplicitRiemannianTrustRegion]
 
 ## 並列化
 
