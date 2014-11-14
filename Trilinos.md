@@ -11,7 +11,7 @@
 * [Rayleigh Quotient Conjugate Gradient法](RayleighQuotientConjugateGradient)
 * [Contour integral Sakurai-Sugiura法](Sakurai-Sugiura)
 * [LOBPCG法](LOBPCG)
-* [Implicit Riemannian Trust Region法][ImplicitRiemannianTrustRegion]
+* [Implicit Riemannian Trust Region法](ImplicitRiemannianTrustRegion)
 
 ## 並列化
 
