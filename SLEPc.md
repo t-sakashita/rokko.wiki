@@ -8,7 +8,13 @@
 * [逆べき乗法](InversePower)
 * [Rayleigh商反復法](RayleighQuatients)
 * [Lanczos法](Lanczos) （再直交化不要版）
-
+* [Krylov-Schur法](KrylovSchur)
+* [Generalized Davidson法](GeneralizedDavidson)
+* [Jacobi-Davidson法](JacobiDavidson)
+* [Rayleigh Quotient Conjugate Gradient法](RayleighQuotientConjugateGradient)
+* [Contour integral Sakurai-Sugiura法](Sakurai-Sugiura)
+* [部分空間法](SubspaceItertation)
+* [Arnoldi法(explicit restart)](Arnoldi)
 
 ## 並列化
 
