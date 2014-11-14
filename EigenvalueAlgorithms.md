@@ -26,6 +26,7 @@
     * [Netlib LAPACK](LAPACK)
     * [Netlib ScaLAPACK](ScaLAPACK)
     * [SLEPc](SLEPc)
+    * [Trilinos](Trilinos)
 
 * 厳密対角化パッケージ(Exact Diaognalization Package)
     * [ALPS](ALPS)
