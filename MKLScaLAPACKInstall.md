@@ -11,7 +11,7 @@ Intelコンパイラ2015.0.090では、デフォルトでMKLのScaLAPACKがイ�
    ```
 COMPONENTS=DEFAULTS;intel-mkl-cluster-devel__x86_64;intel-mkl-cluster-common__noarch;intel-mkl-cluster__x86_64;intel-mkl-cluster__i486;intel-mkl-cluster-devel__i486
    ```
-2. インストール
+2. インストール  
  ```
 ./install.sh
  ```
