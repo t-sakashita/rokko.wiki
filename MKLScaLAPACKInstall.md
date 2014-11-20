@@ -2,8 +2,8 @@
 
 Intelコンパイラ2015.0.090では、デフォルトでMKLのScaLAPACKがインストールされない。
 
-以下に従って、インストール
-https://software.intel.com/en-us/articles/intel-mkl-112-install-guide/
+* インストール手順
+参考: https://software.intel.com/en-us/articles/intel-mkl-112-install-guide/
 
 1. "Cluster support for Intel(R) 64”をインストールするコンポーネントに含めるための.cfgの書き換え
 * silent.cfgを念のためバックアップ
@@ -13,7 +13,6 @@ COMPONENTS=DEFAULTS;intel-mkl-cluster-devel__x86_64;intel-mkl-cluster-common__no
 ```
 
 3. インストール
-installコマンドの実行:
 ```
 ./install.sh
 ```
@@ -36,5 +35,5 @@ because at least one software product component was detected as having already b
 ```
 とエラーとなる。
 
-以上で、ScaLAPACKのライブラリがインストールできた。
+* インストール先
 phi@神戸の場合```/home/issp/intel/mkl/lib/intel64```（このシンボリックリンクが指すのは、 /home/issp/intel/composer_xe_2015.0.090/mkl/lib/intel64）
