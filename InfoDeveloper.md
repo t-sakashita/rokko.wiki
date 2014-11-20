@@ -9,7 +9,11 @@ trilinos-11.10.2-Source/doc/htmlに作成されるindex.htmlをブラウザで�
 epetraのドキュメントは、なぜか生成できない。
 
 ## Webからの閲覧
-http://trilinos.org/docs/r11.10/packages/epetra/doc/html/index.html
-上記のように、trilinos.orgでアクセスできる。
+http://trilinos.org/docs/r11.10/packages/epetra/doc/html/index.html  
+上記のように、trilinos.orgでアクセスできる。  
 なお、Google検索で出てくる昔のサーバtrilinos.sandia.govは死んでいる。
 
+## 全部コンパイルする前に，make installする
+```
+make install/fast
+```
