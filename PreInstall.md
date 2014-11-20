@@ -2,7 +2,7 @@
 
 | library   | version | mac | centos | gcc49 | phi | psi | kashiwa | maki | oakleaf | k    | 
 |-----------|---------|-----|--------|-------|-----|-----|---------|------|---------|------|
-| Scalapack | 2.0.2   | ○   | rpm    | rpm   | mkl | mkl | mkl     | SSL2 | SSL2    | SSL2 |
+| ScaLAPACK | 2.0.2   | ○   | rpm    | rpm   | mkl | mkl | mkl     | SSL2 | SSL2    | SSL2 |
 | Elemental | 0.84-p1 | ○   | ×      | ○     | ×   | ×   | ×       | ×    | ×       | ×    |
 | Elpa      | 201305  | ○   | ○      | ×     | ○   | ○   | ○       | ○    |         |      |
 | EigenExa  | 2.2a    | ○   | ○      |       | ○   | ○   | ○       |      |         |      |
