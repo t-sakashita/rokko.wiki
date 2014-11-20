@@ -6,8 +6,8 @@
 cd trilinos-11.10.2-Source/doc
 ./build_docs.pl
 ```
-trilinos-11.10.2-Source/doc/htmlに作成されるindex.htmlをブラウザで開く。
-epetraのドキュメントは、なぜか生成できない。
+trilinos-11.10.2-Source/doc/htmlに作成されるindex.htmlをブラウザで開く。  
+Epetraのドキュメントは、なぜか生成できない。
 
 ### ドキュメントのWebからの閲覧
 http://trilinos.org/docs/r11.10/packages/epetra/doc/html/index.html  
