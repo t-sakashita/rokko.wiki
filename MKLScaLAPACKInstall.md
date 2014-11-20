@@ -9,9 +9,9 @@ Intelコンパイラ2015.0.090では、デフォルトでMKLのScaLAPACKがイ�
 1. "Cluster support for Intel(R) 64”をインストールするコンポーネントに含めるための.cfgの書き換え
  * silent.cfgを念のためバックアップ
  * silent.cfgのCOMPONENTSを以下のように書き換え
-```
+   ```
 COMPONENTS=DEFAULTS;intel-mkl-cluster-devel__x86_64;intel-mkl-cluster-common__noarch;intel-mkl-cluster__x86_64;intel-mkl-cluster__i486;intel-mkl-cluster-devel__i486
-```
+   ```
 
 3. インストール
 ```
