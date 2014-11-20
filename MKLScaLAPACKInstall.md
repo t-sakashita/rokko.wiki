@@ -1,4 +1,4 @@
-# MKLのScaLAPACKのインストール
+# MKL版ScaLAPACKのインストール
 Intelコンパイラ2015.0.090では、デフォルトでMKLのScaLAPACKがインストールされない。
 
 ## ScaLAPACKを含めてインストールする手順
