@@ -2,7 +2,7 @@
 
 Intelコンパイラ2015.0.090では、デフォルトでMKLのScaLAPACKがインストールされない。
 
-* インストール手順
+## インストール手順
 
 参考: https://software.intel.com/en-us/articles/intel-mkl-112-install-guide/
 
