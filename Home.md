@@ -1,6 +1,7 @@
 Welcome to the rokko wiki!
 
 * [対角化ライブラリのインストールされているコンピュータとそのインストール場所](wiki/PreInstall)
+* [ScaLAPACKのインストール](wiki/ScaLAPACKInstall)
 * [ELPAのコンパイル](wiki/ELPACompile)
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * [密行列の対角化関数の入出力](wiki/DenseIO)
