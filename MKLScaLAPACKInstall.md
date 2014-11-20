@@ -27,7 +27,8 @@ cd l_ccompxe_2015.0.090
 メニューでアンインストールを選択
 
 備考：
-```./install.sh --silent ./silent.cfg
+```
+./install.sh --silent ./silent.cfg
 ```
 とオプションをつけると、アンインストールを実行した後なのに、なぜか、
 ```
