@@ -33,7 +33,7 @@ rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-con
     CMAKE_INSTALL_PREFIX: $HOME/rokko_install
 
 ### スクリプトの実行方法
-あらかじめ、ビルド用ディレクトリにリポジトリのcmake-configとシンボリックリンクを作っておくと良い。
+あらかじめ、ビルド用ディレクトリにリポジトリのcmake-configのシンボリックリンクを作っておくと良い。
 ```
 ln -s ~/development/rokko/misc/cmake-generator/cmake-config ~/build/cmake-config
 ```
