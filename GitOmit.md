@@ -1,4 +1,6 @@
-## gitコマンドの省略法
+# gitコマンドの省略法
+
+## エイリアスの作成
 ```
 git config --global alias.co checkout
 git config --global alias.st 'status'
@@ -23,10 +25,18 @@ alias gbr="git branch"
 git config branch.master.remote origin
 git config branch.master.merge refs/heads/master
 ```
-すると、.git/configに以下の2行が追記され、git push/pull だけでいける。
+すると、.git/configに以下の2行が追記される。
 ```
 [branch "master"]
 remote = origin
 merge = refs/heads/master
 ```
 参考: http://blog.elkc.net/?p=585
+
+引数なしで、以下のように実行できる。
+```
+git push
+```
+```
+git pull
+```
