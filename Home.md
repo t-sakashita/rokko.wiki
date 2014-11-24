@@ -16,5 +16,6 @@ Welcome to the rokko wiki!
   PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
 
+* [未整理情報](wiki/UnorderedInfo)
 
 * [Rokko開発者向け情報](wiki/InfoDeveloper)
