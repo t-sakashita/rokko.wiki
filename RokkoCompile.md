@@ -18,9 +18,8 @@
     7. /opt/
 
 ##「cmakeを実行するスクリプト」を生成
-
 rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-configを用いる．
-* build.conf: 使用するコンパイラコマンド等を記す．
+* build.conf: 使用するコンパイラコマンド等を記す．マシン、コンパイラに依存。Rokko以外でも使用する。
 * build-rokko.conf: Rokkoで使用する固有値ソルバ等を指定する．
 
 ###build-rokko.conf
@@ -33,14 +32,14 @@ rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-con
     CMAKE_BUILD_TYPE: Debug
     CMAKE_INSTALL_PREFIX: $HOME/rokko_install
 
-実行方法
-rokkoのmiscディレクトリにあるpythonスクリプトcmake-configを以下のように実行する：
-あらかじめ、シンボリックリンクを張っておくと良い。
+### スクリプトの実行方法
+あらかじめ、ビルド用ディレクトリにリポジトリのcmake-configとシンボリックリンクを作っておくと良い。
+```
+ln -s ~/development/rokko/misc/cmake-generator/cmake-config ~/build/cmake-config
+```
+rokkoのmiscディレクトリにあるpythonスクリプトcmake-configを以下のように実行する。
 ```
 cd ~/build
-ln -s ~/development/rokko/misc/cmake-generator/cmake-config cmake-config
-```
-```
 ./cmake-config rokko ~/development/rokko
 cd rokko
 make
