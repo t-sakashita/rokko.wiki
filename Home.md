@@ -1,7 +1,7 @@
 Welcome to the rokko wiki!
 
 ## 固有値ソルバのインストール
-* [固有値ソルバのインストールされているコンピュータとそのインストール場所](wiki/PreInstall)
+* [固有値ソルバのインストールされているコンピュータとそのインストール場所](https://docs.google.com/spreadsheet/pub?key=0Aj5PAnoVBnOedDM0ZVdVenNpdXctTGpBY3FkZHhNU2c&single=true&gid=3&output=html)
 * [MKL版ScaLAPACKのインストール](wiki/MKLScaLAPACKInstall)
 * [ELPAのコンパイル](wiki/ELPACompile)
 
