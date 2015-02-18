@@ -22,3 +22,7 @@ export DYLD_LIBRARY_PATH=$HOME/opt/clang35/Debug/lib:${DYLD_LIBRARY_PATH}
 | 1 | 0 | 1 |
 | 2 | 1 | 2 |
 | 3 | 2 | 0 |
+
+おそらく、通信・計算効率は、以下の順序になっている。
+ブロックサイクリック > ブロック分割 > 任意の分割
+ 
