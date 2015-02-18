@@ -1,7 +1,7 @@
 ## Rokkoコーディングルール
 
 ### Fortran
-**倍精度の宣言**
+**倍精度の宣言**  
 double_precisionを使う。
 以下の倍精度の宣言法のうち、Fortran標準に準拠しているのは、double precisionのみ。
 * real(8)
