@@ -14,4 +14,4 @@ double_precisionを使う。
 
 **他の型**
 * c_intはどうか？
-* c_fptrは？
+* c_funptrは？
