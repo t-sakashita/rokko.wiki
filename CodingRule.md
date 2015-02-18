@@ -2,13 +2,16 @@
 
 ### Fortran
 *倍精度の宣言*
+double_precisionを使う。
+以下の倍精度の宣言法のうち、Fortran標準に準拠しているのは、double precisionのみ。
 * real(8)
 * real(c_double)
 * real(kind=c_double)
 * real(kind(1d0))
 * double precision
-このうち、double precisionが正式なので、これを使う。
-http://www.nag-j.co.jp/fortran/FI_4.html
+参考: http://www.nag-j.co.jp/fortran/FI_4.html
 
-c_doubleをdouble precisionに置き換えても、コンパイル・実行時エラーは起きない。
-
+* c_doubleをdouble precisionと対応している。置き換えても、コンパイル・実行時エラーは起きない。
+*その他は？*
+* c_intはどうか？
+* c_fptrは？
