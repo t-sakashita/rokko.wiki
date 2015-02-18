@@ -10,3 +10,10 @@ MPIコンパイラのラッパー名にハイフンが入っていると、カ�
 export DYLD_LIBRARY_PATH=$HOME/opt/clang35/Debug/lib:${DYLD_LIBRARY_PATH}
 ```
 
+# CRSと２次元ブロックサイクリック行列
+余りがある場合、１列目のみ
+| グローバル行添字 || プロセス番号（CRS） | プロセス番号（ブロックサイクリック） | 入力行列 | 固有ベクトル | 作業領域 |
+|:---------|:------|:---------|:--------|:-------|:-------|
+|0 | dsyev | 可 | 破壊 | 入力行列を上書き | 要 |
+| Eigen3 | SelfAdjointEigenSolver::SelfAdjointEigenSolver(…) | 可 | 非破壊 | SelfAdjointEigenSolver::eigenvectors() |
+| ScaLAPACK | pdsyev | 可 | 破壊 | 入力行列とは別の行列に格納 | 要 |
