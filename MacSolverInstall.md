@@ -2,8 +2,10 @@
 
 ### Veclibについて
 * vecLib用のリンクコマンド`-Wl,-framework -Wl,vecLib`
-Mac OS X 10.10 (Yosemite) では vecLib Framework はなくなっているので、代わりに、リンクオプション`-framework Accelerate`を使う。
-Mac OS X 10.9 (Mavericks)でも、`-framework Accelerate`が使える。（なので、vecLib用のリンクコマンド`-Wl,-framework -Wl,vecLib`は使わないようにする。）
+* Mac OS X 10.10 (Yosemite) では vecLib Framework はなくなっている。代わりに、リンクオプション`-framework Accelerate`が使える。
+* Mac OS X 10.9 (Mavericks)でも、`-framework Accelerate`が使えることを確認。
+
+→ インストール用スクリプトでは、統一的に`-framework Accelerate`を使うことにする。
 
 ### Clangコンパイラ
 
