@@ -20,5 +20,7 @@ Welcome to the rokko wiki!
 
 * [Rokkoコーディングルール](wiki/CodingRule)
 
+* [Gitの使い方メモ](wiki/GitUsage)
+
 ## Rokko開発者向け情報
 * [Rokko開発者向け情報](wiki/InfoDeveloper)
