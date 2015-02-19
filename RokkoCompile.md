@@ -44,3 +44,21 @@ cd ~/build
 cd rokko
 make
 ```
+
+## （開発者向け）全て一括で行うスクリプトを用意する
+何度もビルドを繰り返す場合、以下のようなスクリプトを準備すると、便利。
+
+./auto_rokko.sh
+```
+#!/bin/sh -x
+
+rm -R $HOME/build/rokko-clang/*
+
+cd $HOME/build
+python ./cmake-config rokko $HOME/development/rokko clang
+
+bash ./cmake-rokko-clang.sh
+
+cd $HOME/build/rokko-clang
+make -j 14
+```
