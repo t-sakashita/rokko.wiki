@@ -4,6 +4,7 @@ Welcome to the rokko wiki!
 * [固有値ソルバのインストールされているコンピュータとそのインストール場所](https://docs.google.com/spreadsheet/pub?key=0Aj5PAnoVBnOedGlXVVUwMm1VeEVoVlJIWVdOYjRaU2c&single=true&gid=3&output=html)
 * [MKL版ScaLAPACKのインストール](wiki/MKLScaLAPACKInstall)
 * [ELPAのコンパイル](wiki/ELPACompile)
+* [Macでの固有値ソルバのインストール](wiki/MacSolverInstall)
 
 ## Rokkoについて
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
