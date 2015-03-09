@@ -19,6 +19,8 @@ Welcome to the rokko wiki!
 
 * [未整理情報](wiki/UnorderedInfo)
 
+* [行列](wiki/Matrix)
+
 * [Rokkoコーディングルール](wiki/CodingRule)
 
 * [Gitの使い方メモ](wiki/GitUsage)
