@@ -19,6 +19,11 @@ Frank行列の逆行列になっている。
 ```
 
 ### MPI並列化
+* 
+* その中で、関数multiply(const double* x, double* y)を定義
+ * xは入力
+ * yは出力
+
 * 任意のプロセス数で動作可能。
 https://github.com/t-sakashita/rokko/blob/develop/sample/sparse/laplacian_mfree_mpi.cpp
 
