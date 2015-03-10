@@ -20,3 +20,6 @@ Frank行列の逆行列になっている。
 
 ### MPI並列化
 https://github.com/t-sakashita/rokko/blob/develop/sample/sparse/laplacian_mfree_mpi.cpp
+
+* 任意のプロセス数で動作可能。
+* 行列・ベクトルの行を均等にプロセスに配置
