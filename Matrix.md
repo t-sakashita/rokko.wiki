@@ -19,12 +19,13 @@ Frank行列の逆行列になっている。
 ```
 
 ### MPI並列化
-* 
-* その中で、関数multiply(const double* x, double* y)を定義
- * xは入力
- * yは出力
+* public rokko::distributed_mfreeを継承したクラスlaplacian_opを定義
+ * MPIコミュニケータは、このコンストラクタに渡される。（または、デフォルトのMPI_COMM_WORLDが使用される。）
+* そのクラスの中で、関数multiply(const double* x, double* y)を定義
+ * xは入力ベクトル
+ * yは出力ベクトル
+* 任意のMPIプロセス数で動作可能。
 
-* 任意のプロセス数で動作可能。
 https://github.com/t-sakashita/rokko/blob/develop/sample/sparse/laplacian_mfree_mpi.cpp
 
 * ベクトルの行を（できるだけ）均等にプロセスに配置
