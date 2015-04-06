@@ -1,5 +1,8 @@
 ## Macでの固有値ソルバのインストール
 
+## 固有値ソルバのインストールスクリプトについて
+sudoが必要かどうかを自動検出
+
 ### Veclibについて
 * vecLib用のリンクコマンド`-Wl,-framework -Wl,vecLib`
 * Mac OS X 10.10 (Yosemite) では vecLib Framework はなくなっている。代わりに、リンクオプション`-framework Accelerate`が使える。
