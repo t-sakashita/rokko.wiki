@@ -18,7 +18,7 @@ sudo port install slepc +clang35 +openmpi
 ```
 export PREFIX_ROKKO=$HOME/materiapps/clang35/rokko_solvers
 cd rokko/3rd-party/install/ScaLAPACK
-bash ./macos.sh
+SUDO=sudo bash ./macos.sh
 ```
 
 ### デフォルトのMPIコンパイラの変更
