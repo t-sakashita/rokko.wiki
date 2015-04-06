@@ -14,6 +14,12 @@ sudo port install scalapack +clang35 +openmpi
 sudo port install petsc +clang35 +openmpi
 sudo port install slepc +clang35 +openmpi
 ```
+固有値ソルバのインストール
+```
+export PREFIX_ROKKO=$HOME/materiapps/clang35/rokko_solvers
+cd rokko/3rd-party/install/ScaLAPACK
+bash ./macos.sh
+```
 
 ### デフォルトのMPIコンパイラの変更
 ```
