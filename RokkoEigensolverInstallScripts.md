@@ -1,7 +1,7 @@
 ## Rokko付属の固有値ソルバのインストールスクリプトの使い方
 
 以下のディレクトリにある。
-https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install
+(3rd-party/install)[https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install]
 
 ### 準備：ソルバのインストール先のディレクトリの作成
 ```
