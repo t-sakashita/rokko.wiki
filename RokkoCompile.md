@@ -21,7 +21,7 @@
 rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-configを用いる．
 * build.conf: 使用するコンパイラコマンド等を記す．マシン、コンパイラに依存。Rokko以外でも使用する。
 * build-rokko.conf: Rokkoで使用する固有値ソルバ等を指定する．
-* #でコメントアウト
+* #以降はコメントを意味する。
 
 ### build.confの例
 ```
