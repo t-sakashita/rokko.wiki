@@ -32,3 +32,7 @@ sh rokko/3rd-party/install/SLEPc/link.sh
 ```
 
 #### ディレクトリ構造
+```
+slepc-3.5.3-0/Debug
+             /Release
+```
