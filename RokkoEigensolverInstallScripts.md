@@ -26,6 +26,11 @@ mkdir ${PREFIX_ROKKO}
   * Debug
   * eigenexavars.sh
 
+環境変数
+```
+EIGENEXA_ROOTは、eigenexa-2.2b-1/を指す。
+```
+
 
 ### PETSc & SLEPcのインストール
 #### インストール手順
