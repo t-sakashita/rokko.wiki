@@ -9,6 +9,15 @@ export PREFIX_ROKKO=$HOME/rokko_solvers
 mkdir ${PREFIX_ROKKO}
 ```
 
+* macos.sh
+* intel-mkl.sh
+* link.sh　_ROOTという環境変数を作成。リンクを張る。
+
+内部で使用されるスクリプト（ユーザは直接実行しない。）
+* setup.sh   ダウンロード（できる場合）と解凍を行う。
+* *.patch  自動であてられるパッチ（主に「京」/FX10用）
+* version.sh　インストールするソルバのバージョン番号を与える
+
 ### EigenExa
 #### ディレクトリ構造
 * eigenexa:  eigenexa-2.2b-1へのリンク
