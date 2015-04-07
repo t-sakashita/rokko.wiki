@@ -21,16 +21,52 @@
 rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-configを用いる．
 * build.conf: 使用するコンパイラコマンド等を記す．マシン、コンパイラに依存。Rokko以外でも使用する。
 * build-rokko.conf: Rokkoで使用する固有値ソルバ等を指定する．
+* #でコメントアウト
 
-###build-rokko.conf
-    [option]
-    SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
-    ELEMENTAL_DIR: /opt/nano/rokko
-    EIGEN_EXA_LIB: /opt/nano/rokko
-    ELPA_LIB: /opt/nano/rokko
-    TRILINOS_PREFIX: /opt/nano/rokko
-    CMAKE_BUILD_TYPE: Debug
-    CMAKE_INSTALL_PREFIX: $HOME/rokko_install
+### build.confの例
+```
+[option]
+CMAKE_CXX_COMPILER: mpicxx
+CMAKE_C_COMPILER: mpicc
+CMAKE_Fortran_COMPILER: mpif90
+CMAKE_CXX_FLAGS:
+CMAKE_C_FLAGS:
+CMAKE_Fortran_FLAGS:
+#BOOST_INCLUDE_DIR: ~/Downloads/boost_1_53_0
+OpenMP_CXX_FLAGS: -fopenmp
+OpenMP_C_FLAGS:  -fopenmp
+```
+
+###　build-rokko.confの例１
+```
+[option]
+SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
+ELEMENTAL_DIR: /opt/nano/rokko
+EIGEN_EXA_LIB: /opt/nano/rokko
+ELPA_LIB: /opt/nano/rokko
+TRILINOS_PREFIX: /opt/nano/rokko
+CMAKE_BUILD_TYPE: Debug
+CMAKE_INSTALL_PREFIX: $HOME/rokko_install
+```
+
+### build-rokko.confの例２（コンパイラ等の違いによる場合分けもできる。）
+```
+[option]
+SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
+ELEMENTAL_DIR: /opt/nano/rokko
+EIGEN_EXA_LIB: /opt/nano/rokko
+ELPA_LIB: /opt/nano/rokko
+TRILINOS_PREFIX: /opt/nano/rokko
+CMAKE_BUILD_TYPE: Debug
+
+[default]#gcc
+ROKKO_SOLVER_ROOT: $HOME/materiapps/gcc48/rokko-solvers/Debug
+CMAKE_INSTALL_PREFIX: $HOME/materiapps/gcc48/rokko-install/
+
+[clang]
+ROKKO_SOLVER_ROOT: $HOME/materiapps/clang35/rokko-solvers/Debug
+CMAKE_INSTALL_PREFIX: $HOME/materiapps/clang35/rokko-install/
+```
 
 ### スクリプトの実行方法
 あらかじめ、ビルド用ディレクトリにリポジトリのcmake-configのシンボリックリンクを作っておくと良い。
