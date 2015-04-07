@@ -48,11 +48,10 @@ EIGENEXA_ROOTは、eigenexa-2.2b-1/を指す。
 ```
 
 
-### 例：PETSc
+### 例：PETSc（SLEPcで必要）
 #### インストール手順
 機種に合わせて、以下のいずれかを実行
 ```
-sh rokko/3rd-party/install/SLEPc/default.sh
 sh rokko/3rd-party/install/PETSc/macos.sh
 sh rokko/3rd-party/install/PETSc/fx10-interact.sh
 sh rokko/3rd-party/install/PETSc/intel-mkl.sh
@@ -92,7 +91,6 @@ slepc-3.5.3-0/Debug
 #### インストール手順
 機種に合わせて、以下のいずれかを実行
 ```
-sh rokko/3rd-party/install/Trilinos/default.sh
 sh rokko/3rd-party/install/Trilinos/macos.sh
 sh rokko/3rd-party/install/Trilinos/fx10-interact.sh
 sh rokko/3rd-party/install/Trilinos/intel-mkl.sh
