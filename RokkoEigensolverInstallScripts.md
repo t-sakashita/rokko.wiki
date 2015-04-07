@@ -1,7 +1,16 @@
 ## Rokko付属の固有値ソルバのインストールスクリプトの使い方
 
-PREFIX_ROKKO:
+以下のディレクトリにある。
+https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install
 
+### 準備：ソルバのインストール先のディレクトリの作成
+```
+export PREFIX_ROKKO=$HOME/rokko_solvers
+mkdir ${PREFIX_ROKKO}
+```
+
+### EigenExa
+#### ディレクトリ構造
 * eigenexa:  eigenexa-2.2b-1へのリンク
 * eigenexa-2.2b-1/
   * Release
@@ -9,12 +18,17 @@ PREFIX_ROKKO:
   * eigenexavars.sh
 
 
-以下のディレクトリにある。
-https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install
+### PETSc & SLEPcのインストール
+#### インストール手順
+sh rokko/3rd-party/install/SLEPc/default.sh
 
-# PETSc & SLEPcのインストール
-3rd-party/install/SLEPc/default.sh
-リンクを張る。
+SLEPcのインストールスクリプトは機種によらず共通（PETScインストール時の設定を自動で取り込むため）
 ```
-bash ./link.sh
+sh rokko/3rd-party/install/SLEPc/default.sh
 ```
+リンクを張る：
+```
+sh rokko/3rd-party/install/SLEPc/link.sh
+```
+
+#### ディレクトリ構造
