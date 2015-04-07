@@ -13,9 +13,9 @@ mkdir ${PREFIX_ROKKO}
 インストールスクリプト
 * macos.sh　Macで、LAPACK/BLASとして、Accelerate Frameworkを使う場合のスクリプト
 * intel-mkl.sh　インテルコンパイラでMKLを使う場合のスクリプト。コンパイラはmpiccなどのラッパーがある場合はそれを用いる。MPIラッパーがない場合は、iccを使い、MPI用のリンクオプションを検出する。
-
 * fx10.sh  「京」・FX10でのインストールスクリプト
 * centos.sh　Redhat系Linuxでのインストール方法。LAPACK/BLASは、yumコマンドでインストールされたものを使う。
+実行する際にいるディレクトリは、どこでも良い。（カレントディレクトリが汚されることはない。）
 LD_LIBRARY_PATHにパスを通す。（動的ライブラリの場合、必要）
 
 インストールスクリプト実行後に実行するスクリプト
@@ -67,10 +67,14 @@ EIGENEXA_ROOTは、eigenexa-2.2b-1/を指す。
 ```
 
 
-### PETSc & SLEPcのインストール
+### PETScのインストール
 #### インストール手順
+機種に合わせて、以下のいずれかを実行
 sh rokko/3rd-party/install/SLEPc/default.sh
-
+sh rokko/3rd-party/install/PETSc/macos.sh
+sh rokko/3rd-party/install/PETSc/fx10-interact.sh
+sh rokko/3rd-party/install/PETSc/intel-mkl.sh
+sh rokko/3rd-party/install/PETSc/centos.sh
 SLEPcのインストールスクリプトは機種によらず共通（PETScインストール時の設定を自動で取り込むため）
 ```
 sh rokko/3rd-party/install/SLEPc/default.sh
