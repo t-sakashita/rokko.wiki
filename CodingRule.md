@@ -18,6 +18,6 @@ double_precisionを使う。
 
 **コマンドライン引数の取得**
 
-command_argument_count, get_command_argumentは、Fortran2003からの機能なので、使用して良い。  
-Rokkoでは、iso_c_bindingを用いるため、Fortran2003での仕様が前提となっている。  
+command_argument_count, get_command_argumentは、Fortran2003からの機能である。  
+Rokkoでは、Fortran2003からの機能であるiso_c_bindingを用いているため、問題ない。
 参考: http://www.nag-j.co.jp/fortran/tips/tips_GetCommandArgument.html
