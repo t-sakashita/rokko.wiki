@@ -1,17 +1,15 @@
 ## Rokko付属の固有値ソルバのインストールスクリプトの使い方
 
-Rokkoのリポジトリにある：
-[3rd-party/install](https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install)
-
 ### 準備：ソルバのインストール先のディレクトリの作成
 ```
 export PREFIX_ROKKO=$HOME/rokko_solvers
 mkdir ${PREFIX_ROKKO}
 ```
 
-### ディレクトリの構造
-ソルバごとのディレクトリに、以下のスクリプトがある。
-ユーザが実行するインストールスクリプト
+### スクリプトの仕様
+[3rd-party/install](https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install)に、ソルバごとに同じ名前で以下のスクリプトがある。
+
+ユーザが実行するインストールスクリプト：
 * macos.sh　Macで、LAPACK/BLASとして、Accelerate Frameworkを使う場合のスクリプト
 * intel-mkl.sh　インテルコンパイラでMKLを使う場合のスクリプト。コンパイラはmpiccなどのラッパーがある場合はそれを用いる。MPIラッパーがない場合は、iccを使い、MPI用のリンクオプションを検出する。
 * fx10.sh  「京」・FX10でのインストールスクリプト
@@ -27,34 +25,15 @@ LD_LIBRARY_PATHにパスを通す。（動的ライブラリの場合、必要�
 * *.patch  自動であてられるパッチ（主に「京」/FX10用）
 * version.sh　インストールするソルバのバージョン番号、パッチのバージョン番号を与える
 
-
-${PREFIX_ROKKO}/rokkoenv.d
-```
-eigenexavars.sh@ -> rokko_solvers/eigenexa/eigenexavars.sh
-petscvars.sh@ -> rokko_solvers/petsc/petscvars.sh
-slepcvars.sh@ -> rokko_solvers/slepc/slepcvars.sh
-```
-
-${PREFIX_ROKKO}/rokkoenv-Debug.d/
-```
-eigenexavars.sh@ -> /rokko_solvers/eigenexa/Debug/eigenexavars.sh
-petscvars.sh@ -> /rokko_solvers/petsc/Debug/petscvars.sh
-slepcvars.sh@ -> /rokko_solvers/slepc/Debug/slepcvars.sh
-```
-${PREFIX_ROKKO}/rokkoenv-Release.d/
-```
-eigenexavars.sh@ -> /rokko_solvers/eigenexa/Release/eigenexavars.sh
-petscvars.sh@ -> /rokko_solvers/petsc/Release/petscvars.sh
-slepcvars.sh@ -> /rokko_solvers/slepc/Release/slepcvars.sh
-```
-
+インストール先のディレクトリ名：
 ```
 固有値ソルバ名-ソルバのバージョン-パッチのバージョン
 ```
+EigenEXaの場合：$PREFIX_ROKKO/eigenexa-2.2b-1
+注：パッチのバージョンは、パッチ無しを0として数える。
 
-$PREFIX_ROKKO/eigenexa-$EIGENEXA_VERSION-$EIGENEXA_PATCH_VERSION
 
-### EigenExa
+### 例：EigenExa
 #### ディレクトリ構造
 * eigenexa:  eigenexa-2.2b-1へのリンク
 * eigenexa-2.2b-1/
@@ -90,8 +69,9 @@ petsc-3.5.2-0/Debug
 
 
 ### 例：SLEPc
+#### インストール手順
 まず、PETScをインストールしておく。
-SLEPcのインストールスクリプトは機種によらず共通（PETScインストール時の設定を自動で取り込むため）
+SLEPcのインストールスクリプトは、機種によらず共通（PETScインストール時の設定を自動で取り込むため）：
 ```
 sh rokko/3rd-party/install/SLEPc/default.sh
 ```
@@ -99,7 +79,7 @@ sh rokko/3rd-party/install/SLEPc/default.sh
 ```
 sh rokko/3rd-party/install/SLEPc/link.sh
 ```
-
+#### ディレクトリ構造
 ```
 slepc/　slepc-3.5.3-0/へのシンボリックリンク
 slepc-3.5.3-0/Debug
@@ -108,6 +88,27 @@ slepc-3.5.3-0/Debug
 ```
 
 ### 例：Trilinos
+
+${PREFIX_ROKKO}/rokkoenv.d
+```
+eigenexavars.sh@ -> rokko_solvers/eigenexa/eigenexavars.sh
+petscvars.sh@ -> rokko_solvers/petsc/petscvars.sh
+slepcvars.sh@ -> rokko_solvers/slepc/slepcvars.sh
+```
+
+## link.shによって張られるシンボリックリンク
+${PREFIX_ROKKO}/rokkoenv-Debug.d/
+```
+eigenexavars.sh@ -> /rokko_solvers/eigenexa/Debug/eigenexavars.sh
+petscvars.sh@ -> /rokko_solvers/petsc/Debug/petscvars.sh
+slepcvars.sh@ -> /rokko_solvers/slepc/Debug/slepcvars.sh
+```
+${PREFIX_ROKKO}/rokkoenv-Release.d/
+```
+eigenexavars.sh@ -> /rokko_solvers/eigenexa/Release/eigenexavars.sh
+petscvars.sh@ -> /rokko_solvers/petsc/Release/petscvars.sh
+slepcvars.sh@ -> /rokko_solvers/slepc/Release/slepcvars.sh
+```
 
 ## Tips
 コンパイラごとにソルバのインストールディレクトリを分ける事もできる。
