@@ -18,7 +18,7 @@ mkdir ${PREFIX_ROKKO}
 LD_LIBRARY_PATHにパスを通す。（動的ライブラリの場合、必要）
 
 インストールスクリプト実行後に実行するスクリプト
-* link.sh　_ROOTという環境変数を作成。リンクを張る。
+* link.sh　ライブラリ名_ROOTという環境変数を作成。リンクを張る。
 
 内部で使用されるスクリプト（ユーザは直接実行しない。）
 * setup.sh   ダウンロード（できる場合）と解凍を行う。必要な場合、富士通コンパイラ向けのパッチの適用も行う。
@@ -89,6 +89,24 @@ slepc-3.5.3-0/Debug
 ```
 
 ### 例：Trilinos
+#### インストール手順
+機種に合わせて、以下のいずれかを実行
+```
+sh rokko/3rd-party/install/Trilinos/default.sh
+sh rokko/3rd-party/install/Trilinos/macos.sh
+sh rokko/3rd-party/install/Trilinos/fx10-interact.sh
+sh rokko/3rd-party/install/Trilinos/intel-mkl.sh
+sh rokko/3rd-party/install/Trilinos/centos.sh
+```
+
+#### ディレクトリ構造
+```
+petsc/　petsc-3.5.2-0/へのリンク
+petsc-3.5.2-0/Debug
+             /Release
+             /petsccvars.sh
+```
+
 
 ${PREFIX_ROKKO}/rokkoenv.d
 ```
