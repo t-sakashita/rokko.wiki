@@ -70,18 +70,12 @@ EIGENEXA_ROOTは、eigenexa-2.2b-1/を指す。
 ### PETScのインストール
 #### インストール手順
 機種に合わせて、以下のいずれかを実行
+```
 sh rokko/3rd-party/install/SLEPc/default.sh
 sh rokko/3rd-party/install/PETSc/macos.sh
 sh rokko/3rd-party/install/PETSc/fx10-interact.sh
 sh rokko/3rd-party/install/PETSc/intel-mkl.sh
 sh rokko/3rd-party/install/PETSc/centos.sh
-SLEPcのインストールスクリプトは機種によらず共通（PETScインストール時の設定を自動で取り込むため）
-```
-sh rokko/3rd-party/install/SLEPc/default.sh
-```
-リンクを張る：
-```
-sh rokko/3rd-party/install/SLEPc/link.sh
 ```
 
 #### ディレクトリ構造
@@ -95,8 +89,17 @@ petsc-3.5.2-0/Debug
 
 
 ### SLEPcのインストール
+SLEPcのインストールスクリプトは機種によらず共通（PETScインストール時の設定を自動で取り込むため）
 ```
-slepc/　slepc-3.5.3-0/へのリンク
+sh rokko/3rd-party/install/SLEPc/default.sh
+```
+リンクを張る：
+```
+sh rokko/3rd-party/install/SLEPc/link.sh
+```
+
+```
+slepc/　slepc-3.5.3-0/へのシンボリックリンク
 slepc-3.5.3-0/Debug
              /Release
              /slepcvars.sh
