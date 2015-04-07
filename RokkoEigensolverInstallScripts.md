@@ -29,7 +29,8 @@ LD_LIBRARY_PATHにパスを通す。（動的ライブラリの場合、必要�
 ```
 固有値ソルバ名-ソルバのバージョン-パッチのバージョン
 ```
-EigenEXaの場合：$PREFIX_ROKKO/eigenexa-2.2b-1
+EigenExaの場合：$PREFIX_ROKKO/eigenexa-2.2b-1
+
 注：パッチのバージョンは、パッチ無しを0として数える。
 
 
