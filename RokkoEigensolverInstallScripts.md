@@ -106,6 +106,8 @@ petsc-3.5.2-0/Debug
 ```
 
 
+## link.shによって張られるシンボリックリンク
+DebugやReleaseの親ディレクトリ
 ${PREFIX_ROKKO}/rokkoenv.d
 ```
 eigenexavars.sh@ -> rokko_solvers/eigenexa/eigenexavars.sh
@@ -113,13 +115,15 @@ petscvars.sh@ -> rokko_solvers/petsc/petscvars.sh
 slepcvars.sh@ -> rokko_solvers/slepc/slepcvars.sh
 ```
 
-## link.shによって張られるシンボリックリンク
+デバッグ
 ${PREFIX_ROKKO}/rokkoenv-Debug.d/
 ```
 eigenexavars.sh@ -> /rokko_solvers/eigenexa/Debug/eigenexavars.sh
 petscvars.sh@ -> /rokko_solvers/petsc/Debug/petscvars.sh
 slepcvars.sh@ -> /rokko_solvers/slepc/Debug/slepcvars.sh
 ```
+
+リリース
 ${PREFIX_ROKKO}/rokkoenv-Release.d/
 ```
 eigenexavars.sh@ -> /rokko_solvers/eigenexa/Release/eigenexavars.sh
