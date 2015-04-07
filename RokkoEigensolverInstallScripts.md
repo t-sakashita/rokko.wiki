@@ -68,7 +68,7 @@ EIGENEXA_ROOTは、eigenexa-2.2b-1/を指す。
 ```
 
 
-### PETScのインストール
+### 例：PETSc
 #### インストール手順
 機種に合わせて、以下のいずれかを実行
 ```
@@ -89,7 +89,8 @@ petsc-3.5.2-0/Debug
 
 
 
-### SLEPcのインストール
+### 例：SLEPc
+まず、PETScをインストールしておく。
 SLEPcのインストールスクリプトは機種によらず共通（PETScインストール時の設定を自動で取り込むため）
 ```
 sh rokko/3rd-party/install/SLEPc/default.sh
@@ -105,6 +106,8 @@ slepc-3.5.3-0/Debug
              /Release
              /slepcvars.sh
 ```
+
+### 例：Trilinos
 
 ## Tips
 コンパイラごとにソルバのインストールディレクトリを分ける事もできる。
