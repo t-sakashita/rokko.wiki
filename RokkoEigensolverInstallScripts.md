@@ -33,6 +33,13 @@ sh rokko/3rd-party/install/SLEPc/link.sh
 
 #### ディレクトリ構造
 ```
+petsc/　petsc-3.5.2-0/へのリンク
+petsc-3.5.2-0/Debug
+             /Release
+             /petsccvars.sh
+```
+
+```
 slepc/　slepc-3.5.3-0/へのリンク
 slepc-3.5.3-0/Debug
              /Release
