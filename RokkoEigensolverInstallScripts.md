@@ -25,6 +25,19 @@ LD_LIBRARY_PATHにパスを通す。（動的ライブラリの場合、必要�
 * *.patch  自動であてられるパッチ（主に「京」/FX10用）
 * version.sh　インストールするソルバのバージョン番号を与える
 
+${PREFIX_ROKKO}/rokkoenv-Debug.d/
+```
+eigenexavars.sh@ -> /rokko_solvers/eigenexa/Debug/eigenexavars.sh
+petscvars.sh@ -> /rokko_solvers/petsc/Debug/petscvars.sh
+slepcvars.sh@ -> /rokko_solvers/slepc/Debug/slepcvars.sh
+```
+${PREFIX_ROKKO}/rokkoenv-Release.d/
+```
+eigenexavars.sh@ -> /rokko_solvers/eigenexa/Release/eigenexavars.sh
+petscvars.sh@ -> /rokko_solvers/petsc/Release/petscvars.sh
+slepcvars.sh@ -> /rokko_solvers/slepc/Release/slepcvars.sh
+```
+
 ```
 固有値ソルバ名-ソルバのバージョン-パッチのバージョン
 ```
