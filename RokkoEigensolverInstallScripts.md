@@ -11,8 +11,9 @@ mkdir ${PREFIX_ROKKO}
 
 ### ディレクトリの構造
 インストールスクリプト
-* macos.sh
-* intel-mkl.sh
+* macos.sh　Macで、LAPACK/BLASとして、Accelerate Frameworkを使う場合のスクリプト
+* intel-mkl.sh　インテルコンパイラでMKLを使う場合のスクリプト。コンパイラはmpiccなどのラッパーがある場合はそれを用いる。MPIラッパーがない場合は、iccを使い、MPI用のリンクオプションを検出する。
+
 * fx10.sh  「京」・FX10でのインストールスクリプト
 * centos.sh　Redhat系Linuxでのインストール方法。LAPACK/BLASは、yumコマンドでインストールされたものを使う。
 LD_LIBRARY_PATHにパスを通す。（動的ライブラリの場合、必要）
@@ -23,7 +24,7 @@ LD_LIBRARY_PATHにパスを通す。（動的ライブラリの場合、必要�
 内部で使用されるスクリプト（ユーザは直接実行しない。）
 * setup.sh   ダウンロード（できる場合）と解凍を行う。必要な場合、パッチの適用も行う。
 * *.patch  自動であてられるパッチ（主に「京」/FX10用）
-* version.sh　インストールするソルバのバージョン番号を与える
+* version.sh　インストールするソルバのバージョン番号、パッチのバージョン番号を与える
 
 ${PREFIX_ROKKO}/rokkoenv-Debug.d/
 ```
