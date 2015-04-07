@@ -33,6 +33,7 @@ EigenExaの場合：$PREFIX_ROKKO/eigenexa-2.2b-1
 
 注：パッチのバージョンは、パッチ無しを0として数える。
 
+ビルド時に、$HOME/buildにRelase, Debug用にディレクトリを作る。
 
 ### 例：EigenExa
 #### ディレクトリ構造
