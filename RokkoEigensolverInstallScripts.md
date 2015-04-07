@@ -7,7 +7,7 @@ mkdir ${PREFIX_ROKKO}
 ```
 
 ### スクリプトの仕様
-[3rd-party/install](https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install)に、ソルバごとに同じ名前で以下のスクリプトがある。
+[3rd-party/install](https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install)に、ソルバごとに以下のように同じ名前のスクリプトがある。
 
 ユーザが実行するインストールスクリプト：
 * macos.sh　Macで、LAPACK/BLASとして、Accelerate Frameworkを使う場合のスクリプト
