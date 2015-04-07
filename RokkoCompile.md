@@ -37,7 +37,7 @@ OpenMP_CXX_FLAGS: -fopenmp
 OpenMP_C_FLAGS:  -fopenmp
 ```
 
-###　build-rokko.confの例１
+### build-rokko.confの例１
 ```
 [option]
 SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
