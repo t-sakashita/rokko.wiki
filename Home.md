@@ -5,6 +5,7 @@ Welcome to the rokko wiki!
 * [MKL版ScaLAPACKのインストール](wiki/MKLScaLAPACKInstall)
 * [ELPAのコンパイル](wiki/ELPACompile)
 * [Macでの固有値ソルバのインストール](wiki/MacSolverInstall)
+* [Rokko付属の固有値ソルバのインストールスクリプトの使い方](wiki/RokkoEigensolverInstallScripts)
 
 ## Rokkoについて
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
