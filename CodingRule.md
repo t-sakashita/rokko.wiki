@@ -1,5 +1,9 @@
 ## Rokkoコーディングルール
 
+### C++
+
+### C
+
 ### Fortran
 **倍精度の宣言**  
 double_precisionを使う。
