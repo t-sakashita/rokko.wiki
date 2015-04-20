@@ -1,7 +1,9 @@
 ## ソルバの互換性について
 
 ### 密行列
-EigenExa > ScaLAPACK > 
+EigenExa > ELPA=Elemental=ScaLAPACK
+
+EigenExaは、local leading dimensionに関するパディングが必要である。
 
 ### 疎行列
 
