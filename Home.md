@@ -20,6 +20,8 @@ Welcome to the rokko wiki!
   PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
 
+* [ソルバの互換性について]
+
 * [未整理情報](wiki/UnorderedInfo)
 
 * [行列](wiki/Matrix)
