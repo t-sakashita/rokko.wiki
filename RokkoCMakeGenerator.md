@@ -88,6 +88,8 @@ CMakeに与える引数
 ```
 SCALAPACK_DIR/lib
 SCALAPACK_ROOT/Debug/lib, SCALAPACK_ROOT/Release/lib
+```
+
 ### ライブラリ名までのフルパスを指定
 ```
 SCALAPACK_LIB: $HOME/materiapps/clang35/rokko_solvers/scalapack-2.0.2-0/Debug/lib/libscalapack.dylib
