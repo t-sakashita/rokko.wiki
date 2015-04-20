@@ -9,6 +9,8 @@ Welcome to the rokko wiki!
 
 ## Rokkoについて
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
+* [Rokko付属のCMake生成スクリプトを用いたコンパイル方法](wiki/RokkoCMakeGenerator)
+
 * [密行列の対角化関数の入出力](wiki/DenseIO)
 
 * [固有値ソルバに渡すパラメータ](wiki/RokkoParametersToSolvers)
