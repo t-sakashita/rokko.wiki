@@ -20,7 +20,7 @@ Welcome to the rokko wiki!
   PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
 
-* [ソルバの互換性について]
+* [ソルバの互換性について](wiki/SolverCompatibility)
 
 * [未整理情報](wiki/UnorderedInfo)
 
