@@ -83,14 +83,22 @@ make -j 14
 ```
 
 ## 固有値ソルバの検出
-CMakeに与える引数
-### ライブラリがあるディレクトルを指定
+CMakeに与えるオプションは、以下の通り
+* ライブラリがあるディレクトルを指定
 ```
 SCALAPACK_DIR/lib
 SCALAPACK_ROOT/Debug/lib, SCALAPACK_ROOT/Release/lib
 ```
+例：
+```
+SCALAPACK_DIR: $HOME/materiapps/clang35/rokko_solvers/scalapack-2.0.2-0/
+```
 
-### ライブラリ名までのフルパスを指定
+```
+SCALAPACK_LIB: $HOME/materiapps/clang35/rokko_solvers/scalapack-2.0.2-0/Debug/lib
+```
+
+* ライブラリ名までのフルパスを指定
 ```
 SCALAPACK_LIB: $HOME/materiapps/clang35/rokko_solvers/scalapack-2.0.2-0/Debug/lib/libscalapack.dylib
 ```
