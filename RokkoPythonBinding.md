@@ -7,9 +7,9 @@ sudo pip install mpi4py
 ```
 モジュールの検索パスの設定
 ```
-export PYTHONPATH=${PYTHONPATH}:${HOME}/materiapps/clang35/rokko-install/lib
+export PYTHONPATH=${PYTHONPATH}:${HOME}/rokko-install/lib
 ```
-上記のように、rokko.pyがある場所を指定している。
+Rokkoのインストールディレクトリにrokko.pyがある。
 
 ### サンプルプログラムの実行
 Python Bindingを用いたサンプルプログラムは、Rokkoのリポジトリ（ソースコード）のsample_pythonディレクトリにある。
