@@ -7,6 +7,7 @@ rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-con
 * #以降はコメントを意味する。
 
 ### build.confの例
+#### GNUコンパイラの場合
 ```
 [option]
 CMAKE_CXX_COMPILER: mpicxx
@@ -18,6 +19,22 @@ CMAKE_Fortran_FLAGS:
 #BOOST_INCLUDE_DIR: ~/Downloads/boost_1_53_0
 OpenMP_CXX_FLAGS: -fopenmp
 OpenMP_C_FLAGS:  -fopenmp
+```
+#### 富士通コンパイラの場合
+```
+BLAS_LIBRARY: -SSL2BLAMP
+BUILD_Python_BINDING: OFF
+CMAKE_CXX_COMPILER: mpiFCCpx
+CMAKE_CXX_FLAGS: "-Kfast -KPIC -Xg -mt"
+CMAKE_C_COMPILER: mpifccpx
+CMAKE_C_FLAGS: "-Kfast -KPIC -Xg -mt"
+CMAKE_Fortran_COMPILER: mpifrtpx
+CMAKE_Fortran_FLAGS: "-Kfast -KPIC -mt”
+LAPACK_LIBRARY: -SSL2BLAMP
+OpenMP_CXX_FLAGS: -Kopenmp
+OpenMP_C_FLAGS: -Kopenmp
+SCALAPACK_LIB: "-SCALAPACK -SSL2BLAMP”
+USE_CXX_LINKER: ON
 ```
 
 ### build-rokko.confの例１
