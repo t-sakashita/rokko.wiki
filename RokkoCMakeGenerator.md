@@ -49,7 +49,7 @@ CMAKE_BUILD_TYPE: Debug
 CMAKE_INSTALL_PREFIX: $HOME/rokko_install
 ```
 
-### build-rokko.confの例２（コンパイラ等の違いによる場合分けもできる。）
+### build-rokko.confの例２（第２引数による場合分け）
 ```
 [option]
 SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
@@ -67,6 +67,8 @@ CMAKE_INSTALL_PREFIX: $HOME/materiapps/gcc48/rokko-install/
 ROKKO_SOLVER_ROOT: $HOME/materiapps/clang35/rokko-solvers/Debug
 CMAKE_INSTALL_PREFIX: $HOME/materiapps/clang35/rokko-install/
 ```
+cmake-config実行時の第２引数により、コンパイラ等の違いによる場合分けができる。
+上記の例では、コンパイラごとにソルバの場所`ROKKO_SOLVER_ROOT`とインストールディレクトリ`CMAKE_INSTALL_PREFIX`を分けている。
 
 ### スクリプトの実行方法
 あらかじめ、ビルド用ディレクトリにリポジトリのcmake-configのシンボリックリンクを作っておくと良い。
