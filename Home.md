@@ -35,6 +35,7 @@ Welcome to the rokko wiki!
 * [Gitの使い方メモ](wiki/GitUsage)
 
 ### TITPACK2について
+* [TITPACK2の解読メモ](wiki/TITPACK2Memo)
 
 ## Rokko開発者向け情報
 * [Rokko開発者向け情報](wiki/InfoDeveloper)
