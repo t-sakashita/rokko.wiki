@@ -1,10 +1,13 @@
 ## Rokko付属のCMake生成スクリプトを用いたコンパイル方法
+CMakeのコマンドライン引数は長くなるので、再利用可能なように、パラメータの一覧を整理しておきたい。
 
 ##「cmakeを実行するスクリプト」を生成
 rokko/misc/cmake-generatorの中にあるpythonスクリプトであるcmake-configを用いる．
 * build.conf: 使用するコンパイラコマンド等を記す．マシン、コンパイラに依存。Rokko以外でも使用する。
 * build-rokko.conf: Rokkoで使用する固有値ソルバ等を指定する．
 * #以降はコメントを意味する。
+* CMakeのオプションは、アルファベット順に並び替えて書かれる。
+* cmake-*.shが生成される。
 
 ### build.confの例
 #### GNUコンパイラの場合
