@@ -25,3 +25,6 @@ double_precisionを使う。
 command_argument_count, get_command_argumentは、Fortran2003からの機能である。  
 Rokkoでは、Fortran2003からの機能であるiso_c_bindingを用いているため、問題ない。
 参考: http://www.nag-j.co.jp/fortran/tips/tips_GetCommandArgument.html
+
+**Fortranの参考HP**
+http://www.research.kobe-u.ac.jp/csi-viz/members/kageyama/lectures/H22_FY2010_former/ComputationalScience/2_1_f95a.html#gbd2e67e
