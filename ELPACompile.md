@@ -1,3 +1,6 @@
+# 入手
+http://elpa.rzg.mpg.de
+
 # ELPAのコンパイル
 
 * elpa のアーカイブの作成方法
