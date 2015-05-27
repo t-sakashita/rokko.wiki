@@ -7,5 +7,5 @@
 |          | GNU   | OpenBLAS, ATLAS, netlib |
 |          | Clang | OpenBLAS, ATLAS, netlib |
 | MacBook  | Intel | MKL, ACML, OpenBLAS, ATLAS, netlib |
-|          | GNU   | veclib, OpenBLAS, ATLAS, netlib |
-|          | Clang | veclib, OpenBLAS, ATLAS, netlib |
+|          | GNU   | framework Accelerate, OpenBLAS, ATLAS, netlib |
+|          | Clang | framework Accelerate, OpenBLAS, ATLAS, netlib |
