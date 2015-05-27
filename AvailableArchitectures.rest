@@ -1,5 +1,11 @@
 ## 動作確認をしたアーキテクチャ
 
 
-| マシン | コンパイラ | LAPACK/BLAS |
-| K / FX10 | Fujitsu | SSL2 |
+| マシン   | コンパイラ | LAPACK/BLAS |
+| K / FX10 | Fujitsu | SSL2, netlib |
+| Linux    | Intel | MKL, ACML, OpenBLAS, ATLAS, netlib |
+|          | GNU   | OpenBLAS, ATLAS, netlib |
+|          | Clang | OpenBLAS, ATLAS, netlib |
+| MacBook  | Intel | MKL, ACML, OpenBLAS, ATLAS, netlib |
+|          | GNU   | veclib, OpenBLAS, ATLAS, netlib |
+|          | Clang | veclib, OpenBLAS, ATLAS, netlib |
