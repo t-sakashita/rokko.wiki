@@ -19,6 +19,8 @@ Welcome to the rokko wiki!
 
 * [RokkoのPython binding](wiki/RokkoPythonBinding)
 
+* [引用について](wiki/RokkoCitation)
+
 ## 固有値解法の情報
 * [固有値解法とソルバ](wiki/EigenvalueAlgorithms)
 
