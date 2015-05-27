@@ -8,6 +8,8 @@ Welcome to the rokko wiki!
 * [Rokko付属の固有値ソルバのインストールスクリプトの使い方](wiki/RokkoEigensolverInstallScripts)
 
 ## Rokkoについて
+* [動作確認をしたアーキテクチャ](wiki/AvailableArchitectures)
+
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * [Rokko付属のCMake生成スクリプトを用いたコンパイル方法](wiki/RokkoCMakeGenerator)
 
