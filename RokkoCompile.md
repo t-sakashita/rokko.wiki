@@ -17,3 +17,8 @@
     6. /opt/rokko/
     7. /opt/
 
+### IntelコンパイラにおけるBLACSの自動検出
+ScaLAPACKの通信ライブラリBLASCSは、MPIの実装ごとに異なる。
+Intelコンパイラでは、あらかじめ、用意されている。
+
+Rokkoでは、使用可能なBLACSの実装が自動で検出される。
