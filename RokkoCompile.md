@@ -17,9 +17,13 @@
     6. /opt/rokko/
     7. /opt/
 
+### CMakeのオプション
+* BUILD_EXAMPLES
+* BUILD_C_BINDING
+* BUILD_Fortran_BINDING
+
 ### IntelコンパイラにおけるBLACSの自動検出
 ScaLAPACKの通信ライブラリBLASCSは、MPIの実装ごとに異なる。
 Intelコンパイラでは、あらかじめ、用意されている。
 
 Rokkoでは、CMake実行時にBLACSの命令を含むテストプログラムを実行してエラーを検出することで、使用可能なBLACSのライブラリを決定している。
-
