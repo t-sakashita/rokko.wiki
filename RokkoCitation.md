@@ -7,5 +7,8 @@ Rokkoを用いた成果を発表する場合は、Rokkoだけでなく、使用�
 * PETSc
 http://www.mcs.anl.gov/petsc/documentation/referencing.html
 
+* SLEPc
+http://slepc.upv.es/material/refer.htm
+
 * Elemental
 http://libelemental.org/citing/
