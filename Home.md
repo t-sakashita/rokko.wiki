@@ -9,33 +9,22 @@ Welcome to the rokko wiki!
 
 ## Rokkoについて
 * [動作確認をしたアーキテクチャ](wiki/AvailableArchitectures)
-
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * [Rokko付属のCMake生成スクリプトを用いたコンパイル方法](wiki/RokkoCMakeGenerator)
-
 * [密行列の対角化関数の入出力](wiki/DenseIO)
-
 * [固有値ソルバに渡すパラメータ](wiki/RokkoParametersToSolvers)
-
 * [RokkoのPython binding](wiki/RokkoPythonBinding)
-
 * [引用について](wiki/RokkoCitation)
 
 ## 固有値解法の情報
 * [固有値解法とソルバ](wiki/EigenvalueAlgorithms)
-
 * チュートリアル資料  
   PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
-
 * [ソルバの互換性について](wiki/SolverCompatibility)
-
 * [未整理情報](wiki/UnorderedInfo)
-
 * [行列](wiki/Matrix)
-
 * [Rokkoコーディングルール](wiki/CodingRule)
-
 * [Gitの使い方メモ](wiki/GitUsage)
 
 ### TITPACK2について
@@ -43,3 +32,4 @@ Welcome to the rokko wiki!
 
 ## Rokko開発者向け情報
 * [Rokko開発者向け情報](wiki/InfoDeveloper)
+* [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
