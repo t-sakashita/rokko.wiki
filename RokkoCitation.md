@@ -12,3 +12,6 @@ http://slepc.upv.es/material/refer.htm
 
 * Elemental
 http://libelemental.org/citing/
+
+* ELPA
+http://elpa.rzg.mpg.de/publications
