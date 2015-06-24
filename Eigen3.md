@@ -18,8 +18,8 @@ http://eigen.tuxfamily.org/dox/group__TopicStorageOrders.html
 *distribured_matrixクラス*
 * 今の実装は、ただの配列であって、Eigen3のMatrix型を使っていない。
 * Eigen3を使うようにする？
+* Eigen3の行列を使えば、各プロセスごとの行列成分の表示にEigen::Matrixのストリームを援用できる。表示フォーマットの整形に便利。
 * MapクラスのStrideを使って、EigenExaのように、ldimと異なるldaを実現する？
-
 
 ### Ref
 http://eigen.tuxfamily.org/dox/classEigen_1_1Ref.html
