@@ -26,3 +26,11 @@ git cat-file -p ブランチ名:ファイルパス名
 git log --graph --branches --pretty=format:"%d [%h] \"%s\""
 ```
 参考：http://qiita.com/edo_m18/items/fc2f6a82d4f18948f8ca
+
+### mergeのドライラン
+トピックブランチ（branchとする）が統合ブランチ（今、そこにいるとする）に既に完全に取り込まれているかを調べる。
+```
+git merge --no-commit --no-ff branch
+git reset --hard HEAD
+```
+
