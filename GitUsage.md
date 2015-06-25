@@ -20,3 +20,9 @@ git log --oneline --abbrev-commit --merges
 ```
 git cat-file -p ブランチ名:ファイルパス名
 ```
+
+### ブランチの派生を視覚化
+```
+git log --graph --branches --pretty=format:"%d [%h] \"%s\""
+```
+参考：http://qiita.com/edo_m18/items/fc2f6a82d4f18948f8ca
