@@ -15,6 +15,9 @@
 abstolの符号により、
 * 符号が正：２分法
 * 符号が負：QR法。収束しない場合は２分法
+
+LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
+http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
 > 
 If all eigenvalues are desired and ABSTOL is less than or equal to
 zero, then call DSTERF or DORGTR and SSTEQR. If this fails for
@@ -27,9 +30,6 @@ set to twice the underflow threshold 2*DLAMCH('S'), not zero.
 If this routine returns with INFO>0, indicating that some
 eigenvectors did not converge, try setting ABSTOL to
 2*DLAMCH('S').
-
-LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
-http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
 
 ### 共通事項
 以下を、固有値分解を行う行列、固有ベクトルを収める行列について別の値を設定することができる。
