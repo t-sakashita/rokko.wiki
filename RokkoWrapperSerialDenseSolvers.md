@@ -4,6 +4,8 @@
 * lower partのみが使われる。
 * upper partを読むようには、できない。
 
+[Eigen3の行列について](RokkoDeveloperEigen3)
+
 ### LAPACK
 
 * 現在、Rokkoでは、LAPACKのドライバルーチンを呼ぶようになっている。
