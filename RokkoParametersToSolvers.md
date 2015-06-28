@@ -3,6 +3,13 @@
 ### 密行列ソルバについて
 
 #### LAPACK
+| ライブラリ名 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | パラメータ | 作業領域 |
+|:---------|:------|:---------|:--------|:-------|:-------|
+| LAPACK | dsyev | dsyev | QR法
+| LAPACK | dsyevx | dsyevx | ２分法
+| LAPACK | dsyevr | dsyevr | MR3法 | 
+| LAPACK | dsyevd | dsyevd | 分割統治法 |
+
 
 ### 疎行列ソルバについて
 Anasaziのパラメータクラスに渡すパラメータ
