@@ -7,10 +7,10 @@
 #### LAPACK
 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ |
 |:---------|:------|:---------|:--------|:-------|:-------|
-| lapack:dsyev, lapack:qr | dsyev | QR法 | matrix_type(uplow) | |
+| lapack:dsyev lapack:qr | dsyev | QR法 | matrix_type(uplow) | |
 | lapack:dsyevx | dsyevx | ２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail |
-| lapack:dsyevr, lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, isuppz |
-| lapack:dsyevd, lapack:dc | dsyevd | 分割統治法 | matrix_type(uplow) | |
+| lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, isuppz |
+| lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | matrix_type(uplow) | |
 
 * いずれのルーチンも、固有値のみ、固有値・固有ベクトルを選べる。
 * いずれのルーチンも、必須の入力パラメータは、固有値、（求める場合）固有値ベクトル。
