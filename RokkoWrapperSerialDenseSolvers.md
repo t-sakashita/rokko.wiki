@@ -16,7 +16,7 @@ abstolの符号により、
 * 符号が正：２分法
 * 符号が負：QR法。収束しない場合は２分法
 
-LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
+ソースコード中のコメントより：
 http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
 > If all eigenvalues are desired and ABSTOL is less than or equal to zero, then call DSTERF or DORGTR and SSTEQR. If this fails for some eigenvalue, then try DSTEBZ.
 > Otherwise, call DSTEBZ and, if eigenvectors are desired, SSTEIN.
@@ -27,7 +27,7 @@ If this routine returns with INFO>0, indicating that some eigenvectors did not c
 
 #### dsyevrの出力引数issupzの謎
 * 行列がブロックにsplitする場合に関係ある？
-LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
+ソースコード中のコメントより：
 http://www.netlib.org/lapack/explore-3.1.1-html/cstegr.f.html
 
 > This is relevant in the case when the matrix is split. 
