@@ -1,12 +1,12 @@
 ### 密行列ソルバについて
 
 #### LAPACK
-| ライブラリ名 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ |
+| Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ |
 |:---------|:------|:---------|:--------|:-------|:-------|
-| LAPACK | dsyev | dsyev | QR法 | matrix_type(uplow) | |
-| LAPACK | dsyevx | dsyevx | ２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail |
-| LAPACK | dsyevr | dsyevr | MR3法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, isuppz |
-| LAPACK | dsyevd | dsyevd | 分割統治法 | matrix_type(uplow) | |
+| lapack:dsyev | dsyev | QR法 | matrix_type(uplow) | |
+| lapack:dsyevx | dsyevx | ２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail |
+| lapack:dsyevr | dsyevr | MR3法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, isuppz |
+| lapack:dsyevd | dsyevd | 分割統治法 | matrix_type(uplow) | |
 
 * いずれのルーチンも、入力パラメータ（必須）は、なし。
 * 出力パラメータは、infoを除く。
