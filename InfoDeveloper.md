@@ -1,8 +1,4 @@
-# 開発者向け情報
-
-## Git関連
-* [Gitコマンドの省略法](GitOmit)
-
+# 未整理（開発者向け情報）
 
 * [Eigen3](RokkoDeveloperEigen3)
 
