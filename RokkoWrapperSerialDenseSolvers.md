@@ -13,11 +13,11 @@ LAPACKルーチンのマニュアル（ソースコード中のコメント）
 http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
 
 ### 共通事項
+固有値分解を行う行列、固有ベクトルを収める行列において、以下を異なる値が設定できるようになっている。
 * 固有ベクトル一本のサイズ
  * column-majorでは、列数。row-majorでは、行数を意味する。
  * LAPACKの入力パラメータ'N'
  * Eigen3では、innterSize()
-
 * 固有ベクトルの数
  * column-majorでは、列数。row-majorでは、行数を意味する。
  * LAPACKの入力パラメータ'N'
