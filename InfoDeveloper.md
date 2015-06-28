@@ -18,7 +18,7 @@ http://trilinos.org/docs/r11.10/packages/epetra/doc/html/index.html
 上記のように、trilinos.orgでアクセスできる。  
 なお、Google検索で出てくる昔のサーバtrilinos.sandia.govは死んでいる。
 
-## 全部コンパイルする前に，make installする
+## 全部コンパイルせずに，make installする
 sampleやtestのビルドには時間がかかる。  
 インストールだけやりたい場合に先に行いたい場合には、以下を使う。
 ```
