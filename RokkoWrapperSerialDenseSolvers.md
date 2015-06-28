@@ -31,7 +31,7 @@ If this routine returns with INFO>0, indicating that some
 eigenvectors did not converge, try setting ABSTOL to
 2*DLAMCH('S').
 
-#### dsyevrの引数issupzの謎
+#### dsyevrの出力引数issupzの謎
 * 行列がブロックにsplitする場合に関係ある？
 LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
 http://www.netlib.org/lapack/explore-3.1.1-html/cstegr.f.html
