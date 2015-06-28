@@ -5,8 +5,8 @@
 #### LAPACK
 | ライブラリ名 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | パラメータ | 作業領域 |
 |:---------|:------|:---------|:--------|:-------|:-------|
-| LAPACK | dsyev | dsyev | QR法
-| LAPACK | dsyevx | dsyevx | ２分法
+| LAPACK | dsyev | dsyev | QR法 | 
+| LAPACK | dsyevx | dsyevx | ２分法 | upper_limit, lower_limit, abstol
 | LAPACK | dsyevr | dsyevr | MR3法 | 
 | LAPACK | dsyevd | dsyevd | 分割統治法 |
 
