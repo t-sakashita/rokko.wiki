@@ -29,6 +29,8 @@ http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
  * verboseレベルを用意
 * 表示する事項
  * 選択したソルバで使われなかったパラメータ
+* ソルバのヘルプ関数を用意
+ * 必須パラメータ、オプションパラメータを出力
 
 
 
