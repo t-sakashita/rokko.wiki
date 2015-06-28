@@ -14,10 +14,10 @@
 #### LAPACK
 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
 |:---------|:------|:---------|:--------|:-------|:-------|
-| lapack:dsyev lapack:qr | dsyev | QR法 | uplow | なし | LAPACKのデフォルト
+| lapack:dsyev lapack:qr | dsyev | QR法 | uplow | なし | LAPACKの引数なしのデフォルト
 | lapack:dsyevx | dsyevx | QR法/２分法 | upper_limit, lower_limit, abstol, uplow | m, ifail | abstol>0のとき、２分法のみ, abstol<0のとき、QR法+2分法
 | lapack:bisection | dsyevx | ２分法 | upper_limit, lower_limit, abstol, uplow | m, ifail |
-| lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, uplow | m, isuppz |
+| lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, uplow | m, isuppz | LAPACKの固有値範囲指定ありのデフォルト
 | lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | uplow | なし |
 
 * いずれのルーチンも、固有値のみ、固有値・固有ベクトルを選べる。どちらを求めるかは、diagonalize関数に渡す引数で決まる。
