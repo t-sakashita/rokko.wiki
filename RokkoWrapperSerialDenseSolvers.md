@@ -18,13 +18,16 @@ http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
 以下を、固有値分解を行う行列、固有ベクトルを収める行列について別の値を設定することができる。
 * 固有ベクトル一本のサイズ
  * column-majorでは、行数。row-majorでは、列数。
- * LAPACKの入力パラメータ'N'
- * Eigen3では、innterSize()
+ * LAPACKの場合、入力パラメータ'N'
+ * Eigen3の場合
+  * column-majorではrows()。row-majorではcols()。
+  * innterSize()で求められる。
 * 固有ベクトルの数
  * column-majorでは、列数。row-majorでは、行数。
- * LAPACKの出力パラメータm
- * rows()
- * Eigen3では、outerSize()を使うべき
+ * LAPACKの場合、出力パラメータm
+ * Eigen3の場合
+  * column-majorではcols()。row-majorではrows()。
+  * outerSize()で求められる。
 
 ### Todo
 * verboseオプション
