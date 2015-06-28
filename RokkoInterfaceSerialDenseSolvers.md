@@ -28,7 +28,7 @@
 #### 共通の入力パラメータ
 | Rokkoのパラメータ名 | LAPACKのパラメータ名 | 型 | 意味 | 値 |
 |:---------|:------|:---------|:--------|:-------|:-------|
-| uplow | uplow | std::string(charも変換して格納) | 上三角と下三角のうちどちらが読まれるか | upper(U), lower(L) |
+| uplow | uplow | std::string(charや文字列は変換して格納) | 上三角と下三角のうちどちらが読まれるか | upper(U), lower(L) |
 | abstol | abstol | double | 
 | upper_limit | iu | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
 |             | vu | double | 求めたい固有値の範囲の上限 |
