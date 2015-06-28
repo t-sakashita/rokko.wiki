@@ -3,19 +3,19 @@
 * diagonalize関数のオーバーライドを使って、できるだけ引数の数を減らす。
 
 #### Eigen3
-| Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ |
+| Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
 |:---------|:------|:---------|:--------|:-------|:-------|
-| eigen3（なし） | SelfAdjointEigensolver | QR法 | なし | なし |
+| eigen3（なし） | SelfAdjointEigensolver | QR法 | なし | なし | Eigen3のデフォルト
 
 
 #### LAPACK
 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
 |:---------|:------|:---------|:--------|:-------|:-------|
-| lapack:dsyev lapack:qr | dsyev | QR法 | uplow | |
+| lapack:dsyev lapack:qr | dsyev | QR法 | uplow | なし | LAPACKのデフォルト
 | lapack:dsyevx | dsyevx | QR法/２分法 | upper_limit, lower_limit, abstol, uplow | m, ifail | abstol>0のとき、２分法のみ, abstol<0のとき、QR法+2分法
 | lapack:bisection | dsyevx | ２分法 | upper_limit, lower_limit, abstol, uplow | m, ifail |
 | lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, uplow | m, isuppz |
-| lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | uplow | |
+| lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | uplow | なし |
 
 * いずれのルーチンも、固有値のみ、固有値・固有ベクトルを選べる。どちらを求めるかは、diagonalize関数に渡す引数で決まる。
 * いずれのルーチンも、必須の入力パラメータは、固有値、（求める場合）固有値ベクトル。
