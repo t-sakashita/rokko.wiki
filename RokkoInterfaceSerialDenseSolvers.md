@@ -21,14 +21,15 @@
 * dsyevx, dsyevrはabstolをパラメータとしてとる。省略すると、最適な値が設定されるので、省略することを推奨。
 
 #### 共通の入力パラメータ
-| Rokkoのパラメータ名 | LAPACKのパラメータ名 | 型 | 意味 |
+| Rokkoのパラメータ名 | LAPACKのパラメータ名 | 型 | 意味 | 値 |
 |:---------|:------|:---------|:--------|:-------|:-------|
-| matrix_type | uplow | char | 上三角と下三角のうちどちらが読まれるか
+| uplow | uplow | std::string(charも変換して格納) | 上三角と下三角のうちどちらが読まれるか | upper(U), lower(L) |
 | abstol | abstol | double | 
-| upper_limit | iu | int |
-|             | vu | double |
-| lower_limit | il | int |
-|             | vl | double |
-| verbose     | なし | bool | Rokko側で用意した表示ルーチン。ソルバに設定した入力パラメータ、エラーの詳細を表示。
-* 何も指定しない場合、全固有値（またはベクトルも）求める。
-* `upper_limit`と`lower_limit'の型は同じである必要がある。
+| upper_limit | iu | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
+|             | vu | double | 求めたい固有値の範囲の上限 |
+| lower_limit | il | int |　求めたい固有値の番号の上限（番号は昇順につけられる） |
+|             | vl | double | 求めたい固有値の範囲の下限 |
+| verbose     | なし | bool | Rokko側で用意した表示ルーチン。ソルバに設定した入力パラメータ、エラーの詳細を表示。|
+
+* 何も指定しない場合、全固有値（またはベクトルも）を求める。
+* `upper_limit`と`lower_limit`の型は同じである必要がある。
