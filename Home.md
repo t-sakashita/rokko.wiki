@@ -18,9 +18,7 @@ Welcome to the rokko wiki!
 * [Rokko付属のCMake生成スクリプトを用いたコンパイル方法](wiki/RokkoCMakeGenerator)
 
 ## Rokkoのデザインの検討
-* [固有値ソルバに渡すパラメータ](wiki/RokkoParametersToSolvers)
-* [RokkoのPython binding](wiki/RokkoPythonBinding)
-* [Rokkoコーディングルール](wiki/CodingRule)
+
 
 ## 固有値解法の情報
 * [固有値解法とソルバ](wiki/EigenvalueAlgorithms)
