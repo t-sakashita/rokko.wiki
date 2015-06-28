@@ -29,6 +29,6 @@
 |             | vu | double |
 | lower_limit | il | int |
 |             | vl | double |
-
+| verbose     | なし | bool | Rokko側で用意した表示ルーチン。ソルバに設定した入力パラメータ、エラーの詳細を表示。
 * 何も指定しない場合、全固有値（またはベクトルも）求める。
 * `upper_limit`と`lower_limit'の型は同じである必要がある。
