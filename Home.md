@@ -17,8 +17,10 @@ Welcome to the rokko wiki!
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * [Rokko付属のCMake生成スクリプトを用いたコンパイル方法](wiki/RokkoCMakeGenerator)
 
-## Rokkoのデザインの検討
 
+
+* [RokkoのPython binding](wiki/RokkoPythonBinding)
+* [Rokkoコーディングルール](wiki/CodingRule)
 
 ## 固有値解法の情報
 * [固有値解法とソルバ](wiki/EigenvalueAlgorithms)
