@@ -1,10 +1,5 @@
 Welcome to the rokko wiki!
 
-* チュートリアル資料  
-  PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
-  LaTeXソース: http://github.com/cmsi/rokko-tutorial/
-* [引用について](wiki/RokkoCitation)
-
 ## 固有値ソルバのインストール
 * [固有値ソルバのインストールされているコンピュータとそのインストール場所](https://docs.google.com/spreadsheet/pub?key=0Aj5PAnoVBnOedGlXVVUwMm1VeEVoVlJIWVdOYjRaU2c&single=true&gid=3&output=html)
 * [MKL版ScaLAPACKのインストール](wiki/MKLScaLAPACKInstall)
@@ -17,8 +12,11 @@ Welcome to the rokko wiki!
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * [Rokko付属のCMake生成スクリプトを用いたコンパイル方法](wiki/RokkoCMakeGenerator)
 
-
-
+## チュートリアル
+* チュートリアル資料  
+  PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
+  LaTeXソース: http://github.com/cmsi/rokko-tutorial/
+* [引用について](wiki/RokkoCitation)
 * [RokkoのPython binding](wiki/RokkoPythonBinding)
 * [Rokkoコーディングルール](wiki/CodingRule)
 
