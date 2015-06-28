@@ -31,6 +31,7 @@ Welcome to the rokko wiki!
 * [Rokkoのデザインの検討](wiki/RokkoInterfaceDiscussion)
 * Git関連
  * [Gitの使い方メモ](wiki/GitUsage)
+ * [Gitコマンドの省略法](GitOmit)
 * [TITPACK2の解読メモ](wiki/TITPACK2Memo)
 * [未整理（Rokko開発者向け情報）](wiki/InfoDeveloper)
 * [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
