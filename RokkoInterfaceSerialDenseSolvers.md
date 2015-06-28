@@ -5,10 +5,10 @@
 
 #### Eigen3
 #### LAPACK
-| Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ |
+| Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
 |:---------|:------|:---------|:--------|:-------|:-------|
 | lapack:dsyev lapack:qr | dsyev | QR法 | matrix_type(uplow) | |
-| lapack:dsyevx | dsyevx | QR法 ２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail |
+| lapack:dsyevx | dsyevx | QR法/２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail | ２分法abstol>0のとき、２分法のみ, abstol<0のとき、QR法+2分法
 | lapack:bisection | dsyevx | ２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail |
 | lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, isuppz |
 | lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | matrix_type(uplow) | |
