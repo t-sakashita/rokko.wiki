@@ -29,3 +29,6 @@
 |             | vu | double |
 | lower_limit | il | int |
 |             | vl | double |
+
+* 何も指定しない場合、全固有値（またはベクトルも）求める。
+* `upper_limit`と`lower_limit'の型は同じである必要がある。
