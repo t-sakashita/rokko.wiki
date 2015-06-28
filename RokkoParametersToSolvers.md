@@ -9,5 +9,9 @@
 
 
 
+固有値を収める型
+* localized_vector
+* std::vector
+* double*
 
 
