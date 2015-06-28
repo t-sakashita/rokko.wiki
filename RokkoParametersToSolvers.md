@@ -16,5 +16,5 @@ http://slepc.upv.es/documentation/current/docs/manualpages/EPS/EPSType.html
 
 ## parametersクラスの実装上のメモ
 ### mapの値に、stringではなくboost::Anyを用いた理由
-* stringに変換して格納すると、floatとdouble、charとchar*の区別ができない。
+* stringに変換して格納すると、floatとdouble、charとchar*の区別ができないため。
 
