@@ -3,6 +3,7 @@ Welcome to the rokko wiki!
 * チュートリアル資料  
   PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
   LaTeXソース: http://github.com/cmsi/rokko-tutorial/
+* [引用について](wiki/RokkoCitation)
 
 ## 固有値ソルバのインストール
 * [固有値ソルバのインストールされているコンピュータとそのインストール場所](https://docs.google.com/spreadsheet/pub?key=0Aj5PAnoVBnOedGlXVVUwMm1VeEVoVlJIWVdOYjRaU2c&single=true&gid=3&output=html)
@@ -20,7 +21,6 @@ Welcome to the rokko wiki!
 * [固有値ソルバに渡すパラメータ](wiki/RokkoParametersToSolvers)
 * [RokkoのPython binding](wiki/RokkoPythonBinding)
 * [Rokkoコーディングルール](wiki/CodingRule)
-* [引用について](wiki/RokkoCitation)
 
 ## 固有値解法の情報
 * [固有値解法とソルバ](wiki/EigenvalueAlgorithms)
