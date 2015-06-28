@@ -16,6 +16,7 @@ Welcome to the rokko wiki!
 * [密行列の対角化関数の入出力](wiki/DenseIO)
 * [固有値ソルバに渡すパラメータ](wiki/RokkoParametersToSolvers)
 * [RokkoのPython binding](wiki/RokkoPythonBinding)
+* [Rokkoコーディングルール](wiki/CodingRule)
 * [引用について](wiki/RokkoCitation)
 
 ## 固有値解法の情報
@@ -26,7 +27,7 @@ Welcome to the rokko wiki!
 * [ソルバの互換性について](wiki/SolverCompatibility)
 * [未整理情報](wiki/UnorderedInfo)
 * [行列](wiki/Matrix)
-* [Rokkoコーディングルール](wiki/CodingRule)
+
 
 
 ### TITPACK2について
