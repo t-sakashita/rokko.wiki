@@ -24,3 +24,11 @@ http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
  * rows()
  * Eigen3では、outerSize()を使うべき
 
+### Todo
+* verboseオプション
+ * verboseレベルを用意
+* 表示する事項
+ * 選択したソルバで使われなかったパラメータ
+
+
+
