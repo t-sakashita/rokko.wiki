@@ -12,6 +12,9 @@
 * Todo: 直接、三重対角化や三重対角行列向け固有値ルーチン(`dstebz`など)を呼び出さないと使えない機能があるかも。
 
 #### dsyevx
+abstolの符号により、
+* 符号が正：２分法
+* 符号が負：QR法。収束しない場合は２分法
 > 
 If all eigenvalues are desired and ABSTOL is less than or equal to
 zero, then call DSTERF or DORGTR and SSTEQR. If this fails for
