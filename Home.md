@@ -34,5 +34,4 @@ Welcome to the rokko wiki!
  * [Gitコマンドの省略法](GitOmit)
 * [ビルド方法（advanced）](RokkoDeveloperBuilding)
 * [未整理（Rokko開発者向け情報）](wiki/InfoDeveloper)
-* [未整理（Rokko開発者向け情報）](wiki/InfoDeveloper)
 * [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
