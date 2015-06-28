@@ -18,8 +18,7 @@ abstolの符号により、
 
 LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
 http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
-> 
-If all eigenvalues are desired and ABSTOL is less than or equal to zero, then call DSTERF or DORGTR and SSTEQR. If this fails for some eigenvalue, then try DSTEBZ.
+> If all eigenvalues are desired and ABSTOL is less than or equal to zero, then call DSTERF or DORGTR and SSTEQR. If this fails for some eigenvalue, then try DSTEBZ.
 > Otherwise, call DSTEBZ and, if eigenvectors are desired, SSTEIN.
 
 > Eigenvalues will be computed most accurately when ABSTOL is set to twice the underflow threshold 2*DLAMCH('S'), not zero.
@@ -30,6 +29,7 @@ If this routine returns with INFO>0, indicating that some eigenvectors did not c
 * 行列がブロックにsplitする場合に関係ある？
 LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
 http://www.netlib.org/lapack/explore-3.1.1-html/cstegr.f.html
+
 > This is relevant in the case when the matrix is split. 
 
 ### 共通事項
