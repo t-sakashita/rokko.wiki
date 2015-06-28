@@ -27,11 +27,12 @@ Welcome to the rokko wiki!
 * [未整理情報](wiki/UnorderedInfo)
 * [行列](wiki/Matrix)
 * [Rokkoコーディングルール](wiki/CodingRule)
-* [Gitの使い方メモ](wiki/GitUsage)
+
 
 ### TITPACK2について
 * [TITPACK2の解読メモ](wiki/TITPACK2Memo)
 
 ## Rokko開発者向け情報
+* [Gitの使い方メモ](wiki/GitUsage)
 * [Rokko開発者向け情報](wiki/InfoDeveloper)
 * [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
