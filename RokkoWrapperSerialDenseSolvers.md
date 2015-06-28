@@ -11,23 +11,22 @@
 * 現在、Rokkoでは、LAPACKのドライバルーチンを呼ぶようになっている。
 * Todo: 直接、三重対角化や三重対角行列向け固有値ルーチン(`dstebz`など)を呼び出さないと使えない機能があるかも。
 
-LAPACKルーチンのマニュアル（ソースコード中のコメント）
-http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
-
 #### dsyevx
 > 
 If all eigenvalues are desired and ABSTOL is less than or equal to
-  zero, then call DSTERF or DORGTR and SSTEQR. If this fails for
-  some eigenvalue, then try DSTEBZ.
-
+zero, then call DSTERF or DORGTR and SSTEQR. If this fails for
+some eigenvalue, then try DSTEBZ.
 Otherwise, call DSTEBZ and, if eigenvectors are desired, SSTEIN.
 
 > 
 Eigenvalues will be computed most accurately when ABSTOL is
-  set to twice the underflow threshold 2*DLAMCH('S'), not zero.
-  If this routine returns with INFO>0, indicating that some
-  eigenvectors did not converge, try setting ABSTOL to
-  2*DLAMCH('S').
+set to twice the underflow threshold 2*DLAMCH('S'), not zero.
+If this routine returns with INFO>0, indicating that some
+eigenvectors did not converge, try setting ABSTOL to
+2*DLAMCH('S').
+
+LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
+http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
 
 ### 共通事項
 以下を、固有値分解を行う行列、固有ベクトルを収める行列について別の値を設定することができる。
