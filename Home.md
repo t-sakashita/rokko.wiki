@@ -29,8 +29,6 @@ Welcome to the rokko wiki!
 * [未整理情報](wiki/UnorderedInfo)
 * [行列](wiki/Matrix)
 
-
-
 ### TITPACK2について
 * [TITPACK2の解読メモ](wiki/TITPACK2Memo)
 
