@@ -31,7 +31,12 @@ If this routine returns with INFO>0, indicating that some
 eigenvectors did not converge, try setting ABSTOL to
 2*DLAMCH('S').
 
-#### dsyevrのissupzの謎
+#### dsyevrの引数issupzの謎
+* 行列がブロックにsplitする場合に関係ある？
+LAPACKルーチンのマニュアル（ソースコード中のコメント）より：
+http://www.netlib.org/lapack/explore-3.1.1-html/cstegr.f.html
+>
+This is relevant in the case when the matrix is split. 
 
 ### 共通事項
 以下を、固有値分解を行う行列、固有ベクトルを収める行列について別の値を設定することができる。
