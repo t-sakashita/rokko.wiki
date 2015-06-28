@@ -8,6 +8,7 @@
 | lapack:dsyevr | dsyevr | MR3法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, isuppz |
 | lapack:dsyevd | dsyevd | 分割統治法 | matrix_type(uplow) | |
 
+* いずれのルーチンも、固有値のみ、固有値・固有ベクトルを選べる。
 * いずれのルーチンも、入力パラメータ（必須）は、なし。
 * 出力パラメータは、infoを除く。
 * dsyevx, dsyevrはabstolをパラメータとしてとる。省略すると、最適な値が設定されるので、省略することを推奨。
