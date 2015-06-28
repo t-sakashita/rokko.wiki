@@ -22,9 +22,8 @@
 | Rokkoのパラメータ名 | LAPACKのパラメータ名 | 型 | 意味 |
 |:---------|:------|:---------|:--------|:-------|:-------|
 | matrix_type | uplow | char | 上三角と下三角のうちどちらが読まれるか
-| abstol | 同じ
-| upper_limit | vu | int |
-|        |    | double |
-| lower_limit | vl | int |
-
-| lower_limit | il
+| abstol | abstol | double | 
+| upper_limit | iu | int |
+|             | vu | double |
+| lower_limit | il | int |
+|             | vl | double |
