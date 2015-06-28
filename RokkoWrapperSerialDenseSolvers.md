@@ -9,7 +9,7 @@
 ### LAPACK
 
 * 現在、Rokkoでは、LAPACKのドライバルーチンを呼ぶようになっている。
-* 直接、三重対角化や三重対角行列向け固有値ルーチン(`dstebz`など)を呼び出さないと使えない機能があるかも。
+* Todo: 直接、三重対角化や三重対角行列向け固有値ルーチン(`dstebz`など)を呼び出さないと使えない機能があるかも。
 
 LAPACKルーチンのマニュアル（ソースコード中のコメント）
 http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
