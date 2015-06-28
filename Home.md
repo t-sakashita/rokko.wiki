@@ -30,7 +30,7 @@ Welcome to the rokko wiki!
 * [行列](wiki/Matrix)
 
 ## Rokko開発者向け情報
-* [Rokkoのデザインの検討](wiki/RokkoDesignDiscussion)
+* [Rokkoのデザインの検討](wiki/RokkoInerfaceDiscussion)
 * [Gitの使い方メモ](wiki/GitUsage)
 * [TITPACK2の解読メモ](wiki/TITPACK2Memo)
 * [Rokko開発者向け情報](wiki/InfoDeveloper)
