@@ -8,3 +8,16 @@
 
 * 現在、Rokkoでは、LAPACKのドライバルーチンを呼ぶようになっている。
 * 直接、三重対角化や三重対角行列向け固有値ルーチン(`dstebz`など)を呼び出さないと使えない機能があるかも。
+
+### 共通事項
+* 固有ベクトル一本のサイズ
+ * column-majorでは、列数。row-majorでは、行数を意味する。
+ * LAPACKの入力パラメータ'N'
+ * Eigen3では、innterSize()
+
+* 固有ベクトルの数
+ * column-majorでは、列数。row-majorでは、行数を意味する。
+ * LAPACKの入力パラメータ'N'
+ * rows()
+ * Eigen3では、outerSize()を使うべき
+
