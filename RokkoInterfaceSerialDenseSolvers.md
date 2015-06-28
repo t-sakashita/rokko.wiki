@@ -8,7 +8,7 @@
 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
 |:---------|:------|:---------|:--------|:-------|:-------|
 | lapack:dsyev lapack:qr | dsyev | QR法 | matrix_type(uplow) | |
-| lapack:dsyevx | dsyevx | QR法/２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail | ２分法abstol>0のとき、２分法のみ, abstol<0のとき、QR法+2分法
+| lapack:dsyevx | dsyevx | QR法/２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail | abstol>0のとき、２分法のみ, abstol<0のとき、QR法+2分法
 | lapack:bisection | dsyevx | ２分法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, ifail |
 | lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, matrix_type(uplow) | m, isuppz |
 | lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | matrix_type(uplow) | |
@@ -19,8 +19,12 @@
 * dsyevx, dsyevrはabstolをパラメータとしてとる。省略すると、最適な値が設定されるので、省略することを推奨。
 
 #### 共通の入力パラメータ
-| Rokkoのパラメータ名 | LAPACKのパラメータ名 | 型 | 入力パラメータ（オプション） | 出力パラメータ |
-| matrix_type | uplow | char
+| Rokkoのパラメータ名 | LAPACKのパラメータ名 | 型 | 意味 |
+|:---------|:------|:---------|:--------|:-------|:-------|
+| matrix_type | uplow | char | 上三角と下三角のうちどちらが読まれるか
 | abstol | 同じ
-| upper_limit | ul
+| upper_limit | vu | int |
+|        |    | double |
+| lower_limit | vl | int |
+
 | lower_limit | il
