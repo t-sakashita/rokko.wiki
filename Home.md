@@ -25,7 +25,7 @@ Welcome to the rokko wiki!
 * [密行列の対角化関数の入出力](wiki/DenseIO)
 * [ソルバの互換性について](wiki/SolverCompatibility)
 * [未整理情報](wiki/UnorderedInfo)
-* [行列](wiki/Matrix)
+* [テスト行列](wiki/Matrix)
 
 ## Rokko開発者向け情報
 * [Rokkoのデザインの検討](wiki/RokkoInterfaceDiscussion)
