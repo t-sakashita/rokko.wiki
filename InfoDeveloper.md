@@ -1,8 +1,8 @@
 # 開発者向け情報
 
 ## Git関連
-* [Gitコマンドの省略法](wiki/GitOmit)
-* [Eigen3](wiki/DeveloperEigen3)
+* [Gitコマンドの省略法](GitOmit)
+* [Eigen3](DeveloperEigen3)
 
 ## Trilinos
 ###ドキュメント(Doxygen)生成方法
