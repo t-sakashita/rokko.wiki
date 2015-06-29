@@ -40,13 +40,22 @@ params.set(lower_limit, 1)だったりするかもしれない。
 * double*
 
 ### ソルバラッパーの共通形式
-* 基本形
+各ソルバのラッパーでは、以下の基本形のみを用意する。
+**基本形**
+* 固有値のみ
 ```C++
 int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
             rokko::parameters const& params, timer& timer)
 ```
+* 固有値・固有ベクトル
+```C++
+int diagonalize_r(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
+		  localized_matrix<double, MATRIX_MAJOR>& eigvecs,
+		  rokko::parameters const& params, timer& timer)
+```
 diagonalize関数をオーバーロードする。
 最終的には、上記の「基本形」を呼び出すようにする。
+インターフェースのクラス（serial_dense_solverなど）で、オーバーロードする。
 
 * ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
