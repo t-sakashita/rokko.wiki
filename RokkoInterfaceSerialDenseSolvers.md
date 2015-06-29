@@ -20,6 +20,12 @@
 | lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, uplow | m, isuppz | LAPACKの固有値範囲指定ありのデフォルト
 | lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | uplow | なし |
 
+* uplow
+ * 上三角："upper", 'U'
+ * 下三角："lower", 'L'
+ * LAPACKでは、一文字で良いのに"Upper"を渡すユーザもいる。そのため、最初の一文字だけを見て判断するべき？
+ * 大文字も小文字はどうでも良い。
+
 * いずれのルーチンも、固有値のみ、固有値・固有ベクトルを選べる。どちらを求めるかは、diagonalize関数に渡す引数で決まる。
 * いずれのルーチンも、必須の入力パラメータは、固有値、（求める場合）固有値ベクトル。
 * `info`（returnによる戻り値）を除く出力パラメータを記載。
