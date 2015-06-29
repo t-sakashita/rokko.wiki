@@ -40,10 +40,13 @@ params.set(lower_limit, 1)だったりするかもしれない。
 * double*
 
 ### ソルバラッパーの共通形式
+* 基本形
 ```C++
 int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
             rokko::parameters const& params, timer& timer)
 ```
+diagonalize関数をオーバーロードする。
+最終的には、上記の「基本形」を呼び出すようにする。
 
 Todo
 * 直前に使ったroutineを、使い回したい事があるか？
