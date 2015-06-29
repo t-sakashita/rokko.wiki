@@ -56,6 +56,7 @@ int diagonalize_r(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 diagonalize関数をオーバーロードする。
 最終的には、上記の「基本形」を呼び出すようにする。
 インターフェースのクラス（serial_dense_solverなど）で、オーバーロードする。
+* diagonalize関数のオーバーロードを使って、できるだけ引数の数を減らす。
 
 * ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
