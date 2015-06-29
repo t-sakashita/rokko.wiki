@@ -4,6 +4,7 @@
 http://eigen.tuxfamily.org/dox/classEigen_1_1SelfAdjointEigenSolver.html
 * lower partのみが使われる。
 * upper partを読むようには、できない。
+* Rokkoでは、eigen3でmatrix_part(plow)が`upper`のとき、実行時エラーを出すようにした。
 
 
 ### LAPACK
@@ -60,5 +61,4 @@ Todo
 * ソルバのヘルプ関数を用意
  * 必須パラメータ、オプションパラメータを出力
 * ソルバに渡す前に、入力パラメータを事前チェックする関数を用意。(LAPACKのエラー出力はわかりづらいため。)
-
 
