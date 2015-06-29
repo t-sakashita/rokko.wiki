@@ -39,6 +39,12 @@ params.set(lower_limit, 1)だったりするかもしれない。
 * std::vector
 * double*
 
+### ソルバラッパーの共通形式
+```C++
+int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
+            rokko::parameters const& params, timer& timer)
+```
+
 Todo
 * 直前に使ったroutineを、使い回したい事があるか？
  * ソルバライブラリごとに、直前に使ったroutine名をクラスのプライベート引数に記録しておく？
