@@ -46,7 +46,7 @@ ABSTOL + EPS * max( |a|,|b| )      ここで、[a,b]は固有値を求める区�
 #### 共通の入力パラメータ
 | Rokkoのパラメータ名 | LAPACKのパラメータ名 | 型 | 意味 | 値 |
 |:---------|:------|:---------|:--------|:-------|:-------|
-| matrix_uplow | uplow | std::string (charや文字列は変換して格納) | 上三角と下三角のうちどちらが読まれるか | upper(U), lower(L) |
+| matrix_part | uplow | std::string (charや文字列は変換して格納) | 上三角と下三角のうちどちらが読まれるか | upper(U), lower(L) |
 | abstol | abstol | double | 
 | upper_index | iu | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
 | upper_value | vu | double | 求めたい固有値の範囲の上限 |
