@@ -47,15 +47,3 @@ diagonalize関数をオーバーロードする。
 ### Todo
 * 直前に使ったroutineを、使い回したい事があるか？
  * ソルバライブラリごとに、直前に使ったroutine名をクラスのプライベート引数に記録しておく？
-
-### 備考
-**`upper_value`と`upper_index`（lower_value`と`lower_index`）を共通にしなかった理由**
-当初、`upper_limit`と`lower_limit`で、以下の型によって自動的に意味を変えようとしていた。
-* int型：求める固有値の番号
-* double型：求める固有値の値の範囲
-* メリット：そうすると、エラーチェックが楽になる。
-* デメリット：整数ではなく倍精度を意味したいのに、うっかりピリオドを忘れてしまうと、意味が変わってしまうため。Kかもしれない。
-```C++
-  params.set("upper_limit", 5.);  // upper_indexを意味
-  params.set("upper_limit", 5);  // upper_valueを意味
-```
