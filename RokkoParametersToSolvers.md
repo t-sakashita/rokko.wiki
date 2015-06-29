@@ -46,7 +46,7 @@ template<typename MATRIX_MAJOR, typename VEC>
 * 派生型の中から、上記の「基本形」を呼び出すようにする。
 * 引数のある・なしで、LAPACKに渡すパラメータを自動判別し、ユーザが渡す入力パラメータを減らせる。
 
-**diagonalize関数の返値**
+**diagonalize関数の戻り値**
 * void型とする。
 * LAPACKのソルバが返すint型のinfoは、例外で返す。
 
