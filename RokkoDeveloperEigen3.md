@@ -6,7 +6,7 @@ http://eigen.tuxfamily.org/dox/group__TopicStorageOrders.html
 
 ### leading dimensionの導入の是非
 行列次元とleading dimensionが一致しない場合も扱えるようにしたい。
-* Mapクラスでは、Strideがそれに当たる。
+* Mapクラス（C++のポインタに行列型を被せる）では、Strideがそれに当たる。
   http://eigen.tuxfamily.org/dox/classEigen_1_1Stride.html
 * Matrixクラスでは、strideを指定できない。MaxRows_はまた別物。
   http://eigen.tuxfamily.org/dox/classEigen_1_1Matrix.html
@@ -23,6 +23,9 @@ http://eigen.tuxfamily.org/dox/group__TopicStorageOrders.html
 * MapクラスのStrideを使って、EigenExaのように、ldimと異なるldaを実現する？
 
 ### Ref
-Eigen3のMatrixクラスやVectorから、新たな行列型を作るためのクラス。
-Strideも設定できる。
-http://eigen.tuxfamily.org/dox/classEigen_1_1Ref.html
+* Eigen3のMatrixクラスやVectorから、新たな行列型を作るためのクラス。
+* Strideも設定できる。
+* http://eigen.tuxfamily.org/dox/classEigen_1_1Ref.html
+
+課題
+* MatrixとMapとRefを共通に扱えるようにする。diagonalize関数をオーバーライドするしかない？
