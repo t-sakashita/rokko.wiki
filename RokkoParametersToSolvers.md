@@ -42,6 +42,9 @@ diagonalize関数をオーバーロードする。
 インターフェースのクラス（serial_dense_solverなど）で、オーバーロードする。
 * diagonalize関数のオーバーロードを使って、できるだけ引数の数を減らす。
 
+* diagonalize関数は、void型とする。
+* LAPACKのソルバが返すint型のinfoは、例外で返す。
+
 * ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
 ### Todo
