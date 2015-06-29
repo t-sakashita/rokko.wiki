@@ -5,6 +5,16 @@
 1. まず、paramtersから、routineを取り出す。
 2. 各ソルバのcore.hppは、routineを見て、if分岐により、呼び出す関数を判断
 
+
+charや文字列で登録したパラメータの取得
+ * LAPACKのrange='A'が該当
+ * `get_string`関数を用いて、std::string型で取り出す。
+ * すると、char型か文字列かによるヌル文字の有無を分けて処理する必要がなくなる。
+ * 取得の際には、`get_string`を使う際には、テンプレートパラメータにより元の型を指定しなくて良い、という利点がある。
+
+`lower_limit`
+params.set(lower_limit, 1)だったりするかもしれない。
+
 固有値ソルバに渡すparamtersクラス
 * params
 * params_out　（出力引数があるソルバの場合）
