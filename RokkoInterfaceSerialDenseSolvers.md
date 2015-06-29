@@ -5,10 +5,7 @@
 #### Eigen3
 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
 |:---------|:------|:---------|:--------|:-------|:-------|
-| eigen3（なし） | SelfAdjointEigensolver | QR法 | なし | なし | Eigen3のデフォルト
-
-* 現在、eigen3では、routineを無視。
-* eigen3:qrとしようか？
+| eigen3:qr | SelfAdjointEigensolver | QR法 | なし | なし | Eigen3のデフォルト
 
 
 #### LAPACK
