@@ -59,3 +59,8 @@ https://github.com/t-sakashita/rokko/blob/develop/sample/sparse/laplacian_mfree_
 
 ### 今後の課題：ラプラシアン行列の理論固有値の求め方。
 おそらく、巡回行列の固有値問題の求め方に近い方法で行える。考え中。
+
+```math
+\left( \sum_{k=1}^n a_k b_k \right)^{!!2} \leq
+\left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
+```
