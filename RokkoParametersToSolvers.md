@@ -13,7 +13,8 @@ charや文字列で登録したパラメータの取得
  * char型か文字列かによるヌル文字の有無を分けて処理する必要がなくなる。
  * テンプレートパラメータ等で元の型を指定しなくて良い。
 
-## 備考：`upper_value`と`upper_index`（lower_value`と`lower_index`）を共通にしなかった理由
+### 備考
+**`upper_value`と`upper_index`（lower_value`と`lower_index`）を共通にしなかった理由**
 当初、`upper_limit`と`lower_limit`で、以下の型によって自動的に意味を変えようとしていた。
 * int型：求める固有値の番号
 * double型：求める固有値の値の範囲
