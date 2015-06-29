@@ -26,14 +26,17 @@
 ### ソルバラッパーの共通形式
 各ソルバのラッパーでは、以下の基本形のみを用意する。
 **基本形**
-* 固有値のみ
-```C++
-int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
-            rokko::parameters const& params, timer& timer)
-```
 * 固有値・固有ベクトル
 ```C++
-int diagonalize_r(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
+template<typename MATRIX_MAJOR, typename VEC>
+void diagonalize(std::string const& routine, localized_matrix<double, MATRIX_MAJOR>& mat, VEC& eigvals,
+                   localized_matrix<double, MATRIX_MAJOR>& eigvecs,
+                   rokko::parameters const& params, timer& timer = *global_timer::instance()) {
+```
+* 固有値のみ
+```C++
+template<typename MATRIX_MAJOR, typename VEC>
+  int diagonalize_r(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 		  localized_matrix<double, MATRIX_MAJOR>& eigvecs,
 		  rokko::parameters const& params, timer& timer)
 ```
