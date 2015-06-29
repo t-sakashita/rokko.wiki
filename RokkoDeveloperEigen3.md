@@ -28,4 +28,4 @@ http://eigen.tuxfamily.org/dox/group__TopicStorageOrders.html
 * http://eigen.tuxfamily.org/dox/classEigen_1_1Ref.html
 
 課題
-* MatrixとMapとRefを共通に扱えるようにする。diagonalize関数をオーバーロードするしかない？
+* MatrixとMapとRefを共通に扱えるようにする。diagonalize関数を引数の型によってオーバーロードするしかない？
