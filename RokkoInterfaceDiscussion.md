@@ -15,4 +15,4 @@
 ## Parametersクラス全般
 * [Parametersクラスについてのメモ](RokkoParameterClass)
 
-[wikiホームへ](wiki)
+[wikiホームへ]()
