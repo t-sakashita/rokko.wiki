@@ -38,10 +38,10 @@
 |:---------|:------|:---------|:--------|:-------|:-------|
 | matrix_uplow | uplow | std::string (charや文字列は変換して格納) | 上三角と下三角のうちどちらが読まれるか | upper(U), lower(L) |
 | abstol | abstol | double | 
-| upper_limit | iu | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
-|             | vu | double | 求めたい固有値の範囲の上限 |
-| lower_limit | il | int |　求めたい固有値の番号の上限（番号は昇順につけられる） |
-|             | vl | double | 求めたい固有値の範囲の下限 |
+| upper_index | iu | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
+| upper_value | vu | double | 求めたい固有値の範囲の上限 |
+| lower_index | il | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
+| lower_value | vl | double | 求めたい固有値の範囲の下限 |
 | verbose     | なし | bool | Rokko側で用意した表示ルーチン。ソルバに設定した入力パラメータ、エラーの詳細を表示。|
 
 * Rokkoのパラメータ名とLAPACKのパラメータ名の両方を、Rokkoでは使えるようにしたい。
