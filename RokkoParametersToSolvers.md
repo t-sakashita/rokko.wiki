@@ -19,14 +19,16 @@ charや文字列で登録したパラメータの取得
   //params.set("lower_limit", 3);
 ```
 
-整数ではなく倍精度を意味したいのに、うっかりピリオドを忘れてしまうかもしれない。
+## 備考：`upper_value`と`upper_index`（lower_value`と`lower_index`）を共通にしなかった理由
+当初、`upper_limit`と`lower_limit`で、以下の型によって自動的に意味を変えようとしていた。
+* int型：求める固有値の番号
+* double型：求める固有値の値の範囲
+* メリット：そうすると、エラーチェックが楽になる。
+* デメリット：整数ではなく倍精度を意味したいのに、うっかりピリオドを忘れてしまうと、意味が変わってしまうため。Kかもしれない。
 ```C++
-  params.set("upper_limit", 5.);
-  params.set("lower_limit", 3.);
+  params.set("upper_limit", 5.);  // upper_indexを意味
+  params.set("upper_limit", 5);  // upper_valueを意味
 ```
-
-`lower_limit`
-params.set(lower_limit, 1)だったりするかもしれない。
 
 固有値ソルバに渡すparamtersクラス
 * params （入力引数）
@@ -63,5 +65,4 @@ diagonalize関数をオーバーロードする。
 Todo
 * 直前に使ったroutineを、使い回したい事があるか？
  * ソルバライブラリごとに、直前に使ったroutine名をクラスのプライベート引数に記録しておく？
-
 
