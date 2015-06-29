@@ -3,6 +3,7 @@
 ### Eigen3の固有値ソルバ
 * lower partのみが使われる。
 * upper partを読むようには、できない。
+http://eigen.tuxfamily.org/dox/classEigen_1_1SelfAdjointEigenSolver.html
 
 ### LAPACK
 
