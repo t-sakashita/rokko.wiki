@@ -1,23 +1,17 @@
 ## 固有値ソルバに渡すパラメータに共通事項
 
-各ソルバライブラリのインターフェース（lapack/core.hppなど）での処理
+### 各ソルバライブラリのインターフェース（lapack/core.hppなど）での処理
 
 1. まず、paramtersから、routineを取り出す。
 2. 各ソルバのcore.hppは、routineを見て、if分岐により、呼び出す関数を判断
 
-
+### パラメータの取得
 charや文字列で登録したパラメータの取得
- * LAPACKのrange='A'が該当
- * `get_string`関数を用いて、std::string型で取り出す。
- * すると、char型か文字列かによるヌル文字の有無を分けて処理する必要がなくなる。
- * 取得の際には、`get_string`を使う際には、テンプレートパラメータにより元の型を指定しなくて良い、という利点がある。
-
-```C++
-  params.set("upper_limit", 1.2);
-  params.set("lower_limit", 0.1);
-  //params.set("upper_limit", 5);
-  //params.set("lower_limit", 3);
-```
+* LAPACKのrange='A'が該当
+* `get_string`関数を用いて、std::string型で取り出す。
+* メリット：
+ * char型か文字列かによるヌル文字の有無を分けて処理する必要がなくなる。
+ * テンプレートパラメータ等で元の型を指定しなくて良い。
 
 ## 備考：`upper_value`と`upper_index`（lower_value`と`lower_index`）を共通にしなかった理由
 当初、`upper_limit`と`lower_limit`で、以下の型によって自動的に意味を変えようとしていた。
@@ -30,13 +24,13 @@ charや文字列で登録したパラメータの取得
   params.set("upper_limit", 5);  // upper_valueを意味
 ```
 
-固有値ソルバに渡すparamtersクラス
+**固有値ソルバに渡すparamtersクラス**
 * params （入力引数）
  * ソルバへのオプションパラメータがない場合、省略可能。その場合、空のparrametersクラスがソルバラッパーに渡される。
 * params_out　（出力引数があるソルバの場合）
  * 与えられない場合は、出力引数は捨てられる。
 
-固有値を収める型
+**固有値を収める型**
 * localized_vector
 * std::vector
 * double*
