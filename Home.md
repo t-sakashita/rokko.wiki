@@ -29,9 +29,11 @@ Welcome to the rokko wiki!
 
 ## Rokko開発者向け情報
 * [Rokkoのデザインの検討](wiki/RokkoInterfaceDiscussion)
+* [未整理（Rokko開発者向け情報）](wiki/InfoDeveloper)
+* [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
+
+## プログラミング全般のTips
 * Git関連
  * [Gitの使い方メモ](wiki/GitUsage)
  * [Gitコマンドの省略法](GitOmit)
 * [ビルド方法（advanced）](RokkoDeveloperBuilding)
-* [未整理（Rokko開発者向け情報）](wiki/InfoDeveloper)
-* [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
