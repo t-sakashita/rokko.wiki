@@ -1,9 +1,10 @@
 ## 逐次密行列ソルバ向けラッパーの実装
 
 ### Eigen3の固有値ソルバ
+http://eigen.tuxfamily.org/dox/classEigen_1_1SelfAdjointEigenSolver.html
 * lower partのみが使われる。
 * upper partを読むようには、できない。
-http://eigen.tuxfamily.org/dox/classEigen_1_1SelfAdjointEigenSolver.html
+
 
 ### LAPACK
 
