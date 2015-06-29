@@ -18,6 +18,13 @@ charや文字列で登録したパラメータの取得
   //params.set("upper_limit", 5);
   //params.set("lower_limit", 3);
 ```
+
+整数ではなく倍精度を意味したいのに、うっかりピリオドを忘れてしまうかもしれない。
+```C++
+  params.set("upper_limit", 5.);
+  params.set("lower_limit", 3.);
+```
+
 `lower_limit`
 params.set(lower_limit, 1)だったりするかもしれない。
 
