@@ -29,9 +29,10 @@ charや文字列で登録したパラメータの取得
 params.set(lower_limit, 1)だったりするかもしれない。
 
 固有値ソルバに渡すparamtersクラス
-* params
+* params （入力引数）
+ * ソルバへのオプションパラメータがない場合、省略可能。その場合、空のparrametersクラスがソルバラッパーに渡される。
 * params_out　（出力引数があるソルバの場合）
-
+ * 与えられない場合は、出力引数は捨てられる。
 
 固有値を収める型
 * localized_vector
