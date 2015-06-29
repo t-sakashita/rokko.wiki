@@ -12,7 +12,7 @@
 #### dsyevx
 abstolの符号により、
 * 符号が正：２分法
-* 符号が負：QR法。固有ベクトルが収束しない場合は２分法
+* 符号が負：QR法
 
 ソースコード中のコメントより：
 http://www.netlib.org/lapack/explore-html/d2/d97/dsyevx_8f.html
