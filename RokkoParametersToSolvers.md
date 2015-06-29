@@ -12,6 +12,12 @@ charや文字列で登録したパラメータの取得
  * すると、char型か文字列かによるヌル文字の有無を分けて処理する必要がなくなる。
  * 取得の際には、`get_string`を使う際には、テンプレートパラメータにより元の型を指定しなくて良い、という利点がある。
 
+```C++
+  params.set("upper_limit", 1.2);
+  params.set("lower_limit", 0.1);
+  //params.set("upper_limit", 5);
+  //params.set("lower_limit", 3);
+```
 `lower_limit`
 params.set(lower_limit, 1)だったりするかもしれない。
 
