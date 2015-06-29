@@ -4,8 +4,6 @@
 * lower partのみが使われる。
 * upper partを読むようには、できない。
 
-[Eigen3のmajorやlocal dimensionについて](RokkoDeveloperEigen3)
-
 ### LAPACK
 
 * 現在、Rokkoでは、LAPACKのドライバルーチンを呼ぶようになっている。
@@ -46,6 +44,11 @@ http://www.netlib.org/lapack/explore-3.1.1-html/cstegr.f.html
  * Eigen3の場合
   * column-majorではcols()。row-majorではrows()。
   * outerSize()で求められる。
+
+注意：上記と、strideはまた別の概念。[Eigen3のmajorやlocal dimensionについて](RokkoDeveloperEigen3)
+
+Todo
+* strideの次元と行列次元が一致しない場合（余白がある場合）も扱えるようにしたい。
 
 ### Todo
 * verboseオプション
