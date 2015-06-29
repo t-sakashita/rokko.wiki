@@ -11,7 +11,7 @@ http://eigen.tuxfamily.org/dox/group__TopicStorageOrders.html
   http://eigen.tuxfamily.org/dox/classEigen_1_1Matrix.html
 
 *localized_matrixクラス*
-* 今の実装、leading dimensionを指定できるようになっていない。
+* 今の実装では、leading dimensionを指定できるようになっていない。
 * LAPACKはleading dimensionを指定できる。
 * Eigen3では、StrideパラメータがあるMapクラスを使う必要あり。
 
