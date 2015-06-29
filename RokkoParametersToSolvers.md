@@ -48,6 +48,7 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 diagonalize関数をオーバーロードする。
 最終的には、上記の「基本形」を呼び出すようにする。
 
+* ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 Todo
 * 直前に使ったroutineを、使い回したい事があるか？
  * ソルバライブラリごとに、直前に使ったroutine名をクラスのプライベート引数に記録しておく？
