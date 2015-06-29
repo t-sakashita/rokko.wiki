@@ -41,9 +41,9 @@ template<typename MATRIX_MAJOR, typename VEC>
 		  localized_matrix<double, MATRIX_MAJOR>& eigvecs,
 		  rokko::parameters const& params, timer& timer)
 ```
-**派生型*
+**派生型**
 * diagonalize関数をオーバーロードする。コーディングを簡単にするため、できるだけ上位のインターフェースのクラス（serial_dense_solverなど）で、オーバーロードする。
-* 派生型野中から、上記の「基本形」を呼び出すようにする。
+* 派生型の中から、上記の「基本形」を呼び出すようにする。
 * 引数のある・なしで、LAPACKに渡すパラメータを自動判別し、ユーザが渡す入力パラメータを減らせる。
 
 **diagonalize関数の返値**
