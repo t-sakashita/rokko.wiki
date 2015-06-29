@@ -23,8 +23,9 @@
 1. まず、paramtersから、routineを取り出す。
 2. 各ソルバのcore.hppは、routineを見て、if分岐により、呼び出す関数を判断
 
-### ソルバラッパーの共通形式
+### ソルバラッパーの引数
 各ソルバのラッパーでは、以下の基本形のみを用意する。
+
 **基本形**
 * 固有値・固有ベクトル
 ```C++
@@ -36,16 +37,17 @@ void diagonalize(std::string const& routine, localized_matrix<double, MATRIX_MAJ
 * 固有値のみ
 ```C++
 template<typename MATRIX_MAJOR, typename VEC>
-  int diagonalize_r(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
+  int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 		  localized_matrix<double, MATRIX_MAJOR>& eigvecs,
 		  rokko::parameters const& params, timer& timer)
 ```
-diagonalize関数をオーバーロードする。
-最終的には、上記の「基本形」を呼び出すようにする。
-インターフェースのクラス（serial_dense_solverなど）で、オーバーロードする。
-* diagonalize関数のオーバーロードを使って、できるだけ引数の数を減らす。
+**派生型*
+* diagonalize関数をオーバーロードする。コーディングを簡単にするため、できるだけ上位のインターフェースのクラス（serial_dense_solverなど）で、オーバーロードする。
+* 派生型野中から、上記の「基本形」を呼び出すようにする。
+* 引数のある・なしで、LAPACKに渡すパラメータを自動判別し、ユーザが渡す入力パラメータを減らせる。
 
-* diagonalize関数は、void型とする。
+**diagonalize関数の返値**
+* void型とする。
 * LAPACKのソルバが返すint型のinfoは、例外で返す。
 
 * ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
