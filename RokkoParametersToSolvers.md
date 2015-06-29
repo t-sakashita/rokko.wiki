@@ -1,29 +1,16 @@
 ## 固有値ソルバに渡すパラメータに共通事項
 
 ### 各ソルバライブラリのインターフェース（lapack/core.hppなど）での処理
-
 1. まず、paramtersから、routineを取り出す。
 2. 各ソルバのcore.hppは、routineを見て、if分岐により、呼び出す関数を判断
 
 ### パラメータの取得
-charや文字列で登録したパラメータの取得
+**charや文字列で登録したパラメータの取得**
 * LAPACKのrange='A'が該当
 * `get_string`関数を用いて、std::string型で取り出す。
 * メリット：
  * char型か文字列かによるヌル文字の有無を分けて処理する必要がなくなる。
  * テンプレートパラメータ等で元の型を指定しなくて良い。
-
-### 備考
-**`upper_value`と`upper_index`（lower_value`と`lower_index`）を共通にしなかった理由**
-当初、`upper_limit`と`lower_limit`で、以下の型によって自動的に意味を変えようとしていた。
-* int型：求める固有値の番号
-* double型：求める固有値の値の範囲
-* メリット：そうすると、エラーチェックが楽になる。
-* デメリット：整数ではなく倍精度を意味したいのに、うっかりピリオドを忘れてしまうと、意味が変わってしまうため。Kかもしれない。
-```C++
-  params.set("upper_limit", 5.);  // upper_indexを意味
-  params.set("upper_limit", 5);  // upper_valueを意味
-```
 
 **固有値ソルバに渡すparamtersクラス**
 * params （入力引数）
@@ -57,7 +44,18 @@ diagonalize関数をオーバーロードする。
 
 * ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
-Todo
+### Todo
 * 直前に使ったroutineを、使い回したい事があるか？
  * ソルバライブラリごとに、直前に使ったroutine名をクラスのプライベート引数に記録しておく？
 
+### 備考
+**`upper_value`と`upper_index`（lower_value`と`lower_index`）を共通にしなかった理由**
+当初、`upper_limit`と`lower_limit`で、以下の型によって自動的に意味を変えようとしていた。
+* int型：求める固有値の番号
+* double型：求める固有値の値の範囲
+* メリット：そうすると、エラーチェックが楽になる。
+* デメリット：整数ではなく倍精度を意味したいのに、うっかりピリオドを忘れてしまうと、意味が変わってしまうため。Kかもしれない。
+```C++
+  params.set("upper_limit", 5.);  // upper_indexを意味
+  params.set("upper_limit", 5);  // upper_valueを意味
+```
