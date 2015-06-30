@@ -39,8 +39,8 @@ http://www.netlib.org/lapack/explore-3.1.1-html/cstegr.f.html
  * column-majorでは、行数。row-majorでは、列数。
  * LAPACKの場合、入力パラメータ'N'
  * Eigen3の場合
-   * column-majorではrows()。row-majorではcols()
-   * innerSize()で求められる。
+    * column-majorではrows()。row-majorではcols()
+    * innerSize()で求められる。
 * 固有ベクトルの数
  * column-majorでは、列数。row-majorでは、行数。
  * LAPACKの場合、出力パラメータm
