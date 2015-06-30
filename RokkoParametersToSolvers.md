@@ -32,15 +32,15 @@
 ```C++
 template<typename MATRIX_MAJOR, typename VEC>
 void diagonalize(std::string const& routine, localized_matrix<double, MATRIX_MAJOR>& mat, VEC& eigvals,
-                   localized_matrix<double, MATRIX_MAJOR>& eigvecs,
-                   rokko::parameters const& params, timer& timer = *global_timer::instance()) {
+                 localized_matrix<double, MATRIX_MAJOR>& eigvecs,
+                 rokko::parameters const& params, timer& timer = *global_timer::instance()) {
 ```
 * 固有値のみ
 ```C++
 template<typename MATRIX_MAJOR, typename VEC>
   int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 		  localized_matrix<double, MATRIX_MAJOR>& eigvecs,
-		  rokko::parameters const& params, timer& timer)
+		  rokko::parameters const& params, timer& timer = *global_timer::instance())
 ```
 **派生型**
 * diagonalize関数をオーバーロードする。コーディングを簡単にするため、できるだけ上位のインターフェースのクラス（serial_dense_solverなど）で、オーバーロードする。
