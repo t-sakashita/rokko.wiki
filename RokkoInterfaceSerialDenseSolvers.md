@@ -13,8 +13,8 @@
 |:---------|:------|:---------|:--------|:-------|:-------|
 | lapack:dsyev lapack:qr | dsyev | QR法 | uplow | なし | LAPACKの引数なしのデフォルト
 | lapack:dsyevx | dsyevx | QR法/２分法 | upper_indexとlower_index（またはupper_valueとlower_value）, abstol, uplow | m, ifail | abstol>0のとき、２分法のみ, abstol<0のとき、QR法
-| lapack:bisection | dsyevx | ２分法 | upper_limit, lower_limit, abstol, uplow | m, ifail |
-| lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_limit, lower_limit, abstol, uplow | m, isuppz | LAPACKの固有値範囲指定ありのデフォルト
+| lapack:bisection | dsyevx | ２分法 | upper_indexとlower_index（またはupper_valueとlower_value）, abstol, uplow | m, ifail |
+| lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_indexとlower_index（またはupper_valueとlower_value）, abstol, uplow | m, isuppz | LAPACKの固有値範囲指定ありのデフォルト
 | lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | uplow | なし |
 
 * uplow
@@ -50,4 +50,3 @@ ABSTOL + EPS * max( |a|,|b| )      ここで、[a,b]は固有値を求める区�
 
 * Rokkoのパラメータ名とLAPACKのパラメータ名の両方を、Rokkoでは使えるようにしたい。
 * 何も引数を指定しない場合、全固有値（と全固有ベクトル）を求める。
-
