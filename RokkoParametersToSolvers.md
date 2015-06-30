@@ -50,7 +50,8 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 
 **diagonalize関数の戻り値**
 * void型とする。
-* LAPACKのソルバが返すint型のinfoは、例外を補足することで受け取れるようにする。
+* LAPACKのソルバが返すint型のinfoは返さない。
+* infoが0でない場合は、エラーメッセージとともに例外を発生させる。ユーザはこれを補足することでinfoを受け取れるようにする。
 
 ### Todo
 * 直前に使ったroutineを、使い回したい事があるか？
