@@ -60,9 +60,10 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
  * インターフェースクラスのinitialize関数は、ソルバライブラリがパースできるようにコマンドライン引数argc, argvをとる。
  * とらないバージョンも作る。（serial_dense_solverは、コマンドライン引数をパースしないため。）
 
-* デフォルトのソルバライブラリも決めておく。
- * serial_dense_solverだと、LAPACK
- * parallel_dense_solverだと、EigenExa
- * parallel_sparse_solverだと、Anasazi?
+* デフォルトのソルバライブラリ
+ * ソルバライブラリの名前を与えないとき、priorityの数字が高いものを選択する。
+  * serial_dense_solverでは、LAPACK
+  * parallel_dense_solverでは、EigenExa
+  * parallel_sparse_solverでは、Anasazi?
 
 
