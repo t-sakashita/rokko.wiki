@@ -4,7 +4,7 @@
 http://eigen.tuxfamily.org/dox/classEigen_1_1SelfAdjointEigenSolver.html
 * lower partのみが使われる。
 * upper partを読むようには、できない。
-* Rokkoでは、eigen3でmatrix_part(plow)が`upper`のとき、実行時エラーを出すようにした。
+* Rokkoでは、eigen3でmatrix_part(またはuplow)が`upper`のとき、実行時エラーを出すようにした。
 
 
 ### LAPACK
