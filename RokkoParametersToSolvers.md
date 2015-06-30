@@ -60,7 +60,7 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 
 * デフォルトのソルバライブラリも決めておく。
  * serial_dense_solverだと、LAPACK
- * serial_dense_solverだと、EigenExa
+ * parallel_dense_solverだと、EigenExa
  * parallel_sparse_solverだと、Anasazi?
 
 
