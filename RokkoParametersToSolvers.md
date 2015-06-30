@@ -48,7 +48,7 @@ template<typename MATRIX_MAJOR, typename VEC>
 
 **diagonalize関数の戻り値**
 * void型とする。
-* LAPACKのソルバが返すint型のinfoは、例外で返す。
+* LAPACKのソルバが返すint型のinfoは、例外を補足することで受け取れるようにする。
 
 * ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
