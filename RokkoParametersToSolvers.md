@@ -22,6 +22,7 @@
 ### 各ソルバライブラリのインターフェース（lapack/core.hppなど）での処理
 1. まず、paramtersから、routineを取り出す。
 2. 各ソルバのcore.hppは、routineを見て、if分岐により、呼び出す関数を判断
+* ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
 ### ソルバラッパーの引数
 各ソルバのラッパーでは、以下の基本形のみを用意する。
@@ -49,8 +50,6 @@ template<typename MATRIX_MAJOR, typename VEC>
 **diagonalize関数の戻り値**
 * void型とする。
 * LAPACKのソルバが返すint型のinfoは、例外を補足することで受け取れるようにする。
-
-* ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
 ### Todo
 * 直前に使ったroutineを、使い回したい事があるか？
