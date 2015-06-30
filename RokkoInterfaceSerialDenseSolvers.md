@@ -44,7 +44,7 @@ ABSTOL + EPS * max( |a|,|b| )      ここで、[a,b]は固有値を求める区�
 | abstol | abstol | double | 
 | upper_index | iu | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
 | upper_value | vu | double | 求めたい固有値の範囲の上限 |
-| lower_index | il | int | 求めたい固有値の番号の上限（番号は昇順につけられる） |
+| lower_index | il | int | 求めたい固有値の番号の下限（番号は昇順につけられる） |
 | lower_value | vl | double | 求めたい固有値の範囲の下限 |
 | verbose     | なし | bool | Rokko側で用意した表示ルーチン。ソルバに設定した入力パラメータ、エラーの詳細を表示。|
 
