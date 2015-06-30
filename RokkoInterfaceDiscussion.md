@@ -10,9 +10,9 @@
 * [逐次密行列](RokkoWrapperSerialDenseSolvers)
 * [疎行列](RokkoWrapperSparseSolvers)
 
-
+## 分散行列のリファクタリング
+* [MPI並列密行列](RokkoRefactorMPIDenseSolvers)
 
 ## Parametersクラス全般
 * [Parametersクラスについてのメモ](RokkoParameterClass)
-
 
