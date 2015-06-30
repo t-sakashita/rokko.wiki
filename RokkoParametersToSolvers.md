@@ -22,6 +22,7 @@
 ### 各ソルバライブラリのインターフェース（lapack/core.hppなど）での処理
 1. まず、paramtersから、routineを取り出す。
 2. 各ソルバのcore.hppは、routineを見て、if分岐により、呼び出す関数を判断
+
 * ルーチン名が、routine引数とparametersの中の両方が与えられた場合は、routine引数の方が使われる。
 
 ### ソルバラッパーの引数
