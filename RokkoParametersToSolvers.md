@@ -56,3 +56,4 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 ### Todo
 * 直前に使ったroutineを、使い回したい事があるか？
  * ソルバライブラリごとに、直前に使ったroutine名をクラスのプライベート引数に記録しておく？
+* initialize関数は、コマンドライン引数argc, argvをとる。とらないバージョンも作る。
