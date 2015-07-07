@@ -1,4 +1,4 @@
-## 逐次密行列ソルバ向けラッパーの実装
+## 密行列ソルバ（逐次版）向けラッパーの実装
 
 ### Eigen3の固有値ソルバ
 http://eigen.tuxfamily.org/dox/classEigen_1_1SelfAdjointEigenSolver.html
