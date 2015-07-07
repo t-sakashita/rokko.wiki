@@ -7,3 +7,7 @@ mapping_bc
  * mapping_global2local:     global address (2dim) ←→ local address (2dim)
  * mapping_local2array:   local address (2dim) ←→ 1 dimensional address of  array (1dim)
 
+MATRIX_MAJORの指定
+* rokko::localized_matrixではテンプレートパラメータで行っている。(Eigen3を継承しているため。)
+* rokko::distributed_matrixでは、コンストラクタに渡すテンプレートパラメータで行うように変更
+整合性がなくなるが、良いか？
