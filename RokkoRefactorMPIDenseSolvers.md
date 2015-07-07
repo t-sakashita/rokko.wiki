@@ -54,7 +54,7 @@ Todo
   * get_m_local()
   * translate_l2g()
   * グリッド関連get_nprow()など
-  * mat.get_mapping().get_m_local()だけでなく、mat.get_m_local()とも書ける。
+ * mat.get_mapping().get_m_local()だけでなく、mat.get_m_local()とも書ける。
 * しないもの
   * set_lld()などdistributed_matrixの初期化時にしか利用せず、ユーザが直接使用することは少ない。
   * このようなメンバ関数に関しては、get_mapping()を通して呼び出すようにする。
