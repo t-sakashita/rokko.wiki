@@ -2,6 +2,12 @@
 
 動機：solverがないと、maping_bcが作れないのは変。
 
+## メインプログラムの書き方
+```c++
+mapping_bc map(dim, g, solver)
+```
+とすると、solverに対する最適なmappingが返される。
+
 ## mapping_bcのリファクタリング
 ### クラスの構造
 **mapping_bc**
