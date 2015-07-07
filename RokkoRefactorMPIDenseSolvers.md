@@ -30,16 +30,21 @@ solverがないと、maping_bcが作れないのは変。
 * そのため、スーパークラスmapping_global2local, mapping_local2arrayのメンバ変数の初期化には、それらのデフォルトコンストラクタが呼び出される。
 * スーパークラスmapping_global2local, mapping_local2arrayの何もしないデフォルトコンストラクタは必要。
 
-**ソルバインターフェースが返す最適なmappingについて**
+**ソルバインターフェースが返す最適なmapping_bcについて**
 * `solver_in.optimized_mapping(g_in, m_global)`の引数がm_global, n_globalのうち片方だけであるのは、今のところ、正方行列をとるソルバしか扱っていないため。
 Todo
 * 非正方行列向けのソルバ（QR分解など）を扱えるように、m_global, n_globalもとれるようにする。
+
+**mapping_global2localのコンストラクタ**
+* m_global, n_globalと（ソルバごとに決まる）mb, nbから、m_local, n_localを計算
+Todo
+* m_global, n_globalとm_local, n_localから、mb, nbを計算（需要はないかもしれないが）引数：(grid const& g_in, int m_global_in, int n_global_in, int m_local_in, int n_local_in) 
 
 ### distributed_matrix
 * mapping_bcをメンバ変数に持つ
 * arrayの実体を持つ
 
-distributed_matrixのメンバ関数
+**distributed_matrixとスーパークラスのメンバ関数**
 * するもの
   * get_m_local(),translate_l2g()などユーザが使う関数は、distributed_matrixにも実装
   * mat.get_mapping().get_m_local()だけでなく、mat.get_m_local()と書ける。
