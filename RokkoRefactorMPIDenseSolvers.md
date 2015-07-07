@@ -3,7 +3,7 @@
 solverがないと、maping_bcが作れないのは変。
 
 ## mapping_bcのリファクタリング
-
+### クラスの構造
 **mapping_bc**
 * mapping_global2local, mapping_local2arrayを継承
 
@@ -18,6 +18,7 @@ solverがないと、maping_bcが作れないのは変。
 **mapping_common_sizes**
 * m_local, n_localのみを扱うクラス
 
+### そのほか
 **MATRIX_MAJORの指定**
 * rokko::localized_matrixではテンプレートパラメータで行っている。(Eigen3を継承しているため。)
 * rokko::distributed_matrixでは、コンストラクタに渡すテンプレートパラメータで行うように変更
@@ -28,6 +29,11 @@ solverがないと、maping_bcが作れないのは変。
 * optimized_mappingを返すコンストラクタは、メンバ変数の初期値の代入で処理ができない。
 * そのため、スーパークラスmapping_global2local, mapping_local2arrayのメンバ変数の初期化には、それらのデフォルトコンストラクタが呼び出される。
 * スーパークラスmapping_global2local, mapping_local2arrayの何もしないデフォルトコンストラクタは必要。
+
+**ソルバインターフェースが返す最適なmappingについて**
+* `solver_in.optimized_mapping(g_in, m_global)`の引数がm_global, n_globalのうち片方だけであるのは、今のところ、正方行列をとるソルバしか扱っていないため。
+Todo
+* 非正方行列向けのソルバ（QR分解など）を扱えるように、m_global, n_globalもとれるようにする。
 
 ### distributed_matrix
 * mapping_bcをメンバ変数に持つ
