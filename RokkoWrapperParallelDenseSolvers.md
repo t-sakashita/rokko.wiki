@@ -17,7 +17,6 @@
 * pdsyevd（Clangでビルド）
 ```
 $ mpirun -np 1 ./frank_mpi_mapping scalapack:pdsyevd
-```
 Eigenvalue decomposition of Frank matrix
 library:routine = scalapack:pdsyevd
 num_procs = 1
