@@ -10,4 +10,9 @@
 
 ### 検討
 * LAPACKの関数pxerblaでメッセージを表示するようにする？
+* ScaLAPACKのラッパーでも、LAPACKE_malloc、lapack_intを使うべきか。
+
+*ソルバのエラー*
+* pdsyevdでは、以下のエラーが出る。
+* pdsyevxでは、Clangコンパイラでは、np=1でエラーとなる。
 
