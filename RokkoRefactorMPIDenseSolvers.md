@@ -50,10 +50,7 @@ Todo
 
 **distributed_matrixとスーパークラスのメンバ関数**
 * distributed_matrixにも実装するもの
- * 以下のように、ユーザが頻繁に使う関数
-   * get_m_local()
-   * translate_l2g()
-   * グリッド関連get_nprow()など
+ * get_m_local(), translate_l2g(), get_nprow()などユーザが頻繁に使う関数
  * mat.get_mapping().get_m_local()だけでなく、mat.get_m_local()とも書ける。
 * しないもの
   * set_lld()などdistributed_matrixの初期化時にしか利用せず、ユーザが直接使用することは少ない。
