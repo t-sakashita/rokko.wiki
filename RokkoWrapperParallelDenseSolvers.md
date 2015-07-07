@@ -40,3 +40,4 @@ mpirun noticed that process rank 0 with PID 10896 on node sakashita exited on si
 --------------------------------------------------------------------------
 zsh: exit 134   mpirun -np 1 ./frank_mpi_mapping scalapack:pdsyevx
 ```
+関係ありそう：http://stackoverflow.com/questions/15038582/c-buffer-overflow-why-is-there-a-constant-number-of-bytes-that-trips-a-segfaul
