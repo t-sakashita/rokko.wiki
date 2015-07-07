@@ -9,5 +9,5 @@
 
 
 ### 検討
-* ScaLAPACKの関数PXERBLAでメッセージを捉えるようにする？
+* LAPACKの関数pxerblaでメッセージを表示するようにする？
 
