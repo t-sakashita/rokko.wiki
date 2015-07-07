@@ -10,4 +10,5 @@ mapping_bc
 MATRIX_MAJORの指定
 * rokko::localized_matrixではテンプレートパラメータで行っている。(Eigen3を継承しているため。)
 * rokko::distributed_matrixでは、コンストラクタに渡すテンプレートパラメータで行うように変更
+ * 無名引数を使って、MATRIX_MAJORを取り出している。（gridクラスと同様）
 整合性がなくなるが、良いか？
