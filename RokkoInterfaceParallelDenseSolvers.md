@@ -19,7 +19,7 @@
 | eigen_exa:tri eigen_exa:eigen_s | eigen_s | 分割統治法（３重対角化を経由） | m_forward, m_backward | なし | 
 | eigen_exa:penta eigen_exa:eigen_sx | eigen_sx | 分割統治法（５重対角化を経由） | m_forward, m_backward | なし | EigenExaのデフォルト
 
-##### 一般化固有値問題
+##### 一般化固有値問題（KMATH_EIGEN_GEVを利用）
 
 #### ELPA
 ##### 標準固有値問題
