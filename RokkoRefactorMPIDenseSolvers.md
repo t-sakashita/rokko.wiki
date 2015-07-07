@@ -2,7 +2,11 @@
 
 solverがないと、maping_bcが作れないのは変。
 
+## mapping_bcのリファクタリング
+
 mapping_bc
+* mapping_global2local, mapping_local2arrayを継承
+
 ２つのクラスに分ける
  * mapping_global2local:     global address (2dim) ←→ local address (2dim)
  * mapping_local2array:   local address (2dim) ←→ 1 dimensional address of  array (1dim)
