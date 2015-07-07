@@ -70,5 +70,6 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 
 * 行列や固有値・固有ベクトルを収める行列も、ポインタでparametersで渡せるようにもしたい。すると、diagonalize関数は、入力と（出力）のパラメータクラス（とtimerクラス）だけを渡せばよいことになる！
 
+* ルーチン名は、eigen_exa:eigen_sxだけでなく、eigen_sxでも良いとするか。そうするには、各ライブラリごとに持っているルーチン名のリストを作っておく必要がある。（さらに、それらのルーチンでコンパイルが通るかをRokkoのCMake時にチェックする？）
 
 
