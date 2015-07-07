@@ -9,6 +9,7 @@
 
 
 #### LAPACK
+##### 標準固有値問題
 | Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
 |:---------|:------|:---------|:--------|:-------|:-------|
 | lapack:dsyev lapack:qr | dsyev | QR法 | uplow | なし | LAPACKの引数なしのデフォルト
@@ -16,6 +17,14 @@
 | lapack:bisection | dsyevx | ２分法 | upper_indexとlower_index（またはupper_valueとlower_value）, abstol, uplow | m, fail | dsyevxをabstol>0として使用
 | lapack:dsyevr lapack:mr3 | dsyevr | MR3法 | upper_indexとlower_index（またはupper_valueとlower_value）, abstol, uplow | m, isuppz | LAPACKの固有値範囲指定ありのデフォルト
 | lapack:dsyevd lapack:dc | dsyevd | 分割統治法 | uplow | なし |
+
+##### 一般化固有値問題
+| Rokkoルーチン名 | 元々のルーチン名 | 解法 | 入力パラメータ（オプション） | 出力パラメータ | 備考
+|:---------|:------|:---------|:--------|:-------|:-------|
+| lapack:dsygv lapack:qr | dsygv | QR法 | uplow | なし | LAPACKの引数なしのデフォルト
+| lapack:dsygvx | dsygvx | QR法/２分法 | upper_indexとlower_index（またはupper_valueとlower_value）, abstol, uplow | m, ifail | abstol>0のとき、２分法のみ, abstol<0のとき、QR法
+| lapack:bisection | dsygvx | ２分法 | upper_indexとlower_index（またはupper_valueとlower_value）, abstol, uplow | m, fail | dsygvxをabstol>0として使用
+| lapack:dsygvd lapack:dc | dsygvd | 分割統治法 | uplow | なし |
 
 * uplow
  * 上三角："upper", 'U'
