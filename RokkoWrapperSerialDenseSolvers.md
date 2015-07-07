@@ -64,6 +64,8 @@ Todo
 
 * LAPACK本体はFortranで書かれているため、行列はcol-majorである。LAPACKEをrow_majorで使うと、中で転置を行うことによるオーバーヘッドが起こる旨、警告する。
 
+* LAPACKに与える変数を、Rokkoラッパーでは構造体などでまとめた方が良いか。
+
 ### 備考
 **`upper_value`と`upper_index`（`lower_value`と`lower_index`）を共通にしなかった理由**
 
