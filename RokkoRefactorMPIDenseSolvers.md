@@ -31,6 +31,7 @@ solverがないと、maping_bcが作れないのは変。
 * スーパークラスmapping_global2local, mapping_local2arrayの何もしないデフォルトコンストラクタは必要。
 
 **ソルバインターフェースが返す最適なmapping_bcについて**
+* MPIソルバごとに対応しているmatrix_majorも返す。
 * `solver_in.optimized_mapping(g_in, m_global)`の引数がm_global, n_globalのうち片方だけであるのは、今のところ、正方行列をとるソルバしか扱っていないため。
 Todo
 * 非正方行列向けのソルバ（QR分解など）を扱えるように、m_global, n_globalもとれるようにする。
