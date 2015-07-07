@@ -41,7 +41,7 @@ mapping_bc map(dim, g, solver)
 **mapping_bcのコンストラクタでの処理**
 * optimized_mappingを返すコンストラクタは、メンバ変数の初期値の代入で処理ができない。
 * そのため、スーパークラスmapping_global2local, mapping_local2arrayのメンバ変数の初期化には、それらのデフォルトコンストラクタが呼び出される。
-* スーパークラスmapping_global2local, mapping_local2arrayの何もしないデフォルトコンストラクタは必要。
+* 上記の場合、全てのメンバ変数は上書きされるので、スーパークラスmapping_global2local, mapping_local2arrayのデフォルトコンストラクタは何もしないようにした。
 
 **ソルバインターフェースが返す最適なmapping_bcについて**
 * MPIソルバごとに対応しているmatrix_majorも返す。
