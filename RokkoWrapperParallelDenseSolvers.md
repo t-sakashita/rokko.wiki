@@ -12,7 +12,7 @@
 * LAPACKの関数pxerblaでメッセージを表示するようにする？
 * ScaLAPACKのラッパーでも、LAPACKE_malloc、lapack_intを使うべきか。
 
-*ソルバのエラー*
+**ソルバのエラー**
 プロセス数が1のとき、エラーが出る。
 * pdsyevd（Clangでビルド）
 ```
