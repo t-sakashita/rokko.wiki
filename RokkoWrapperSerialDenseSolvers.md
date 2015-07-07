@@ -62,6 +62,8 @@ Todo
  * 必須パラメータ、オプションパラメータを出力
 * ソルバに渡す前に、入力パラメータを事前チェックする関数を用意。(LAPACKのエラー出力はわかりづらいため。)
 
+* LAPACK本体はFortranで書かれているため、行列はcol-majorである。LAPACKEをrow_majorで使うと、中で転置を行うことによるオーバーヘッドが起こる旨、警告する。
+
 ### 備考
 **`upper_value`と`upper_index`（`lower_value`と`lower_index`）を共通にしなかった理由**
 
