@@ -66,4 +66,9 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
   * parallel_dense_solverでは、EigenExa
   * parallel_sparse_solverでは、Anasazi?
 
+* 出力パラメータは、ユーザから`diagonalize`関数の引数で渡されるparams_outに登録して返す。
+
+* 行列や固有値・固有ベクトルを収める行列も、ポインタでparametersで渡すことができる。すると、diagonalize関数は、入力と（出力）のパラメータクラス（とtimerクラス）だけを渡すバージョンも作れる！
+
+
 
