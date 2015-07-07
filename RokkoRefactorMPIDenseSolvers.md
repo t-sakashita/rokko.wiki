@@ -24,11 +24,14 @@ mapping_bc map(dim, g, solver)
 **mapping_common_sizes**
 * m_local, n_localのみを扱うクラス
 
-### そのほか
+### 詳細
 **MATRIX_MAJORの指定**
 * rokko::localized_matrixではテンプレートパラメータで行っている。(Eigen3を継承しているため。)
 * rokko::distributed_matrixでは、コンストラクタに渡すテンプレートパラメータで行うように変更
  * mapping_local2arrayのコンストラクタで無名引数を使って、MATRIX_MAJORを取り出している。（gridクラスと同様）
+
+**mapping_bcのgrid**
+* コンストラクタで省略した場合、デフォルトのグリッド（MPI_COMM_WORLDからrow-majorで正方になるように作られたもの）が使われる。
 
 検討
 * rokko::localized_matrixはクラステンプレート、rokko::distributed_matrixはクラスとしてはテンプレートなしで一貫していない。
