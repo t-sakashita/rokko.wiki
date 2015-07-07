@@ -1,6 +1,6 @@
 ## MPI分散密行列のリファクタリング
 
-solverがないと、maping_bcが作れないのは変。
+動機：solverがないと、maping_bcが作れないのは変。
 
 ## mapping_bcのリファクタリング
 ### クラスの構造
@@ -22,7 +22,7 @@ solverがないと、maping_bcが作れないのは変。
 **MATRIX_MAJORの指定**
 * rokko::localized_matrixではテンプレートパラメータで行っている。(Eigen3を継承しているため。)
 * rokko::distributed_matrixでは、コンストラクタに渡すテンプレートパラメータで行うように変更
- * 無名引数を使って、MATRIX_MAJORを取り出している。（gridクラスと同様）
+ * mapping_local2arrayのコンストラクタで無名引数を使って、MATRIX_MAJORを取り出している。（gridクラスと同様）
 
 検討
 * rokko::localized_matrixはクラステンプレート、rokko::distributed_matrixはクラスとしてはテンプレートなしで一貫していない。
