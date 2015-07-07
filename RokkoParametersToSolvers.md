@@ -72,4 +72,4 @@ int diagonalize(localized_matrix<double, MATRIX_MAJOR>& mat, double* eigvals,
 
 * ルーチン名は、eigen_exa:eigen_sxだけでなく、eigen_sxでも良いとするか。そうするには、各ライブラリごとに持っているルーチン名のリストを作っておく必要がある。（さらに、それらのルーチンでコンパイルが通るかをRokkoのCMake時にチェックする？）
 
-
+* ユーザの環境でのデフォルト（priorityの値が最大）のソルバ・ルーチン名を返す仕組み
