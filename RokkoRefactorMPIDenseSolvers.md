@@ -29,6 +29,7 @@ mapping_bc map(dim, g, solver)
 * rokko::localized_matrixではテンプレートパラメータで行っている。(Eigen3を継承しているため。)
 * rokko::distributed_matrixでは、コンストラクタに渡すテンプレートパラメータで行うように変更
  * mapping_local2arrayのコンストラクタで無名引数を使って、MATRIX_MAJORを取り出している。（gridクラスと同様）
+* デフォルトはmatrix_col_major（LAPACK系を使うソルバは全てmatrix_col_majorなので）
 
 **mapping_bcのgrid**
 * コンストラクタで省略した場合、デフォルトのグリッド（MPI_COMM_WORLDからrow-majorで正方になるように作られたもの）が使われる。
@@ -49,7 +50,7 @@ Todo
 * 非正方行列向けのソルバ（QR分解など）を扱えるように、m_global, n_globalもとれるようにする。
 
 **mapping_global2localのコンストラクタ**
-* m_global, n_globalと（ソルバごとに決まる）mb, nbから、m_local, n_localを計算
+* m_global, n_globalと（ソルバごとに決まる）mb, nbから、m_local, n_localを計算（ScaLAPACKで使用可能）
 Todo
 * m_global, n_globalとm_local, n_localから、mb, nbを計算（需要はないかもしれないが）引数：(grid const& g_in, int m_global_in, int n_global_in, int m_local_in, int n_local_in) 
 
@@ -66,7 +67,7 @@ Todo
   * このようなメンバ関数に関しては、get_mapping()を通して呼び出すようにする。
 
 Todo
-* デフォルトコンストラクタは、m_global(0), n_global(0)とするべきか。
+* デフォルトコンストラクタでは、m_global(0), n_global(0)と初期化するべきか。
 
 Todo
 * diatributed_matrixとdistributed_vectorの統一化
