@@ -7,9 +7,13 @@ solverがないと、maping_bcが作れないのは変。
 mapping_bc
 * mapping_global2local, mapping_local2arrayを継承
 
-２つのクラスに分ける
- * mapping_global2local:     global address (2dim) ←→ local address (2dim)
- * mapping_local2array:   local address (2dim) ←→ 1 dimensional address of  array (1dim)
+mapping_global2local:     global address (2dim) ←→ local address (2dim)
+* mapping_common_sizesを仮想継承
+
+mapping_local2array:   local address (2dim) ←→ 1 dimensional address of  array (1dim)
+* mapping_common_sizesを仮想継承
+mapping_common_sizes
+* m_local, n_localのみを扱うクラス
 
 MATRIX_MAJORの指定
 * rokko::localized_matrixではテンプレートパラメータで行っている。(Eigen3を継承しているため。)
