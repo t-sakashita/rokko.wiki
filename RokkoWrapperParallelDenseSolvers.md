@@ -39,4 +39,8 @@ mpirun noticed that process rank 0 with PID 10896 on node sakashita exited on si
 --------------------------------------------------------------------------
 zsh: exit 134   mpirun -np 1 ./frank_mpi_mapping scalapack:pdsyevx
 ```
+配列の宣言の仕方を変えるとエラーは消える。
+* エラー出る：`double work[1];`
+* エラー出ない：`double* work = new double[1];`
+
 関係ありそう：http://stackoverflow.com/questions/15038582/c-buffer-overflow-why-is-there-a-constant-number-of-bytes-that-trips-a-segfaul
