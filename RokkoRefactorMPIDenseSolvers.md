@@ -58,3 +58,6 @@ Todo
 
 Todo
 * デフォルトコンストラクタは、m_global(0), n_global(0)とするべきか。
+
+Todo
+* diatributed_matrixとdistributed_vectorの統一化
