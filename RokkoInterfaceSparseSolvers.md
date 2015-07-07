@@ -1,6 +1,6 @@
 ### 疎行列ソルバについて
 
-Anasaziのパラメータクラスに渡すパラメータ
+**Anasaziのパラメータクラスに渡すパラメータ**
 * そのまま渡せる。
 * 動的に型チェック
 * Ansaziは解法ごとにクラスを定義している。これは、if文で場合分けしてポリモーフィズムを行うしかない。
@@ -8,8 +8,8 @@ Anasaziのパラメータクラスに渡すパラメータ
   static const char* const anasazi_solvers[] = { "SimpleLOBPCG", "BlockKrylovSchur", "\
 BlockDavidson" };
 
-SLEPcの固有値ソルバ
+**SLEPcの固有値ソルバのマニュアル**
 http://slepc.upv.es/documentation/current/docs/manualpages/EPS/EPSType.html
 
-備考：
+### 検討
 * ソルバが使えるかどうかのテストも、Rokkoビルド時にCMakeの中で行った方が良いかも。
