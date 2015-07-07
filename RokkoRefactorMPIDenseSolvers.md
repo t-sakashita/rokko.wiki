@@ -25,5 +25,7 @@ solverがないと、maping_bcが作れないのは変。
 整合性がなくなるが、良いか？
 
 ### distributed_matrix
+* mapping_bcをメンバ変数に持つ
+* arrayの実体を持つ
 Todo
 * デフォルトコンストラクタは、m_global(0), n_global(0)とするべきか。
