@@ -1,13 +1,18 @@
 ## ソルバがインストール済のスパコンにて、Rokkoをビルドする方法
 ### phi@神戸
-環境変数の設定
+*環境変数の設定*
+CMake, Boost, Pythonのパスの設定
 ```
-source /home/materiapps/cmake/cmakevars-3.2.1-1.sh
-source /home/materiapps/python/pythonvars-2.7.10-1.sh
+source /home/materiapps/env.sh
+```
+上記で、/home/materiapps/cmake/cmakevars-3.2.1-1.shや/home/materiapps/python/pythonvars-2.7.10-1.shが実行される。
+
+*固有値ソルバごとのインストール先の環境変数の設定*
+```
 source /home/materiapps/rokko_solvers/rokkoenv.sh
 ```
 
-build.conf
+*build.conf*
 ```
 [option]
 CMAKE_CXX_COMPILER: mpicxx
@@ -18,7 +23,7 @@ OpenMP_CXX_FLAGS: -openmp
 OpenMP_C_FLAGS:  -openmp
 ```
 
-build-rokko.conf
+*build-rokko.conf*
 ```
 [option]
 CMAKE_BUILD_TYPE: Debug
@@ -28,7 +33,7 @@ CMAKE_INSTALL_PREFIX: $HOME/rokko_install
 ```
 
 ### maki@物性研（FX10）の場合
-環境変数の設定
+*環境変数の設定*
 ```
 source /global/app/materiapps/opt/env.sh
 export ROKKO_SOLVER_ROOT=/global/app/materiapps/rokko
@@ -38,7 +43,7 @@ export ROKKO_SOLVER_ROOT=/global/app/materiapps/rokko
 source $ROKKO_SOLVER_ROOT/rokkoenv-Linux-s64fx-Debug.sh
 ```
 
-build.conf
+*build.conf*
 ```
 [option]
 BLAS_LIBRARY: "-SSL2BLAMP"
@@ -56,7 +61,7 @@ SCALAPACK_LIB: "-SCALAPACK -SSL2BLAMP"
 USE_CXX_LINKER: ON
 ```
 
-build-rokko.conf
+*build-rokko.conf*
 ```
 [default]
 CMAKE_BUILD_TYPE: Debug
