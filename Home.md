@@ -10,7 +10,9 @@ Welcome to the rokko wiki!
 ## Rokkoのビルド
 * [動作確認をしたアーキテクチャ](wiki/AvailableArchitectures)
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
-* [Rokko付属のCMake生成スクリプトを用いたコンパイル方法](wiki/RokkoCMakeGenerator)
+* Rokko付属のCMake生成スクリプトを用いたコンパイル
+ * [手順](wiki/RokkoCMakeGeneratorUsage)
+ * [アーキテクチャごとのスクリプト](wiki/RokkoCMakeGeneratorExample)
 
 ## チュートリアル
 * チュートリアル資料  
