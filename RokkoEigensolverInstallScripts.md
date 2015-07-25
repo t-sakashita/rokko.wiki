@@ -140,3 +140,11 @@ slepcvars.sh@ -> /rokko_solvers/slepc/Release/slepcvars.sh
 * pythonラッパーを、pythonのインストールディレクトリにインストールする。そのため、ルート権限が必要となる。
 * Rokkoで使うElementalのlibmrrrなどは、pythonラッパーの後にインストールされる。
 * Pythonラッパーの生成を防止する方法、ルート権限が必要なファイルのコピーを省略する方法はあるか？
+
+**ライブラリを再インストールするときの注意**
+* `LD_LIBRARY_PATH`や`DYLD_LIBRARY_PATH`に古いバージョンのディレクトリがある場合は、外しておく。
+* さもないと、ライブラリのビルド時に、依存する下部のライブラリがリンクされてしまう。
+* 例：Elementalのlibmrrrなど
+* ライブラリに含まれるライブラリは、lddコマンドで確認できる。
+
+
