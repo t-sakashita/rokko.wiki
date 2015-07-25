@@ -134,3 +134,9 @@ slepcvars.sh@ -> /rokko_solvers/slepc/Release/slepcvars.sh
 
 ## Tips
 コンパイラごとにソルバのインストールディレクトリを分ける事もできる。
+
+## メモ
+**Elemental-0.85のmake install時における、python用のラッパーのコピー**
+* pythonラッパーを、pythonのインストールディレクトリにインストールする。そのため、ルート権限が必要となる。
+* Rokkoで使うElementalのlibmrrrなどは、pythonラッパーの後にインストールされる。
+* Pythonラッパーの生成を防止する方法、ルート権限が必要なファイルのコピーを省略する方法はあるか？
