@@ -9,6 +9,7 @@ source /home/materiapps/rokko_solvers/rokkoenv.sh
 
 build.conf
 ```
+[option]
 CMAKE_CXX_COMPILER: mpicxx
 CMAKE_C_COMPILER: mpicc
 CMAKE_Fortran_COMPILER: mpif90
