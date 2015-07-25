@@ -12,7 +12,7 @@ Welcome to the rokko wiki!
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * Rokko付属のCMake生成スクリプトを用いたコンパイル
  * [手順](wiki/RokkoCMakeGeneratorUsage)
- * [アーキテクチャごとのスクリプト](wiki/RokkoCMakeGeneratorExample)
+ * [アーキテクチャごとの例](wiki/RokkoCMakeGeneratorExample)
 
 ## チュートリアル
 * チュートリアル資料  
