@@ -108,3 +108,23 @@ SCALAPACK_LIB: $HOME/materiapps/clang35/rokko_solvers/scalapack-2.0.2-0/Debug/li
 ```
 SCALAPACK_LIB: $HOME/materiapps/clang35/rokko_solvers/scalapack-2.0.2-0/Debug/lib/libscalapack.dylib
 ```
+
+## インストール先の情報
+インストールに用いたスクリプトファイル名（intel, mac, fx10）、バージョン番号、日付が表示される。
+```
+[@phi install]$ export PREFIX_ROKKO=/home/materiapps/rokko
+[@phi install]$ cd ~/development/rokko/3rd-party/install
+[@phi install]$ bash check_version.sh
+PREFIX_ROKKO=/home/materiapps/rokko
+SUDO=/usr/bin/sudo
+BUILD_DIR=/home/sakashita/build
+SOURCE_DIR=/home/sakashita/source
+ROKKO_SOLVER_ROOT: /home/materiapps/rokko
+# env default 20150626 1 20150626-191423
+# eigenexa intel-mkl 2.2b 2 20150626-192718
+# elemental intel-mkl 0.85 1 20150626-200439
+# elpa intel-mkl 201305 2 20150626-194215
+# petsc intel-mkl 3.5.2 1 20150626-195515
+# slepc default 3.5.3 1 20150626-195650
+# trilinos intel-mkl 11.14.2 2 20150626-203004
+```
