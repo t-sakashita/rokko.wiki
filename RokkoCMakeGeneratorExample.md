@@ -17,6 +17,15 @@ OpenMP_CXX_FLAGS: -openmp
 OpenMP_C_FLAGS:  -openmp
 ```
 
+build-rokko.conf
+```
+[option]
+CMAKE_BUILD_TYPE: Debug
+SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
+BUILD_DEVELOPERS: OFF
+CMAKE_INSTALL_PREFIX: $HOME/rokko_install
+```
+
 ### maki@物性研（FX10）の場合
 環境変数の設定
 ```
