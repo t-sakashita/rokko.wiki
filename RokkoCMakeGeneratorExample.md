@@ -5,7 +5,10 @@ CMake, Boost, Pythonのパスの設定
 ```
 source /home/materiapps/env.sh
 ```
-上記で、/home/materiapps/cmake/cmakevars-3.2.1-1.shや/home/materiapps/python/pythonvars-2.7.10-1.shが実行される。
+上記で、以下が実行される。
+* /home/materiapps/env.d/cmakevars.sh
+* /home/materiapps/env.d/boostvars.sh
+* /home/materiapps/env.d/pythonvars.sh
 
 *固有値ソルバごとのインストール先の環境変数の設定*
 ```
