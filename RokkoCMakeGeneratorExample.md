@@ -1,5 +1,16 @@
-## maki（富士通コンパイラ）の場合
-事前準備
+## ソルバがインストール済のスパコンにて、Rokkoをビルドする方法
+### phi@神戸
+環境変数の設定
+```
+source /home/materiapps/cmake/cmakevars-3.2.1-1.sh
+source /home/materiapps/python/pythonvars-2.7.10-1.sh
+source /home/materiapps/rokko_solvers/rokkoenv.sh
+```
+
+build.conf
+
+### maki@物性研（FX10）の場合
+環境変数の設定
 ```
 source /global/app/materiapps/opt/env.sh
 export ROKKO_SOLVER_ROOT=/global/app/materiapps/rokko
