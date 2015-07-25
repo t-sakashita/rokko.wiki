@@ -1,4 +1,4 @@
-Welcome to the rokko wiki!
+Welcome to the Rokko wiki!
 
 ## 固有値ソルバのインストール
 * [固有値ソルバのインストールされているコンピュータとそのインストール場所](https://docs.google.com/spreadsheet/pub?key=0Aj5PAnoVBnOedGlXVVUwMm1VeEVoVlJIWVdOYjRaU2c&single=true&gid=3&output=html)
