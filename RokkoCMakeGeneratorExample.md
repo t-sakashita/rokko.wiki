@@ -12,7 +12,7 @@ source /home/materiapps/env.sh
 
 *固有値ソルバごとのインストール先の環境変数の設定*
 ```
-source /home/materiapps/rokko_solvers/rokkoenv.sh
+source /home/materiapps/rokko/rokkoenv.sh
 ```
 
 *build.conf*
