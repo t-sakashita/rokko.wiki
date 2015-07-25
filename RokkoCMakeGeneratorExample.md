@@ -1,5 +1,13 @@
 ## maki（富士通コンパイラ）の場合
 事前準備
+```
+source /global/app/materiapps/opt/env.sh
+export ROKKO_SOLVER_ROOT=/global/app/materiapps/rokko
+```
+上記の環境変数だけでは、なぜか通らないので、以下も実行
+```
+source $ROKKO_SOLVER_ROOT/rokkoenv-Linux-s64fx-Debug.sh
+```
 
 build.conf
 ```
@@ -25,4 +33,3 @@ build-rokko.conf
 CMAKE_BUILD_TYPE: Debug
 BUILD_Fortran_BINDING: OFF
 ```
-
