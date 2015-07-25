@@ -8,6 +8,14 @@ source /home/materiapps/rokko_solvers/rokkoenv.sh
 ```
 
 build.conf
+```
+CMAKE_CXX_COMPILER: mpicxx
+CMAKE_C_COMPILER: mpicc
+CMAKE_Fortran_COMPILER: mpif90
+CMAKE_CXX_FLAGS: -std=c++11
+OpenMP_CXX_FLAGS: -openmp
+OpenMP_C_FLAGS:  -openmp
+```
 
 ### maki@物性研（FX10）の場合
 環境変数の設定
