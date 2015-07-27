@@ -3,7 +3,6 @@
 
 ## Fortranの文字列
 * Cのように、一文字(char)か２文字(char*)以上かという区別はない。
-* Rokko bindingで文字列をコピーし、最後にC_char_nullを追加して、C bindingに渡す。
 * Fortran2003からサポートされているdynamic allocatedを使って、文字列を宣言する。
  * これを使うと、trimをしなくても済む。
  * 文字列変数の使い回しも容易？
@@ -59,3 +58,28 @@ type(c_ptr) function rokko_parameters_get_string_c (params, key) &
        character(c_char) :: key(*)
 end function rokko_parameters_get_string_c
 ```
+
+```fortran
+subroutine rokko_parameters_get_string (params, key, val)
+    use iso_c_binding
+    implicit none
+    type(rokko_parameters), intent(in) :: params
+    character(*), intent(in) :: key
+    character(len=:), allocatable, intent(out) :: val
+    type(c_ptr) :: ptr
+    character, pointer, dimension(:) :: tmp_array
+    character*255 :: tmp
+    integer :: i
+    integer(c_int) :: n
+    n = rokko_parameters_get_key_size_c (params, trim(key)//c_null_char)
+    ptr = rokko_parameters_get_string_c (params, trim(key)//c_null_char)
+    call c_f_pointer(ptr, tmp_array, (/n/) )
+    do i=1, n
+       tmp(i:i) = tmp_array(i)
+    enddo
+    call free_c(ptr)
+    val = trim(tmp(1:n))  ! automatically allocating suitable size
+  end subroutine rokko_parameters_get_string
+```
+* Rokko bindingで文字列をコピーし、最後にc_null_charを追加して、C bindingに渡す。
+* コピーし終わった後は、C側の文字列をfreeする。
