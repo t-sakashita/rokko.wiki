@@ -34,11 +34,17 @@ mapping_bc map(dim, g, solver)
 **mapping_bcのgrid**
 * コンストラクタで省略した場合、デフォルトのグリッド（MPI_COMM_WORLDからrow-majorで正方になるように作られたもの）が使われる。
 
-検討
-* rokko::localized_matrixはクラステンプレート、rokko::distributed_matrixはクラスとしてはテンプレートなしで一貫していない。
-* rokko::distributed_matrixもクラステンプレートをとるようにするか。そのためには、matrix_bcは、テンプレートパラメータをとる必要がある。
+**matrix_majorをテンプレートパラメータに変更した**
+理由：
+* get_localなどのメンバ関数を呼び出すときに、その都度if分によるmatrix_majorの判定が入り、オーバーヘッドが生じるため。
+* rokko::localized_matrixと同様にクラステンプレートでmatrix_majorを指定するようになっており、一貫させるため。
+* いまのところ、全てのMPI並列ソルバは、matrix_col_majorのみサポートしている。
+* rokko::distributed_matrixもクラステンプレートをとるようにした。
+* ソルバがサポートしているmatrix_majorと一致しているかを、rokko::distributed_matrixのコンストラクタでチェックする。
+* 一致していなかったら、エラーとする。（行と列を読み替えても、lldがある場合、一致しないため。）
+* テンプレートパラメータは取り出せないので、一々、宣言時に書かないといけないのが欠点。
 
-**mapping_bcのコンストラクタでの処理**
+**（旧）mapping_bcのコンストラクタでの処理**
 * optimized_mappingを返すコンストラクタは、メンバ変数の初期値の代入で処理ができない。
 * そのため、スーパークラスmapping_global2local, mapping_local2arrayのメンバ変数の初期化には、それらのデフォルトコンストラクタが呼び出される。
 * 上記の場合、全てのメンバ変数は上書きされるので、スーパークラスmapping_global2local, mapping_local2arrayのデフォルトコンストラクタは何もしないようにした。
