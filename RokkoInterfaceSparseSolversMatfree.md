@@ -20,4 +20,10 @@
 
 * ソルバには、multiply関数を渡す。
  * Fortranには、関数ポインタは存在しない。
- * Rokkoの中で、fortranのprocedureを関数ポインタとして渡す。
+ * Rokkoの中で、fortranのprocedureを関数ポインタに変換している。
+
+
+Fortranの文字列
+* Cのように、一文字(char)か２文字(char*)以上かという区別はない。
+* Rokko bindingで文字列をコピーし、最後にC_char_nullを追加して、C bindingに渡す。
+
