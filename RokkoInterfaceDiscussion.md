@@ -14,7 +14,7 @@
 * [疎行列](RokkoWrapperSparseSolvers)
 
 ## 分散行列のリファクタリング
-* [MPI並列密行列](RokkoRefactorMPIDenseSolvers)
+* [密行列（MPI並列版）](RokkoRefactorMPIDenseSolvers)
 
 ## Parametersクラス全般
 * [Parametersクラスについてのメモ](RokkoParameterClass)
