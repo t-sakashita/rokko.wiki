@@ -11,6 +11,23 @@
   character(len=:), allocatable :: str
 ```
 
+#### CとFortran間の変数の受け渡し
+* 入力変数：valueを付けて渡す
+* 出力変数：valueを付けることはできない。
+
+#### CとFortran間の文字列の受け渡し
+* 入力変数：ポインタ。Fortran側ではvalueを付ける。
+* 出力変数：２重ポインタにする。それを受け取れるようなCラッパーを書く。
+
+```c
+void rokko_split_solver_name_f(char* str, char** library_ptr, char** routine_ptr) {
+  std::string tmp_library, tmp_routine;
+  rokko::split_solver_name(str, tmp_library, tmp_routine);
+  *library_ptr = copy_string(tmp_library);
+  *routine_ptr = copy_string(tmp_routine);
+}
+```
+
 ```fortran
 subroutine rokko_split_solver_name_f (str, library, routine) &
           bind(c,name='rokko_split_solver_name_f')
