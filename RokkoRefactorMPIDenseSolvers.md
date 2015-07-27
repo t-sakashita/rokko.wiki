@@ -35,9 +35,12 @@ mapping_bc map(dim, g, solver)
 * コンストラクタで省略した場合、デフォルトのグリッド（MPI_COMM_WORLDからrow-majorで正方になるように作られたもの）が使われる。
 
 **matrix_majorをテンプレートパラメータに変更した**
+
 理由：
 * get_localなどのメンバ関数を呼び出すときに、その都度if分によるmatrix_majorの判定が入り、オーバーヘッドが生じるため。
 * rokko::localized_matrixと同様にクラステンプレートでmatrix_majorを指定するようになっており、一貫させるため。
+
+rokko::distributed_matrixとの関係：
 * いまのところ、全てのMPI並列ソルバは、matrix_col_majorのみサポートしている。
 * rokko::distributed_matrixもクラステンプレートをとるようにした。
 * ソルバがサポートしているmatrix_majorと一致しているかを、rokko::distributed_matrixのコンストラクタでチェックする。
