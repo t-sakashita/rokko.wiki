@@ -11,11 +11,11 @@
   character(len=:), allocatable :: str
 ```
 
-#### CとFortran間の変数の受け渡し
+#### CとFortran間の関数の引数
 * 入力変数：valueを付けて渡す
 * 出力変数：valueを付けることはできない。
 
-#### CとFortran間の文字列の受け渡し
+#### CとFortran間の文字列の関数の引数
 * 入力変数：ポインタ。Fortran側ではvalueを付ける。
 * 出力変数：２重ポインタにする。それを受け取れるようなCラッパーを書く。
 
@@ -28,6 +28,8 @@ void rokko_split_solver_name_f(char* str, char** library_ptr, char** routine_ptr
 }
 ```
 
+#### Cの戻り値が文字列の関数をFortranから呼び出す
+
 ```fortran
 subroutine rokko_split_solver_name_f (str, library, routine) &
           bind(c,name='rokko_split_solver_name_f')
@@ -37,4 +39,23 @@ subroutine rokko_split_solver_name_f (str, library, routine) &
        type(c_ptr), intent(out) :: library
        type(c_ptr), intent(out) :: routine
      end subroutine rokko_split_solver_name_f
+```
+
+```c
+char* rokko_parameters_get_string(struct rokko_parameters* params, const char* key) {
+  std::string tmp = static_cast<rokko::parameters*>(params->ptr)->get_string(key);
+  char* p = copy_string(tmp);
+  return p;
+}
+```
+
+```fortran
+type(c_ptr) function rokko_parameters_get_string_c (params, key) &
+          bind(c,name='rokko_parameters_get_string')
+       use iso_c_binding
+       import rokko_parameters
+       implicit none
+       type(rokko_parameters), intent(in) :: params
+       character(c_char) :: key(*)
+end function rokko_parameters_get_string_c
 ```
