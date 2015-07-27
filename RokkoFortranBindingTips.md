@@ -10,3 +10,14 @@
 ```fortran
   character(len=:), allocatable :: str
 ```
+
+```fortran
+subroutine rokko_split_solver_name_f (str, library, routine) &
+          bind(c,name='rokko_split_solver_name_f')
+       use iso_c_binding
+       implicit none
+       character(c_char), intent(in) :: str(*)
+       type(c_ptr), intent(out) :: library
+       type(c_ptr), intent(out) :: routine
+     end subroutine rokko_split_solver_name_f
+```
