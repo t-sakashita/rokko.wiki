@@ -4,13 +4,9 @@
 
 行列・ベクトル積を行うルーチンを
 
-* ベクトルサイズを渡し方
+* ベクトルサイズの渡し方
  * multiply関数の引数として渡す
  * Fortanでは、moduleの変数を使って、入力配列のサイズを指定することはできないようだ。
-
-* 計算に必要な変数
- * moduleのプライベート変数として、定義する。
-
 ```fortran
   subroutine multiply (n, x, y) bind(c)
     implicit none
@@ -18,6 +14,9 @@
     double precision, intent(in) :: x(n)
     double precision, intent(out) :: y(n)
 ```
+
+* 計算に必要な変数
+ * moduleのプライベート変数として、定義する。
 
 * ソルバには、multiply関数そのものを渡す。
  * Fortranには、moduleそのものを受け渡すことはできない。C++クラスのように、インスタンスはない。
