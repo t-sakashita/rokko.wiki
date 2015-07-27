@@ -31,7 +31,7 @@ Fortranの文字列
 * Rokko bindingで文字列をコピーし、最後にC_char_nullを追加して、C bindingに渡す。
 * Fortran2003からサポートされているdynamic allocatedを使って、文字列を宣言する。
  * これを使うと、trimをしなくても済む。
- * 文字列変数の使い回しも用意。
+ * 文字列変数の使い回しも容易？
 ```fortran
   character(len=:), allocatable :: str
 ```
