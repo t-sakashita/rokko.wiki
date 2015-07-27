@@ -22,6 +22,8 @@
  * Fortranには、関数ポインタは存在しない。
  * Rokkoの中で、fortranのprocedureを関数ポインタに変換している。
 
+offset（添字が0か1から始まるか）の問題
+* 内部にoffset_変数を持たせる必要はあるか？
 
 Fortranの文字列
 * Cのように、一文字(char)か２文字(char*)以上かという区別はない。
