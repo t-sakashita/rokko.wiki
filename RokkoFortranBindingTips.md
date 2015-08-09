@@ -94,3 +94,8 @@ optionalキーワードを使うと、if(present(~))で分岐するルーチン�
 引数と関数名の違うものを用意して、総称名で参照できるようにする。
 
 C++において、引数をオプションにする代わりに、オーバーロードするのと似ている。
+
+generic interfaceは、全部がsubroutineか全部がfunctionでなければならない：
+```
+Error: In generic interface 'kaijo' at (1) procedures must be either all SUBROUTINEs or all FUNCTIONs
+```
