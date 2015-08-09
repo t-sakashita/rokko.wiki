@@ -95,6 +95,7 @@ optionalキーワードを使うと、if(present(~))で分岐するルーチン�
 
 C++において、引数をオプションにする代わりに、オーバーロードするのと似ている。
 
+params_outが引数にないときに、ダミー変数を与えるのも気持ち悪い。
 generic interfaceは、全部がsubroutineか全部がfunctionでなければならない：
 ```
 Error: In generic interface 'kaijo' at (1) procedures must be either all SUBROUTINEs or all FUNCTIONs
