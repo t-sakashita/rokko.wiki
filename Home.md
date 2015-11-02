@@ -39,4 +39,6 @@ Welcome to the Rokko wiki!
 * Git関連
  * [Gitの使い方メモ](wiki/GitUsage)
  * [Gitコマンドの省略法](GitOmit)
+* Python
+ * [scipiのsparseパッケージ]
 * [ビルド方法（advanced）](RokkoDeveloperBuilding)
