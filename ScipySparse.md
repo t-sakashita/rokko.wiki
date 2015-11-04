@@ -8,3 +8,16 @@ http://stackoverflow.com/questions/18651869/scipy-equivalent-for-matlab-spy
 
 ## テキストファイルで行列を読み書き
 http://hydrocul.github.io/wiki/numpy/ndarray-io.html
+
+## 行列を読み込み描画
+```
+import numpy as np
+import matplotlib.pylab as plt
+
+M = np.loadtxt('matrix.txt')
+
+M.shape
+
+plt.spy(M)
+plt.show()
+```
