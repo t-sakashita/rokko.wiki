@@ -28,3 +28,12 @@ SUDO=sudo bash ./macos.sh
 ```
 sudo port select --set mpi openmpi-clang35-fortran
 ```
+
+### MacPortsでのインストール場所
+以下にインストールされる。
+```
+/opt/local/lib/petsc
+/opt/local/lib/slepc
+```
+この下に、`bin/`, `include/`, `lib/`, `share/`が作られる。
+
