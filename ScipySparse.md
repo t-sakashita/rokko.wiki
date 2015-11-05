@@ -27,3 +27,5 @@ plt.show()
 matplotlib.use('pdf')
 matplotlib.rc('pdf', fonttype=42)
 ```
+
+参考： http://stackoverflow.com/questions/9054884/how-to-embed-fonts-in-pdfs-produced-by-matplotlib
