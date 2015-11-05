@@ -21,3 +21,9 @@ M.shape
 plt.spy(M)
 plt.show()
 ```
+
+## フォントの埋め込み
+```
+matplotlib.use('pdf')
+matplotlib.rc('pdf', fonttype=42)
+```
