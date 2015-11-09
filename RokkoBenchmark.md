@@ -13,3 +13,7 @@ clang35では成功
 
 CRSとmafreeの比較
 * mfreeのdiagonal前処理の影響
+
+LAPACKを使って比較
+* コマンドラインで`-eps_type lapack`とする。
+* crsは良いが、mfreeでは全く異なる値になる。
