@@ -1,7 +1,7 @@
 ## Rokkoのベンチマーク方法
 ### 疎行列について
 * block sizeによる違い
-* Krylov-Shucr, LOBPCG
+* Krylov-Schur, LOBPCG
 
 #### SLEPc
 * slepc-3.6.2のlobpcgを試すと、mfree, CRSのどちらでも、固有値が１つも収束しない。ソルバのバグ？
