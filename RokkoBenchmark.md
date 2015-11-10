@@ -1,9 +1,9 @@
 ## Rokkoのベンチマーク方法
 ### 疎行列について
-* block sizeによる違い
 * SLEPcはKrylov-Schur, Anasaziでベンチマークするのが妥当か。
 * SLEPcはLOBPCG, AnasaziはKrylov-Schurとすると収束しない。
 * 1個の固有値・固有ベクトルを求めるプログラムとする。（Anasaziのソルバがブロック版であることは生かせないが。）
+* block sizeが異なると収束しない。
 
 #### SLEPc
 * slepc-3.6.2のlobpcgを試すと、mfree, CRSのどちらでも、固有値が１つも収束しない。
