@@ -4,12 +4,8 @@
 * Krylov-Schur, LOBPCG
 
 #### SLEPc
-* slepc-3.6.2のlobpcgを試すと、mfree, CRSのどちらでも、固有値が１つも収束しない。ソルバのバグ？
-  slepc-3.6.2は、MacPortsではエラーとなる。phi@神戸でインストールして試した。
-```
-sudo port install slepc +clang35+openmpi
-```
-clang35では成功
+* slepc-3.6.2のlobpcgを試すと、mfree, CRSのどちらでも、固有値が１つも収束しない。
+→最小の固有値から求めて行くから。小さい固有値ほど縮退していて求めづらいのだろう。
 
 CRSとmafreeの比較
 * mfreeのdiagonal前処理の影響
