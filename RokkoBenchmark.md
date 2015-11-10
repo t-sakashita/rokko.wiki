@@ -20,5 +20,16 @@ LAPACKを使って、精度を確認
 
 * SLEPcのLOBPCG法は、最小固有値を求めるもの。Heisenberg模型のベンチマークには使えなさそう。
 
+SLEPc付属のサンプルプログラムでは、LOBPCGとLAPACKの結果が一致することを確認。
+```
+cd rokko/developer/norokko_slepc
+mpirun -np 1 ./ex1 -eps_type lobpcg -eps_lobpcg_blocksize 5
+```
+
+```
+mpirun -np 1 ./ex1 -eps_type lapack
+```
+
+
 CRSとmfreeの比較の際の注意
 * mfreeのdiagonal前処理の影響
