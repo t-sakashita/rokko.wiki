@@ -22,5 +22,5 @@ LAPACKを使って、精度を確認
 
 
 
-SLEPcの場合：CRSとmafreeの比較の注意
+CRSとmfreeの比較の際の注意
 * mfreeのdiagonal前処理の影響
