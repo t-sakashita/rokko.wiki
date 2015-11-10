@@ -20,7 +20,5 @@ LAPACKを使って、精度を確認
 
 * SLEPcのLOBPCG法は、最小固有値を求めるもの。Heisenberg模型のベンチマークには使えなさそう。
 
-
-
 CRSとmfreeの比較の際の注意
 * mfreeのdiagonal前処理の影響
