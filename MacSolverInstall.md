@@ -37,3 +37,10 @@ sudo port select --set mpi openmpi-clang35-fortran
 ```
 この下に、`bin/`, `include/`, `lib/`, `share/`が作られる。
 
+## MacPortsでSLEPcをインストールした際のエラー
+MacPortsでslepc-3.6.2インストールした際、configureでエラーとなった。
+原因は、PETScとSLEPcに用いたclang3.6のローカルバージョンが違うことだった。
+対策：
+* PETScをuninstallしてcleanしてから、PETScをインストールした。
+* その後、SLEPcをインストールしたら、成功。
+
