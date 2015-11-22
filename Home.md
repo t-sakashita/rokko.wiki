@@ -42,4 +42,5 @@ Welcome to the Rokko wiki!
  * [Gitコマンドの省略法](GitOmit)
 * Python
  * [scipyのsparseパッケージ](ScipySparse)
+* [Linuxコマンド](LinuxCommand)
 * [ビルド方法（advanced）](RokkoDeveloperBuilding)
