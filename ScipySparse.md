@@ -22,6 +22,15 @@ plt.spy(M)
 plt.show()
 ```
 
+## Matrix Market形式の行列データのを読み込み描画
+```
+import scipy.io
+M = scipy.io.mmread("output.mtx")
+
+plt.spy(M)
+plt.show()
+```
+
 ## フォントの埋め込み
 ```
 matplotlib.use('pdf')
