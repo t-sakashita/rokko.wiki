@@ -25,6 +25,7 @@ plt.show()
 ## Matrix Market形式の行列データのを読み込み描画
 ```
 import scipy.io
+import matplotlib.pylab as plt
 M = scipy.io.mmread("output.mtx")
 
 plt.spy(M)
