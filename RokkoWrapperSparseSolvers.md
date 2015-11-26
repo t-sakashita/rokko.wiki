@@ -12,5 +12,5 @@ http://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/Mat/MatSetValues.htm
 
 * `InsertGlobalValues` : 引数rowとcolsのインデックスがローカル
 * `InsertMyValues` : 引数rowとcolsのインデックスがグローバル
-* 
+* Anasaziでは、CRSのinsert時には、自分が持っていない行が与えられたとき無視される。通信ルーチンはされない。
 https://trilinos.org/docs/dev/packages/epetra/doc/html/classEpetra__CrsMatrix.html
