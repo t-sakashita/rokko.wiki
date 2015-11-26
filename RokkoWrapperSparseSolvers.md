@@ -1,12 +1,16 @@
 ## 疎行列のラッパー
 
 ### SLEPc
-`MatSetValues`：インデックスは全て、グローバル。
+* `MatSetValues`：インデックスは全て、グローバル。
 自プロセスが持っていない行を指定した場合、自動でMPI通信により、担当しているプロセスで格納されるようだ。
+ * `INSERT_VALUES`を用いると、既にある値に足し込まれる。
+ * `ADD_VALUES`を使うと、格納した行列の値がおかしくなる。`ADD_VALUES`は、既に格納されている値にしか使えないようだ。
 
-`INSERT_VALUES`の代わりに、`ADD_VALUES`を使うと、格納した行列の値がおかしくなる。
-ADD_VALUESは、既に格納されている値にしか使えない？
+http://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/Mat/MatSetValues.html
 
 ### Anasazi
-* `InsertGlobalValues` : rowとcolsのインデックスがローカル
-* `InsertMyValues` : rowとcolsのインデックスがグローバル
+
+* `InsertGlobalValues` : 引数rowとcolsのインデックスがローカル
+* `InsertMyValues` : 引数rowとcolsのインデックスがグローバル
+* 
+https://trilinos.org/docs/dev/packages/epetra/doc/html/classEpetra__CrsMatrix.html
