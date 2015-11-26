@@ -14,3 +14,5 @@ http://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/Mat/MatSetValues.htm
 * `InsertMyValues` : 引数rowとcolsのインデックスがグローバル
 * 自プロセスが持っていない行が与えられたとき無視される。通信はされない。
 https://trilinos.org/docs/dev/packages/epetra/doc/html/classEpetra__CrsMatrix.html
+
+* 成分を上書きするバージョンは、replace関数として実装するか？
