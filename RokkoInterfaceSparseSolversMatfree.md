@@ -1,5 +1,10 @@
 ## Matfree
 
+
+### デバッグのため、`distributed_mfree`からmatrix market形式を生成
+* 任意のプロセス数で比較できる。
+* CRSを経由
+
 ### Fortran binding
 
 #### 行列・ベクトル積を行うルーチン
