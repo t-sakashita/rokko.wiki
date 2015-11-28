@@ -14,11 +14,11 @@ http://hydrocul.github.io/wiki/numpy/ndarray-io.html
 import numpy as np
 import matplotlib.pylab as plt
 
-M = np.loadtxt('matrix.txt')
+A = np.loadtxt('matrix.txt')
 
-M.shape
+A.shape
 
-plt.spy(M)
+plt.spy(A)
 plt.show()
 ```
 
@@ -26,11 +26,11 @@ plt.show()
 ```
 import scipy.io
 import matplotlib.pylab as plt
-M = scipy.io.mmread("output.mtx")
-
-plt.spy(M)
+A = scipy.io.mmread("output.mtx")
+plt.spy(A, markersize = 0.5, precision = 0)
 plt.show()
 ```
+http://matplotlib.sourcearchive.com/documentation/0.99.1.2-3ubuntu1/classmatplotlib_1_1axes_1_1Axes_830a8ff5d70b0473941714c30855bd5a.html
 
 ## フォントの埋め込み
 ```
@@ -48,3 +48,4 @@ http://math.nist.gov/MatrixMarket/mmio/matlab/mmiomatlab.html
 A = mmread('~/build/rokko-clang/example/cxx/sparse/output.mtx')
 spy(A)
 ```
+pythonのmatplotlibとほぼ同様の描画結果が得られる。
