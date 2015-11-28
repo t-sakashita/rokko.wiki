@@ -18,4 +18,5 @@ http://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/Mat/MatSetValues.htm
 
 https://trilinos.org/docs/dev/packages/epetra/doc/html/classEpetra__CrsMatrix.html
 
+### インターフェースの設計
 * 成分を上書きするバージョンは、replace関数として実装するか？
