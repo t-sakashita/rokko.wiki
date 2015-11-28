@@ -39,3 +39,12 @@ matplotlib.rc('pdf', fonttype=42)
 ```
 
 参考： http://stackoverflow.com/questions/9054884/how-to-embed-fonts-in-pdfs-produced-by-matplotlib
+
+## Matrix Market形式の行列データのを読み込み描画（MATLABの場合）
+mmread.mを以下からとってくる。
+http://math.nist.gov/MatrixMarket/mmio/matlab/mmiomatlab.html
+
+```
+A = mmread('~/build/rokko-clang/example/cxx/sparse/output.mtx')
+spy(A)
+```
