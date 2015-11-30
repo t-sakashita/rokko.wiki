@@ -26,6 +26,8 @@ dimension = 10
 largest eigenvalues: 44.766 5.0489 1.873 1 0.6431 0.46523 0.36621 0.30798 0.27379 0.25568
 residual of the largest eigenvalue/vector: |x A x - lambda| = 43.951
 ```
+これは、ScaLAPACKのバグのようだ。
+https://listserv.fysik.dtu.dk/pipermail/gpaw-users/2013-September/002347.html
 * pdsyevx（これはClangだけかも）
 ```
 $ mpirun -np 1 ./frank_mpi_mapping scalapack:pdsyevx
