@@ -54,3 +54,9 @@ mpirun -np 1 ./ex1 -eps_type lapack
 
 CRSとmfreeの比較の際の注意
 * mfreeのdiagonal前処理の影響
+
+
+## 計測の方法
+* プロセス間にばらつきがある場合は、`MPI_Wtime`の前に`MPI_Barrier()`を置く。
+* この場合、`MPI_Barrier()`の実行時間も計測時間に含まれてしまう。
+https://www.j-focus.or.jp/old_site/activities/20090616pic/mpi-bench.pdf
