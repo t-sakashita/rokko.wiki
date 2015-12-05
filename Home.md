@@ -33,6 +33,7 @@ Welcome to the Rokko wiki!
 * [Rokkoのデザインの検討](wiki/RokkoInterfaceDiscussion)
 * [Rokkoの組み込み対象](wiki/RokkoCollaboration)
 * [Rokkoのベンチマーク方法](wiki/RokkoBenchmark)
+* [Rokkoのデバッグルーチン](wiki/RokkoDebugRoutine)
 * [未整理（Rokko開発者向け情報）](wiki/InfoDeveloper)
 * [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
 
