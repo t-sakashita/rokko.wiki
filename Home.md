@@ -38,6 +38,8 @@ Welcome to the Rokko wiki!
 * [Rokkoのデバッグルーチン](wiki/RokkoDebugRoutine)
 * [未整理（Rokko開発者向け情報）](wiki/InfoDeveloper)
 * [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
+* [ソルバの使い方メモ](wiki/MemoUsageSolver)
+ * [Anasazi](wiki/MemoUsageAnasazi)
 
 ## プログラミング全般のTips
 * Git関連
