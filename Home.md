@@ -40,6 +40,7 @@ Welcome to the Rokko wiki!
 * [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
 * [ソルバの使い方メモ](wiki/MemoUsageSolver)
  * [Anasazi](wiki/MemoUsageAnasazi)
+* [雑多な思いつき](wiki/UnsortedIdeas)
 
 ## プログラミング全般のTips
 * Git関連
