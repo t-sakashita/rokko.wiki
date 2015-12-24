@@ -4,6 +4,9 @@
 make
 ```
 
+
+* カーネルは環境変数で指定する
+
 # 入手
 http://elpa.rzg.mpg.de
 
