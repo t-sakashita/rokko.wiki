@@ -1,4 +1,4 @@
-# ELPAのコンパイル（2015.11.001）
+# ELPAのコンパイル（ver. 2015.11.001）
 ```
 ./configure SCALAPACK_LDFLAGS="/Users/sakashitatatsuya/materiapps/clang36/rokko_solvers/scalapack-2.0.2-0/Debug/lib/libscalapack.dylib"
 make
@@ -7,7 +7,7 @@ make
 # 入手
 http://elpa.rzg.mpg.de
 
-# ELPAのコンパイル（古）
+# ELPAのコンパイル（古 ver. 201305、公開前）
 
 * elpa のアーカイブの作成方法
 
