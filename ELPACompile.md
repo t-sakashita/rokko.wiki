@@ -1,7 +1,7 @@
 # 入手
 http://elpa.rzg.mpg.de
 
-# ELPAのコンパイル
+# ELPAのコンパイル（古）
 
 * elpa のアーカイブの作成方法
 
