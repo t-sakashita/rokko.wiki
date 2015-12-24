@@ -1,4 +1,4 @@
-# ELPAのコンパイル
+# ELPAのコンパイル（2015.11.001）
 ```
 ./configure SCALAPACK_LDFLAGS="/Users/sakashitatatsuya/materiapps/clang36/rokko_solvers/scalapack-2.0.2-0/Debug/lib/libscalapack.dylib"
 make
