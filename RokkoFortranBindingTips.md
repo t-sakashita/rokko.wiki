@@ -100,3 +100,4 @@ generic interfaceは、全部がsubroutineか全部がfunctionでなければな
 ```
 Error: In generic interface 'kaijo' at (1) procedures must be either all SUBROUTINEs or all FUNCTIONs
 ```
+params_outを指定するときは、params（入力パラメータ）は省略できない事に注意。
