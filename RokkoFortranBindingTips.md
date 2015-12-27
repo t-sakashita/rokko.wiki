@@ -101,3 +101,6 @@ generic interfaceは、全部がsubroutineか全部がfunctionでなければな
 Error: In generic interface 'kaijo' at (1) procedures must be either all SUBROUTINEs or all FUNCTIONs
 ```
 params_outを指定するときは、params（入力パラメータ）は省略できない事に注意。
+Fortran binding用のC wrapper関数は、最後に`_f`を付けて、C binding用のC wrapper関数と住み分ける。
+`void rokko_serial_dense_ev_diagonalize_f`
+_f付きの関数もC bindingから呼び出せる。（params_outを返すC bindingがあるので、その必要はないが。）
