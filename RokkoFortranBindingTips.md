@@ -104,3 +104,4 @@ params_outを指定するときは、params（入力パラメータ）は省略�
 Fortran binding用のC wrapper関数は、最後に`_f`を付けて、C binding用のC wrapper関数と住み分ける。
 `void rokko_serial_dense_ev_diagonalize_f`
 _f付きの関数もC bindingから呼び出せる。（params_outを返すC bindingがあるので、その必要はないが。）
+Fortranから呼ばれるためのものなので、このC wrapperの入力引数は、ポインタ渡しで良い。
