@@ -133,3 +133,6 @@ Fortranから呼ばれるためのものなので、このC wrapperの入力引�
      end subroutine rokko_frank_matrix_generate_distributed_matrix
   end interface
 ```
+
+### Fortran bindingで、wrapしたクラスの解放
+各destruct関数では、deleteした後に、ヌルポインタ（C++では"0"）を収納する。
