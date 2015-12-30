@@ -10,7 +10,7 @@
   character(len=:), allocatable :: str
 ```
 
-#### CとFortran間の関数の引数
+#### Fortranの関数の引数
 * 入力変数：valueを付けて渡す
 * 出力変数：valueを付けることはできない。
 
