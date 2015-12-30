@@ -105,3 +105,31 @@ Fortran binding用のC wrapper関数は、最後に`_f`を付けて、C binding�
 `void rokko_serial_dense_ev_diagonalize_f`
 _f付きの関数もC bindingから呼び出せる。（params_outを返すC bindingがあるので、その必要はないが。）
 Fortranから呼ばれるためのものなので、このC wrapperの入力引数は、ポインタ渡しで良い。
+
+### Fortran関数での行列引数
+`rokko_distributed_matrix`や`rokko_mapping_bc`や`rokko_localized_matrix`は構造体で、Fortran bindingでは以下のように定義されている。
+```
+  type, bind(c) :: rokko_mapping_bc
+     type(c_ptr) ptr
+     integer(c_int) major
+  end type rokko_mapping_bc
+  
+  type, bind(c) :: rokko_distributed_matrix
+     type(c_ptr) ptr
+     integer(c_int) major
+  end type rokko_distributed_matrix
+```
+
+そのため、構造体ごとコピーする必要があるため、Fortranでの入力変数としては`value, intent(in)`属性を指定する必要あり。
+行列の中身をいじる場合も、書き込む場合も、`value, intent(in)`とする。
+
+```
+  interface
+     subroutine rokko_frank_matrix_generate_distributed_matrix(matrix) bind(c)
+       use iso_c_binding
+       import rokko_distributed_matrix
+       implicit none
+       type(rokko_distributed_matrix), value, intent(in) :: matrix
+     end subroutine rokko_frank_matrix_generate_distributed_matrix
+  end interface
+```
