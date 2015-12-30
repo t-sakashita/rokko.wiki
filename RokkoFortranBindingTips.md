@@ -84,7 +84,7 @@ subroutine rokko_parameters_get_string (params, key, val)
 * Rokko bindingで文字列をコピーし、最後にc_null_charを追加して、C bindingに渡す。
 * コピーし終わった後は、C側の文字列をfreeする。
 
-## diagonalize関数のオーバーロードのFortran binding ##
+## diagonalize関数のオーバーロード ##
 Fortranでは、function（戻り値ありの関数）において、戻り値を受け取らないことはできない。
 params_outは、ユーザが必要なかったら、読み捨てたい。
 そこで、params_outは受け渡しを省略できる引数とする。
