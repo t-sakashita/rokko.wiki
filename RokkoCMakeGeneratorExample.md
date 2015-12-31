@@ -34,6 +34,8 @@ CMAKE_BUILD_TYPE: Debug
 SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
 BUILD_DEVELOPERS: OFF
 CMAKE_INSTALL_PREFIX: $HOME/rokko_install
+BUILD_Fortran_BINDING: OFF
+BUILD_Python_BINDING: OFF
 ```
 
 ### maki@物性研（FX10）の場合
