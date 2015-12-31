@@ -135,4 +135,4 @@ Fortranから呼ばれるためのものなので、このC wrapperの入力引�
 ```
 
 ### Fortran bindingで、wrapしたクラスの解放
-各destruct関数では、deleteした後に、ヌルポインタ（C++では"0"）を収納する。
+各destruct関数では、deleteした後に、ヌルポインタ（C++では"0"）を代入する。
