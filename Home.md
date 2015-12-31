@@ -9,6 +9,9 @@ Welcome to the Rokko wiki!
  * [FX10](wiki/FX10SolverInstall)
 * [Rokko付属の固有値ソルバのインストールスクリプトの使い方](wiki/RokkoEigensolverInstallScripts)
 
+## 必須ライブラリのインストール
+* [Boostのインストール](wiki/InstallingBoost)
+
 ## Rokkoのビルド
 * [動作確認をしたアーキテクチャ](wiki/AvailableArchitectures)
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
