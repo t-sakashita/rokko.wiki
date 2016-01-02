@@ -15,6 +15,7 @@ source /global/app/materiapps/tool/env.sh
 source /home/materiapps/rokko/rokkoenv.sh
 ```
 
+
 *build.conf*
 ```
 [option]
@@ -36,3 +37,14 @@ CMAKE_INSTALL_PREFIX: $HOME/rokko_install
 BUILD_Fortran_BINDING: OFF
 BUILD_Python_BINDING: OFF
 ```
+
+## sekirei@柏
+以下のバージョンが使用可能である事を確認
+* Intel compilers (version 16.0.1)
+* MPI: SGI MPT version 2.12
+
+* Rokko: version 0.4
+* Boost: version 1.60.0
+* Eigen ver.\ 3.2.7
+* Dense eigensolvers: EigenExa 2.3d, ELPA 2015.11.001, Elemental 0.85, ScaLAPACK (Intel MKL)
+* Sparse eigensolvers: Trilinos 12.4.2, SLEPc 3.6.2
