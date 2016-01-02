@@ -73,7 +73,3 @@ USE_CXX_LINKER: ON
 CMAKE_BUILD_TYPE: Debug
 BUILD_Fortran_BINDING: OFF
 ```
-
-### MacのClang3.6
-FortranではなくC++コンパイラをリンカに用いるように、以下のCMakeオプションを指定する必要がある。
-`-DUSE_CXX_LINKER=ON`
