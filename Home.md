@@ -18,6 +18,9 @@ Welcome to the Rokko wiki!
 * Rokko付属のCMake生成スクリプトを用いたコンパイル
  * [手順](wiki/RokkoCMakeGeneratorUsage)
  * [アーキテクチャごとの例](wiki/RokkoCMakeGeneratorExample)
+  * [Mac](wiki/MacRokkoInstall)
+  * [FX10](wiki/FX10RokkoInstall)
+  * [Intel](wiki/IntelRokkoInstall)
 
 ## チュートリアル
 * チュートリアル資料  
