@@ -21,8 +21,14 @@
  * SLEPc: 100
 
 Fortran用バインディングでは、２種類用意する。
-* C++/C方式に準拠：0〜99（Heisenberg模型のように、C言語向け添字が便利な場合もある。）
-* Fortran方式：1〜100
+* C++/C方式に準拠
+ * 0〜99
+ * start_row=0, end_row = 100
+ * Heisenberg模型のように、C言語向け添字が便利な場合もある。）
+ * `_c`を末尾につけた関数名。
+* Fortran方式
+ * 1〜100
+ * start_row=1, end_row = 100
 
 ### matrix-freeの場合
 * Fortranバインディングにおいて、`start_row`, `end_row`に1を足せばよいだけ。
