@@ -26,6 +26,8 @@ Fortran用バインディングでは、２種類用意する。
  * start_row=0, end_row = 100
  * Heisenberg模型のように、C言語向け添字が便利な場合もある。）
  * `_c`を末尾につけた関数名。
+   * `rokko_distributed_crs_matrix_start_row_c`
+
 * Fortran方式
  * 1〜100
  * start_row=1, end_row = 100
