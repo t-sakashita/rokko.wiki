@@ -37,6 +37,7 @@ Fortran用バインディングでは、２種類用意する。
    * `rokko_distributed_crs_matrix_start_row`
    * `rokko_distributed_crs_matrix_end_row`
    * `rokko_distributed_crs_matrix_insert`
+ * `rokko_distributed_crs_matrix_insert`の中では、配列colsの全成分について、0スタートの添字となるように1を引いている。このオーバーヘッドがある。
 
 ### matrix-freeの場合
 * Fortranバインディングにおいて、`start_row`, `end_row`に1を足せばよいだけ。
