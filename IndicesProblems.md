@@ -27,10 +27,16 @@ Fortran用バインディングでは、２種類用意する。
  * Heisenberg模型のように、C言語向け添字が便利な場合もある。）
  * `_c`を末尾につけた関数名。
    * `rokko_distributed_crs_matrix_start_row_c`
+   * `rokko_distributed_crs_matrix_end_row_c`
+   * `rokko_distributed_crs_matrix_insert_c`
 
 * Fortran方式
  * 1〜100
  * start_row=1, end_row = 100
+ * `_c`なしの関数名。Fortran版のデフォルト版の意味。
+   * `rokko_distributed_crs_matrix_start_row`
+   * `rokko_distributed_crs_matrix_end_row`
+   * `rokko_distributed_crs_matrix_insert`
 
 ### matrix-freeの場合
 * Fortranバインディングにおいて、`start_row`, `end_row`に1を足せばよいだけ。
