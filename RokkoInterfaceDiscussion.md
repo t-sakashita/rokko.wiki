@@ -13,6 +13,8 @@
 * [密行列（MPI並列版）](RokkoWrapperParallelDenseSolvers)
 * [疎行列](RokkoWrapperSparseSolvers)
 
+* [添字の食い違いの問題](IndicesProblems)
+
 ## 分散行列のリファクタリング
 * [密行列（MPI並列版）](RokkoRefactorMPIDenseSolvers)
 
