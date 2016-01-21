@@ -49,6 +49,36 @@ BUILD_Python_BINDING: OFF
 * Dense eigensolvers: EigenExa 2.3d, ELPA 2015.11.001, Elemental 0.85, ScaLAPACK (Intel MKL)
 * Sparse eigensolvers: Trilinos 12.4.2, SLEPc 3.6.2
 
+**build.conf**
+```
+[option]
+CMAKE_CXX_COMPILER: mpicxx
+CMAKE_C_COMPILER: mpicc
+CMAKE_Fortran_COMPILER: mpif90
+```
+
+**build-rokko.conf**
+```
+[default]
+BUILD_Python_BINDING: OFF
+CMAKE_INSTALL_PREFIX: $WORK/materiapps-intelmpi/rokko
+SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
+ELPA_INCLUDE_DIR: $WORK/materiapps-intelmpi/elpa-2015.11.001-1/Release/include/elpa_openmp-2015.11.001/modules
+ROKKO_SOLVER_ROOT: $WORK/materiapps-intelmpi
+
+[sgimpt]
+CMAKE_CXX_FLAGS: -mt
+CMAKE_C_FLAGS: -mt
+CMAKE_Fortran_FLAGS: -mt
+MPI_CXX_LIBRARIES: -mt
+MPI_C_LIBRARIES: -mt
+MPI_Fortran_LIBRARIES: -mt
+MPI_CXX_INCLUDE_PATH: /home/app/mpt/mpt-2.12-p11218/include
+MPI_C_INCLUDE_PATH: /home/app/mpt/mpt-2.12-p11218/include
+MPI_Fortran_INCLUDE_PATH: /home/app/mpt/mpt-2.12-p11218/include
+ROKKO_SOLVER_ROOT: $WORK/materiapps-mt
+```
+
 SGIMPTを使った場合：
 ```
 cmake /home/k0221/k022100/development/rokko -DBUILD_Python_BINDING=OFF -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_CXX_FLAGS=-mt -DCMAKE_C_COMPILER=mpicc -DCMAKE_C_FLAGS=-mt -DCMAKE_Fortran_COMPILER=mpif90 -DCMAKE_Fortran_FLAGS=-mt -DCMAKE_INSTALL_PREFIX=/work/k0221/k022100/build -DELPA_INCLUDE_DIR=/work/k0221/k022100/materiapps-mt/elpa-2015.11.001-1/Release/include/elpa_openmp-2015.11.001/modules -DMPI_CXX_INCLUDE_PATH=/home/app/mpt/mpt-2.12-p11218/include -DMPI_CXX_LIBRARIES=-mt -DMPI_C_INCLUDE_PATH=/home/app/mpt/mpt-2.12-p11218/include -DMPI_C_LIBRARIES=-mt -DMPI_Fortran_INCLUDE_PATH=/home/app/mpt/mpt-2.12-p11218/include -DMPI_Fortran_LIBRARIES=-mt -DROKKO_SOLVER_ROOT=/work/k0221/k022100/materiapps-mt
