@@ -65,6 +65,7 @@ CMAKE_INSTALL_PREFIX: $WORK/materiapps-intelmpi/rokko
 SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
 ELPA_INCLUDE_DIR: $WORK/materiapps-intelmpi/elpa-2015.11.001-1/Release/include/elpa_openmp-2015.11.001/modules
 ROKKO_SOLVER_ROOT: $WORK/materiapps-intelmpi
+BOOST_ROOT: $WORK/materiapps-intelmpi/boost/boost-1.60.0-1
 
 [sgimpt]
 CMAKE_CXX_FLAGS: -mt
