@@ -54,5 +54,6 @@ Welcome to the Rokko wiki!
  * [Gitコマンドの省略法](GitOmit)
 * Python
  * [scipyのsparseパッケージ](ScipySparse)
+* MPI並列プログラムのデバッグ(MPIParallelDebug)
 * [Linuxコマンド](LinuxCommand)
 * [ビルド方法（advanced）](RokkoDeveloperBuilding)
