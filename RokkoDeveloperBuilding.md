@@ -13,6 +13,11 @@ MPIコンパイラのラッパー名にハイフンが入っていると、カ�
 対策：フルパスで指定する。  
 例：`-D CMAKE_CXX_COMPILER=mpicxx-openmpi-clang34`ではなく、`-D CMAKE_CXX_COMPILER=/opt/local/bin/mpicxx-openmpi-clang34`と指定
 
+ビルド時に設定されていく変数を表示
+```
+cmake -L .
+```
+
 ## 動的ライブラリのパスの設定
 ### Macの場合
 ```
