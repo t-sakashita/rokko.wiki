@@ -34,3 +34,8 @@ CMAKE_BUILD_TYPE: Debug
 BUILD_Fortran_BINDING: OFF
 ```
 
+Boostのビルド済みライブラリはまだ作成されていない。
+そのため、以下のソースを読み込む。
+```
+BOOST_ROOT: /global/app/materiapps/tool/boost/boost_1_55_0-1
+```
