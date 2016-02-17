@@ -35,7 +35,7 @@ BUILD_Fortran_BINDING: OFF
 ```
 
 Boostのビルド済みライブラリはまだ作成されていない。
-そのため、以下のソースを読み込む。
+そのため、FX10用のパッチが当てられた以下のソースを読み込む。
 ```
 BOOST_ROOT: /global/app/materiapps/tool/boost/boost_1_55_0-1
 ```
