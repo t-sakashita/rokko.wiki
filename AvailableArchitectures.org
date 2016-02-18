@@ -1,5 +1,8 @@
 ** 動作確認をしたアーキテクチャ
 
+* clang36 + OpenMPI on Mac
+
+** 確認したいアーキテクチャ
 
 | マシン   | コンパイラ | LAPACK/BLAS |
 | K / FX10 | Fujitsu | SSL2, netlib |
