@@ -1,6 +1,6 @@
 ** 動作確認をしたアーキテクチャ
 
-* clang36 + OpenMPI on Mac
+- clang36 + OpenMPI on Mac
 
 ** 確認したいアーキテクチャ
 
