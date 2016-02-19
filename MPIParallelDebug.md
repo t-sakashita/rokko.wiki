@@ -7,6 +7,21 @@ module load totalview
 totalview
 ```
 
+### sekirei（物性研システムB）において、スレッド並列で実行されているかのテスト
+コマンド末尾に&をつけて、バックグラウンドでプログラム実行
+```
+mpijob -np 4 scalapack_pdsyevd_fixed_block 30000 > a.log 2>&1 &
+```
+
+以下を実行する。
+```
+ps aux -Lm | grep scalapack
+```
+```
+ps -eLfm | grep scalapack
+```
+NLWPのコラムにスレッド数が表示される。
+
 ### ツール
 * SPINDLE:　scalable dynamic library loading
 * ReMPI: MPI record and reply（そろそろ公開）
