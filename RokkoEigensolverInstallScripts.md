@@ -6,6 +6,18 @@ export PREFIX_ROKKO=$HOME/rokko_solvers
 mkdir ${PREFIX_ROKKO}
 ```
 
+$HOME/.rokkoinstallerにインストール作業用のパスを通す。
+```
+export PREFIX_ROKKO=$WORK/materiapps-intelmpi
+export SOURCE_DIR=$WORK/source
+export BUILD_DIR=$WORK/build-intelmpi
+
+#export PREFIX_ROKKO=$WORK/materiapps
+#export SOURCE_DIR=$WORK/source
+#export BUILD_DIR=$WORK/build
+```
+上記は環境変数でも設定できる。（同名であれば環境設定の方が優先順位が高い。）
+
 ### スクリプトの仕様
 [3rd-party/install](https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install)に、ソルバごとに以下のように同じ名前のスクリプトがある。
 
