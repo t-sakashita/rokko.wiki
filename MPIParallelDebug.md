@@ -51,3 +51,31 @@ tar xvf ext.tgz
 ./configure -bfd=download -pdt=$HOME/pdt -pdt_c++=g++ -prefix=$HOME/tau -arch=sparc64fx -c++=mpiFCCpx -cc=mpifccpx -fortran=mpifrtpx -mpi
 ```
 
+TAUのラッパーコンパイラで使用するMakefileを指定：
+```
+export TAU_MAKEFILE=$TAU/Makefile.tau-mpi-pdt-openmp-opari-fujitsu
+```
+
+#### TAUで最新版のC++パーサを使う。
+以下のようにすれば、使用するパーサを最新版の`cxxparse4101`とできる。
+```
+export TAU_OPTIONS='-optPdtCxxParser=cxxparse4101 -optVerbose'
+```
+しかし、今のところ、このパーサ（ROSE）は、Boostはインクルードするだけでもエラーとなりパースできない。
+よって、Rokkoのコンパイルもできない。
+
+TAUのC++コンパイララッパーを使用する事は諦める。
+代わりに、以下のように対処する。
+* コンパイラは通常の富士通コンパイラをデバッグモード（-gをつける）使用する。
+* 実行時に`tau_exec -ebs`をつける：
+```
+mpiexec tau_exec -ebs ./foo
+```
+
+オプションの一覧は、tau_compiler.shで見れる。
+
+### vampirの起動
+拡張子がotf2のファイルを指定
+```
+traces.otf2
+```
