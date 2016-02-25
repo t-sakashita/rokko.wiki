@@ -30,23 +30,23 @@ NLWPのコラムにスレッド数が表示される。
 * io-watchingdog　hangを検出する。フリーズによる計算機資源の無駄を防止
 
 #### TAUのインストール
-pdtのインストール
+**準備：pdtのインストール**
 * pdtはオプション要らない（-prefixでインストールを指定するだけ）
 * フロントエンドでGNUコンパイラを使うため
 ```
 ./configure -prefix=
 ```
 
-TAU（paraprofを含む）のインストール
-makiでは、wgetが使えない。
+**TAU（paraprofを含む）のインストール**
+makiでは、wgetが使えないので、PCでダウンロードして、makiに転送。
 ```
 wget tau.uoregon.edu/ext.tgz
 scp ext.tgz maki:
 ```
-以下で、ダウンロードしたのと同じ扱いができる。
+以下のように、TAUのソースディレクトリの中にext.tgzの解凍したものをおくと、ダウンロードしたのと同じ扱いができる。
 ```
 ssh maki
-cd tar-2.25
+cd tau-2.25
 tar xvf ext.tgz
 ./configure -bfd=download -pdt=$HOME/pdt -pdt_c++=g++ -prefix=$HOME/tau -arch=sparc64fx -c++=mpiFCCpx -cc=mpifccpx -fortran=mpifrtpx -mpi
 ```
