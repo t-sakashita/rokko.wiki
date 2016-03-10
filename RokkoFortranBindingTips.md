@@ -120,8 +120,8 @@ Fortranから呼ばれるためのものなので、このC wrapperの入力引�
   end type rokko_distributed_matrix
 ```
 
-そのため、構造体ごとコピーする必要があるため、Fortranでの入力変数としては`value, intent(in)`属性を指定する必要あり。
-行列の中身をいじる場合も、書き込む場合も、`value, intent(in)`とする。
+* 構造体ごとコピーする必要があるため、Fortranでの入力変数としては`value, intent(in)`属性を指定する必要あり。
+* 行列の中身をいじる場合も、書き込む場合も、`value, intent(in)`とする。
 
 ```
   interface
