@@ -136,3 +136,6 @@ Fortranから呼ばれるためのものなので、このC wrapperの入力引�
 
 ### Fortran bindingで、wrapしたクラスの解放
 各destruct関数では、deleteした後に、ヌルポインタ（C++では"0"）を代入する。
+
+### Fortranの予約語
+* `dim`や`value`は予約語→`n`や`val`を使う。
