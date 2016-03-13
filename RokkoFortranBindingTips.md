@@ -140,3 +140,9 @@ Fortranから呼ばれるためのものなので、このC wrapperの入力引�
 ### Fortranの予約語
 * Fortranには予約語という概念はないので、`dim`や`value`は元々あるキーワード名をユーザ変数として使っても問題ない。→見やすくするために、`n`や`val`を使う。
 
+### C言語とFortranの関数名の衝突防止
+C言語とFortranで同名の関数がある場合、シンボル名がぶつかるのを防止するために、関数宣言でbind(c)を外す。（シンボル名のアンダースコアの数が異なるため、ぶつからなくなる。）
+```
+  subroutine rokko_distributed_matrix_generate_function(matrix, func_in) !bind(c)
+    use iso_c_binding
+```
