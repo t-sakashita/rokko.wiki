@@ -9,6 +9,13 @@
 ```fortran
   character(len=:), allocatable :: str
 ```
+## 通常のFortran文字列をC言語に渡す場合
+`trim`した後にc_null_charを追加する必要がある。
+```
+  character(*), intent(in) :: key
+  character(*), intent(in) :: val
+  call rokko_parameters_set_string_c (params, trim(key)//c_null_char, trim(val)//c_null_char)
+```
 
 #### Fortranの関数の引数
 * 入力変数：valueを付けて渡す
