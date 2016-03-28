@@ -1,5 +1,16 @@
 ## Gitの使い方
 
+### 変更したファイルのステージング
+リポジトリで変更した全ファイルをステージング
+```
+git add -u :/
+```
+
+変更したファイルのうち、カレントディレクトリ以下のものをステージング
+```
+git add -u .
+```
+
 ### 不要になったブランチを消す
 *ローカルブランチ*
 ```
@@ -33,4 +44,3 @@ git log --graph --branches --pretty=format:"%d [%h] \"%s\""
 git merge --no-commit --no-ff branchname
 git reset --hard HEAD
 ```
-
