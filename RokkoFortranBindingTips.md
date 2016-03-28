@@ -100,7 +100,12 @@ subroutine rokko_parameters_get_string (params, key, val)
   type(string), allocatable :: names(:)
 ```
 
-以下は検討したが、使用していない。
+以下、全ての要素の文字列長が同じ配列。メモリ使用が非効率であらかじめ文字列長を決めておく必要があるが、古いFortranのバージョンでも使用可能であるため、対応したい。
+```
+  character(n), dimension(m) :: array
+```
+
+以下の方式は検討したが、使用していない。
 ```
   type array_strings
      type(string), allocatable :: string(:)
