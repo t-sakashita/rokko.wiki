@@ -25,7 +25,7 @@
 
 #### CとFortran間の文字列の関数の引数
 * 入力変数：ポインタ。Fortran側ではvalueを付ける。
-* 出力変数：２重ポインタにする。それを受け取れるようなCラッパーを書く。
+* 出力変数：２重ポインタにする。２重ポインタもiso_c_bindingの`type(c_ptr)`で受け取れる。それを受け取れるようなCラッパーを書く。
 
 ```c
 void rokko_split_solver_name_f(char* str, char** library_ptr, char** routine_ptr) {
@@ -94,7 +94,13 @@ subroutine rokko_parameters_get_string (params, key, val)
 * コピーし終わった後は、C側の文字列をfreeする。
 
 ## 文字列からなる配列の定義
-string.F90で以下のように定義している。
+`type(string)`をstring.F90で定義。
+`type(string)`の割り付け配列を用いれば、配列のサイズを動的に指定できる。（使用例：`parameters`の`keys`や、登録されたソルバ名）
+```
+  type(string), allocatable :: names(:)
+```
+
+以下は検討したが、使用していない。
 ```
   type array_strings
      type(string), allocatable :: string(:)
