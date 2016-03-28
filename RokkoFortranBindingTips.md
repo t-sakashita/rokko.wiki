@@ -9,6 +9,8 @@
 ```fortran
   character(len=:), allocatable :: str
 ```
+* Intelコンパイラでは特別な処理をしているらしい。http://wwweic.eri.u-tokyo.ac.jp/computer/manual/altix/compile/Fortran/Intel_Fdoc91/main_for/mergedProjects/bldaps_for/pgwchars.htm
+
 ## 通常のFortran文字列をC言語に渡す場合
 `trim`した後にc_null_charを追加する必要がある。
 ```
