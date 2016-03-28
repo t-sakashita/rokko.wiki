@@ -92,6 +92,13 @@ subroutine rokko_parameters_get_string (params, key, val)
 * コピーし終わった後は、C側の文字列をfreeする。
 
 ## 文字列からなる配列の定義
+string.F90で以下のように定義している。
+```
+  type array_strings
+     type(string), allocatable :: string(:)
+     integer :: size
+  end type array_strings
+```
 
 ## diagonalize関数のオーバーロード
 Fortranでは、function（戻り値ありの関数）において、戻り値を受け取らないことはできない。
