@@ -11,6 +11,13 @@
 * かといって、サイズを仮に(1,1)としてみると、sys2blacs_handleでエラーとなる。これは、MPI_Group_inclに無効なプロセス番号が渡されるため。
 
 * EigenExaでは、部分コミュニケータを使用する場合も、MPI_COMM_WORLD全体でEigenExaを呼び出す必要がある。
+
+* MPI_COMM_NULLには、その意味から、(0,0)サイズのグリッドを割り当てるのが合理的である。
 そのため、Rokkoでは、(0,0)サイズのグリッドの問題が起きる。
 
+* Rokkoのgridやmapping_bcでも、各種のサイズ計算の際にゼロ割の例外が起こる。
+
+
+netlibのBLACSは、全てC言語で書かれている。
+Fortan版コミュニケータは、`MPI_Fint`ではなく、`int`型で扱われているのが不安。
 
