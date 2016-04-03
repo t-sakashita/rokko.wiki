@@ -24,12 +24,19 @@
 - netlib版と同様に、大抵のBLACSの実装にはC言語が用いられていると思われる。つまり、むしろCblacsこそがオリジナルのBLACSであり、Fortran版はそのラッパーのはず。
 - Cblacs（C言語）、Fortran版BLACS、LAPACKEライクなRokkoラッパー（C言語）、C++（Rokko）という冗長な構造となっている。
 
-## ソルバライブラリとの整合性
-* BLACSでは(0,0)サイズのグリッドを使用すると、エラーとなる。
+##＃ ソルバライブラリとの整合性
+
+* EigenExaでは、部分コミュニケータを使用する場合も、`MPI_COMM_WORLD`全体でEigenExaを呼び出す必要がある。
+
+*対策*
+* BLACSでは(0,0)サイズのグリッドを使用すると、エラーとなる：
+```
+BLACS ERROR 'Illegal grid (0 x 0), #procs=5'
+from {-1,-1}, pnum=4, Contxt=-1, on line -1 of file 'BLACS_GRIDINIT/BLACS_GRIDMAP'.
+```
 
 * かといって、サイズを仮に(1,1)としてみると、`sys2blacs_handle`でエラーとなる。これは、MPI_Group_inclに無効なプロセス番号が渡されるため。
 
-* EigenExaでは、部分コミュニケータを使用する場合も、MPI_COMM_WORLD全体でEigenExaを呼び出す必要がある。
 
 * `MPI_COMM_NULL`には、その意味から、(0,0)サイズのグリッドを割り当てるのが合理的である。
 Rokkoでは、(0,0)サイズとしている。そのため、グリッドの問題が起きる。
@@ -53,6 +60,6 @@ mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
 
 
 ### 不要と判明した知識
-*`NOTINCONTEXT`*
-*`blacs_gridmap`は、`MPI_COMM_NULL`の場合、`NOTINCONTEXT`という定整数を設定する。
-*これは、他のScaLAPACK/BLACSのルーチンでは、一切チェックされないので無意味。ScaLAAPCKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
+*NOTINCONTEXT*
+* `blacs_gridmap`は、`MPI_COMM_NULL`の場合、`NOTINCONTEXT`という定整数を設定する。
+* これは、他のScaLAPACK/BLACSのルーチンでは、一切チェックされないので無意味。ScaLAAPCKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
