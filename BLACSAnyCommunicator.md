@@ -33,4 +33,5 @@ mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
 ScaLAAPCKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
 
 netlibのBLACSは、全てC言語で書かれている。
-Fortan版コミュニケータは、`MPI_Fint`ではなく、じかに`int`型で扱われているのが不安。
+Fortan版コミュニケータは、`MPI_Fint`ではなく、じかに`int`型で扱われている。MPI実装によってはエラーとならないか？
+
