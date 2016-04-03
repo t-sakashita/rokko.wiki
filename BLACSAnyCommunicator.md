@@ -1,17 +1,40 @@
-## BLACSで任意のコミュニケータをとれるようにする方法
+## ScaLAPACK版の固有値ソルバにおいて任意のコミュニケータをとれるようにする方法
 
 文書： www.netlib.org/blacs/mpiblacs_issues.ps
 
+### Rokkoラッパーでの実装
+
+- 使用する：`sys2blacs_handle_`、`free_blacs_system_handle_`（Fortran式の名前）
+- 使用しない：`Csys2blacs_handle`、`Cfree_blacs_system_handle`
+
+*上記を使用する理由*
+- Rokkoで使用するルーチンを、LAPACK、ScaLAPACKと同様に、BLACSともFortran版に統一した。
+- BLACSのCblacsは、別途ライブラリのリンクが必要であるかもしれないから、使わない。
+- Fortran式の名前の関数にLAPACKEライクなラッパーを書いた。
+
+*netlib版の実装*
+
+- 上記４つの関数は全て、C関数。Fortranラッパーではない。
+- `sys2blacs_handle_`では、`BI_TransUserComm`関数が呼び出される。（実際にScaLAPACKのソースコードにprintf文を挿入してみる事により確認した。）
+- Fortan版コミュニケータは、`MPI_Fint`ではなく、じかに`int`型で扱われている。MPI実装によってはエラーとならないか？
+- `Csys2blacs_handle`では、MPIコミュニケータを直接扱っている。
+
+*上記の問題点*
+
+- netlib版と同様に、大抵のBLACSの実装にはC言語が用いられていると思われる。つまり、むしろCblacsこそがオリジナルのBLACSであり、Fortran版はそのラッパーのはず。
+- Cblacs（C言語）、Fortran版BLACS、LAPACKEライクなRokkoラッパー（C言語）、C++（Rokko）という冗長な構造となっている。
+
+## ソルバライブラリとの整合性
 * BLACSでは(0,0)サイズのグリッドを使用すると、エラーとなる。
 
 * かといって、サイズを仮に(1,1)としてみると、`sys2blacs_handle`でエラーとなる。これは、MPI_Group_inclに無効なプロセス番号が渡されるため。
 
 * EigenExaでは、部分コミュニケータを使用する場合も、MPI_COMM_WORLD全体でEigenExaを呼び出す必要がある。
 
-* MPI_COMM_NULLには、その意味から、(0,0)サイズのグリッドを割り当てるのが合理的である。
-そのため、Rokkoでは、(0,0)サイズのグリッドの問題が起きる。
+* `MPI_COMM_NULL`には、その意味から、(0,0)サイズのグリッドを割り当てるのが合理的である。
+Rokkoでは、(0,0)サイズとしている。そのため、グリッドの問題が起きる。
 
-* Rokkoのgridやmapping_bcでも、各種のサイズ計算の際にゼロ割の例外が起こる：
+* Rokkoの`grid`や`mapping_bc`でも、各種のサイズ計算の際にゼロ割の例外が起こる：
 ```
 mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
     // Determine mb, nb, lld, larray
@@ -30,9 +53,6 @@ mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
 
 
 ### 不要と判明した知識
-`blacs_gridmap`は、`MPI_COMM_NULL`の場合、`NOTINCONTEXT`という定整数を設定する。
-これは、他のScaLAPACK/BLACSのルーチンでは、一切チェックされないので無意味。
-ScaLAAPCKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
-
-netlibのBLACSは、全てC言語で書かれている。
-Fortan版コミュニケータは、`MPI_Fint`ではなく、じかに`int`型で扱われている。MPI実装によってはエラーとならないか？
+*`NOTINCONTEXT`*
+*`blacs_gridmap`は、`MPI_COMM_NULL`の場合、`NOTINCONTEXT`という定整数を設定する。
+*これは、他のScaLAPACK/BLACSのルーチンでは、一切チェックされないので無意味。ScaLAAPCKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
