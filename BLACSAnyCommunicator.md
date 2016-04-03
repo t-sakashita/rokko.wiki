@@ -63,6 +63,11 @@ mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
   }
 ```
 
+## ソルバに依存しないRokkoインターフェースの仕様
+rokko::gridのみ、MPI_COMM_NULLでもエラーとならないようにした。
+以下の値が設定される。
+* nprocs=0, nprow=0, npcol=0
+* myrank=-1、myrow=-1, mycol=-1
 
 ### 不要と判明した知識
 *NOTINCONTEXT*
