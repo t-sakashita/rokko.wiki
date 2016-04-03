@@ -65,4 +65,4 @@ mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
 ### 不要と判明した知識
 *NOTINCONTEXT*
 * `blacs_gridmap`は、`MPI_COMM_NULL`の場合、`NOTINCONTEXT`という定整数を設定する。
-* これは、他のScaLAPACK/BLACSのルーチンでは、一切チェックされないので無意味。ScaLAAPCKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
+* これは、他のScaLAPACK/BLACSのルーチンでは、一切チェックされないので無意味。ScaLAPACKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
