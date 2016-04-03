@@ -26,25 +26,27 @@
 
 ### ソルバライブラリとの整合性
 部分MPIコミュニケータでソルバを呼び出すときに、その中に`MPI_NULL_COMM`があるとフリーズする。
+
 *対策*
 * ScaLAPACK、ELPA：`MPI_COMM_NULL`の場合、if文で処理を分けることで、ScaLAPACKルーチンを呼び出すインターフェース関数に参加させない。
 * PMRRR(Elemental)：処理を分けても原因不明のフリーズ
 * EigenExaでは、部分コミュニケータを使用する場合も、`MPI_COMM_WORLD`全体でEigenExaを呼び出す必要がある。
-Rokkoで行おうとすると、EigenExaで`blacs_gridmap`で以下のエラー
+
+RokkoとEigenExaでは、方法が異なる。そのため、RokkoからEigenExaを部分コミュニケータで使用しようとすると、`blacs_gridmap`で以下のエラーが起きる。
 ```
 BLACS ERROR 'Illegal grid (0 x 0), #procs=5'
 from {-1,-1}, pnum=4, Contxt=-1, on line -1 of file 'BLACS_GRIDINIT/BLACS_GRIDMAP'.
 ```
-これは、BLACSでは(0,0)サイズのグリッドを使用できないため。
+このエラーは、BLACSでは(0,0)サイズのグリッドを使用できないため。
 
-EigenExa向けの検討
+*EigenExa向けの対策の検討*
 
 * `MPI_COMM_NULL`には、その意味から、(0,0)サイズのグリッドを割り当てるのが合理的である。
 Rokkoでは、(0,0)サイズとしている。そのため、グリッドの問題が起きる。
 
-* サイズを仮に(1,1)としてみると、`sys2blacs_handle`でエラーとなる。これは、`MPI_Group_incl`に無効なプロセス番号が渡されるため。
+* エラーを回避するための対策としてサイズを仮に(1,1)としてみると、`sys2blacs_handle`でエラーとなる。このエラーは、`MPI_Group_incl`に無効な1x1=1個のプロセス番号が渡されるため。
 
-* (0,0)サイズのグリッド二大して、Rokkoの`grid`や`mapping_bc`でも、各種のサイズ計算の際にゼロ割の例外が起こる：
+* (0,0)サイズのグリッドに対して、Rokkoの`grid`や`mapping_bc`でも、各種のサイズ計算の際にゼロ割の例外が起こる：
 ```
 mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
     // Determine mb, nb, lld, larray
@@ -65,4 +67,4 @@ mapping_bc<matrix_col_major> default_mapping(int dim, grid const& g)  const {
 ### 不要と判明した知識
 *NOTINCONTEXT*
 * `blacs_gridmap`は、`MPI_COMM_NULL`の場合、`NOTINCONTEXT`という定整数を設定する。
-* これは、他のScaLAPACK/BLACSのルーチンでは、一切チェックされないので無意味。ScaLAPACKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。
+* これは、他のScaLAPACKのルーチンでは一切チェックされないので無意味。ScaLAPACKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である場合、はじいている訳ではない。`MPI_COMM_NULL`は、メインプログラムの中でユーザが排除するしかなさそうだ。
