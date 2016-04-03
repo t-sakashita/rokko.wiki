@@ -1,4 +1,4 @@
-## ScaLAPACK版の固有値ソルバにおいて任意のコミュニケータをとれるようにする方法
+## ScaLAPACKの固有値ソルバにおいて任意のコミュニケータをとれるようにする方法
 
 文書： www.netlib.org/blacs/mpiblacs_issues.ps
 
