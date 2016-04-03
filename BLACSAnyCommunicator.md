@@ -16,8 +16,8 @@
 
 - 上記４つの関数は全て、C関数。Fortranラッパーではない。
 - `sys2blacs_handle_`では、`BI_TransUserComm`関数が呼び出される。（実際にScaLAPACKのソースコードにprintf文を挿入してみる事により確認した。）
-- Fortan版コミュニケータは、`MPI_Fint`ではなく、じかに`int`型で扱われている。MPI実装によってはエラーとならないか？
-- `Csys2blacs_handle`では、MPIコミュニケータを直接扱っている。
+- Fortran版コミュニケータは、`MPI_Fint`ではなく、じかに`int`型で扱われている。MPI実装によってはエラーとならないか？
+- `Csys2blacs_handle`では、MPIコミュニケータを直接扱っている。（こちらの方が安全）
 
 *上記の問題点*
 
