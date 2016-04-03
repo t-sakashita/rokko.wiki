@@ -24,7 +24,7 @@
 - netlib版と同様に、大抵のBLACSの実装にはC言語が用いられていると思われる。つまり、むしろCblacsこそがオリジナルのBLACSであり、Fortran版はそのラッパーのはず。
 - Cblacs（C言語）、Fortran版BLACS、LAPACKEライクなRokkoラッパー（C言語）、C++（Rokko）という冗長な構造となっている。
 
-##＃ ソルバライブラリとの整合性
+### ソルバライブラリとの整合性
 
 * EigenExaでは、部分コミュニケータを使用する場合も、`MPI_COMM_WORLD`全体でEigenExaを呼び出す必要がある。
 
