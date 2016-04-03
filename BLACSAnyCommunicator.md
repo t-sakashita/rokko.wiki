@@ -1,5 +1,7 @@
 ## BLACSで任意のコミュニケータをとれるようにする方法
 
+文書： www.netlib.org/blacs/mpiblacs_issues.ps
+
 * BLACSでは(0,0)サイズのグリッドを使用すると、エラーとなる。
 
 * かといって、サイズを仮に(1,1)としてみると、`sys2blacs_handle`でエラーとなる。これは、MPI_Group_inclに無効なプロセス番号が渡されるため。
@@ -34,4 +36,3 @@ ScaLAAPCKの各ルーチンにおいて、プロセスが`NOTINCONTEXT`である
 
 netlibのBLACSは、全てC言語で書かれている。
 Fortan版コミュニケータは、`MPI_Fint`ではなく、じかに`int`型で扱われている。MPI実装によってはエラーとならないか？
-
