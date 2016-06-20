@@ -11,6 +11,7 @@ Welcome to the Rokko wiki!
 
 ## 必須ライブラリのインストール
 * [Boostのインストール](wiki/InstallingBoost)
+* [Python関連のインストール](wiki/InstallingPython)
 
 ## Rokkoのビルド
 * [動作確認をしたアーキテクチャ](wiki/AvailableArchitectures)
