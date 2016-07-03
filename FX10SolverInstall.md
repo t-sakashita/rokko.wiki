@@ -13,7 +13,25 @@ export BUILD_DIR=$WORK/build
 bash fx10.sh
 ```
 
-## PETScのインストール
+
+## PETScのインストール（バッチジョブ）
+```
+bash fx10.sh
+```
+conftest-arch-linux2-c-optというファイルが生成される。
+
+ジョブスクリプトを投入：
+```
+#!/bin/sh
+#PJM -L "rscgrp=fx-small"
+#PJM -L "node=12"
+#PJM --mpi "proc=192"
+#PJM -L "elapse=10:00"
+#PJM -j
+#PJM -S
+
+mpiexec ./conftest-arch-linux2-c-opt
+```
 バッチジョブの実行で作られる、設定ファイルを実行
 ```
 python reconfigure-Linux-s64fx.py
