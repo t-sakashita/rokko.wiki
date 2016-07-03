@@ -24,13 +24,13 @@ conftest-arch-linux2-c-optというファイルが生成される。
 ```
 #!/bin/sh
 #PJM -L "rscgrp=fx-small"
-#PJM -L "node=12"
-#PJM --mpi "proc=192"
+#PJM -L "node=1"
+#PJM --mpi "proc=1"
 #PJM -L "elapse=10:00"
 #PJM -j
 #PJM -S
 
-mpiexec ./conftest-arch-linux2-c-opt
+mpiexec ./conftest-Linux-s64fx
 ```
 バッチジョブの実行で作られる、設定ファイルを実行
 ```
