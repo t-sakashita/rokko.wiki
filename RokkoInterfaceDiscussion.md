@@ -23,4 +23,5 @@
 
 ## Fortran binding
 * [Fortran Binding作成上のメモ](RokkoFortranBindingTips)
+* [モジュール化の方針](RokkoFortranModule)
 * [Fortran関数のオーバーロードの方針](RokkoFortranFunctionOverload)
