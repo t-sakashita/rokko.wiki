@@ -14,7 +14,7 @@ bash fx10.sh
 ```
 
 
-## PETScのインストール（バッチジョブ）
+## PETScのインストール（クロスコンパイル、バッチジョブ）
 ```
 bash fx10.sh
 ```
@@ -42,4 +42,10 @@ python reconfigure-Linux-s64fx.py
 makeで全てをリンクしてライブラリを作る際に仮想メモリが足りなくなるので、その上限を上げる：
 ```
 ulimit -v 100000
+```
+
+## SLEPcのインストール（クロスコンパイル）
+`PETSC_DIR`と`PETSC_ARCH`を設定して、以下を実行するだけ。
+```
+bash fx10.sh
 ```
