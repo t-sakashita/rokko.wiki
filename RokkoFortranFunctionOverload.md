@@ -1,8 +1,5 @@
 ## Fortran関数のオーバーロードの方針
 
-以下のように、interface構文の中に、
-
-
 `interface`構文の後に総称名に書き、オーバロードする副プログラムを列挙する。
 * モジュールプロシージャの場合：`module procedure`を付ける。例：https://gist.github.com/t-sakashita/8cfd3f85277959f63ef560db2bfd02a5
 * 外部副プログラムの場合：単に`procedure`とする。（`module procedure`を付けるとエラーとなる。）
@@ -16,13 +13,14 @@
 * `construct`は使わず、`rokko_construct`と名付ける。
 
 ## `class`キーワードの使用
-参考：https://github.com/t-sakashita/fortran_cxx_usage/tree/master/fortran_cxx_interoperability/two_classes
 `class`キーワードを使えば、moduleの実体が複数作れる。
 ```
 call params%set("",)
 ```
 オブジェクトを第一引数として書くか、%の前に書くかの違いであり、記述の長さに違いはない。
 また、Fortranユーザにはなじみがないし、コンパイラの対応状況、オーバーヘッドが未知である。まだ導入しない。
+
+参考：https://github.com/t-sakashita/fortran_cxx_usage/tree/master/fortran_cxx_interoperability/two_classes
 
 ## Fortran2008が普及した後に検討
 * コンストラクタのような書き方
