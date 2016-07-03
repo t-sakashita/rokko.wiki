@@ -12,3 +12,9 @@ export SOURCE_DIR=$WORK/source
 export BUILD_DIR=$WORK/build
 bash fx10.sh
 ```
+
+## PETScのインストール
+全てをリンクしてライブラリを作る際に仮想メモリが足りなくなるので、その上限を上げる：
+```
+ulimit -v 100000
+```
