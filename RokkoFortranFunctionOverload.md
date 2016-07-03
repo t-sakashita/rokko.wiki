@@ -15,12 +15,14 @@
 * `parameters`ではなく、`rokko_parameters`と名付ける。
 * `construct`は使わず、`rokko_construct`と名付ける。
 
+## `class`キーワードの使用
+参考：https://github.com/t-sakashita/fortran_cxx_usage/tree/master/fortran_cxx_interoperability/two_classes
 `class`キーワードを使えば、moduleの実体が複数作れる。
 ```
 call params%set("",)
 ```
 オブジェクトを第一引数として書くか、%の前に書くかの違いであり、記述の長さに違いはない。
-まt、Fortranユーザにはなじみがないし、コンパイラの対応状況、オーバーヘッドが未知である。まだ導入しない。
+また、Fortranユーザにはなじみがないし、コンパイラの対応状況、オーバーヘッドが未知である。まだ導入しない。
 
 ## Fortran2008が普及した後に検討
 * コンストラクタのような書き方
