@@ -58,3 +58,4 @@ Welcome to the Rokko wiki!
 * [MPI並列プログラムのデバッグ](MPIParallelDebug)
 * [Linuxコマンド](LinuxCommand)
 * [ビルド方法（advanced）](RokkoDeveloperBuilding)
+* [CMakeのTips](TipsCMake)
