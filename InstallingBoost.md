@@ -46,3 +46,7 @@ cd 25_boost
 bash intel.sh
 ```
 
+## Ubuntu
+```
+sudo apt-get install libboost-all-dev
+```
