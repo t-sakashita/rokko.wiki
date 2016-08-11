@@ -46,7 +46,7 @@ cd 25_boost
 bash intel.sh
 ```
 
-## Ubuntu
+## Ubuntu14.04.4 LTS
 ```
 sudo apt-get install libboost-all-dev
 ```
