@@ -13,3 +13,10 @@ Ubuntuの場合
 ```
 sudo pip numpy
 ```
+
+*注* 以下で使用するMPIは同じである必要がある。
+* Pythonのビルド
+* ソルバのビルド
+* Rokkoのビルド
+
+Intel MPIを使う場合は、Pythonやmpi4pyのビルドもIntel MPIで行わなければならないはず。
