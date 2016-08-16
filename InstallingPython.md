@@ -7,3 +7,9 @@ OpenMPIを使ったインストール方法
 ```
 sudo port install py27-mpi4py +openmpi
 ```
+
+Ubuntuの場合
+
+```
+sudo pip numpy
+```
