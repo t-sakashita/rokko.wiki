@@ -7,6 +7,12 @@ findpackageのデバッグ
 
 
 ### Ctest
+
+実行したコマンド、実行結果、実行時間を表示
+```
+ctest --verbose
+```
+
 エラーが起こったテストのみ実行結果を表示する。
 ```
 ctest --output-on-failure
