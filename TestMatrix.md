@@ -3,5 +3,5 @@
 ### 密行列
 
 * Frank行列の逆行列（ラプラシアン行列）について
-* [Frank行列とminij行列](wiki/MinijMatrix)
+* [Frank行列とminij行列](MinijMatrix)
 
