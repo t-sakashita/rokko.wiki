@@ -13,3 +13,6 @@ A(i,j) = min(i, j)
 ```
 上記の対称なFrank行列の、上下、左右を入れ替えたもの。
 固有値は、上記の対称なFrank行列と同じ。
+
+海外で使われているのは、minij行列
+http://www.netlib.org/linalg/testmats
