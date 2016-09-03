@@ -16,3 +16,6 @@ A(i,j) = min(i, j)
 
 海外で使われているのは、minij行列
 http://www.netlib.org/linalg/testmats
+
+日本のHPCでは、対称Frank行列の方が使われている。
+ただし、海外では、Frank行列は、この対称Frank行列ではなく、上Hessenberg行列の事を指す。
