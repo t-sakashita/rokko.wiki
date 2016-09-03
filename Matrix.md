@@ -58,14 +58,15 @@ https://github.com/t-sakashita/rokko/blob/develop/sample/sparse/laplacian_mfree_
 * start_kからend_kの計算には、通信が不要
 
 ### 今後の課題：ラプラシアン行列の理論固有値の求め方。
-おそらく、巡回行列の固有値問題の求め方に近い方法で行える。考え中。
+
+この行列の固有値は、以下である。
 
 ```math
 \left( \sum_{k=1}^n a_k b_k \right)^{!!2} \leq
 \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
 ```
 
-$$
-\sum_k
-$$
+この導出方法は、以下の文献にある。
+　山本哲朗「行列解析ノート　～ 珠玉の定理と精選問題 ～」サイエンス社 p.52 例3
+
 
