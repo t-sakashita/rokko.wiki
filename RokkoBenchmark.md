@@ -58,6 +58,12 @@ CRSとmfreeの比較の際の注意
 * mfreeのdiagonal前処理の影響
 
 
+## ビルドの際の注意
+RokkoなしのELPAのベンチマークを行う際には、ELPAのビルド時に作られた.modファイルの場所を指定して、Rokkoをビルドする必要がある。
+```
+ELPA_INCLUDE_DIR: /home/rokko/elpa/Debug/include/elpa_openmp-2016.05.003/modules
+```
+
 ## 計測の方法
 * プロセス間にばらつきがある場合は、`MPI_Wtime`の前に`MPI_Barrier()`を置く。
 * この場合、`MPI_Barrier()`の実行時間も計測時間に含まれてしまう。
