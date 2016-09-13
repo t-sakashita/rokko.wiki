@@ -1,6 +1,8 @@
 ** 動作確認をしたアーキテクチャ
 
-- clang36 + OpenMPI on Mac
+* clang36 + OpenMPI on Mac
+
+* 物性研sekirei（Intel 16.0.3.210 + SGIMPT 2.14）
 
 ** 確認したいアーキテクチャ
 
@@ -12,3 +14,4 @@
 | MacBook  | Intel | MKL, ACML, OpenBLAS, ATLAS, netlib |
 |          | GNU   | framework Accelerate, OpenBLAS, ATLAS, netlib |
 |          | Clang | framework Accelerate, OpenBLAS, ATLAS, netlib |
+
