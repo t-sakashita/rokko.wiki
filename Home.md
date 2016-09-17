@@ -31,6 +31,7 @@ Welcome to the Rokko wiki!
 * [引用について](wiki/RokkoCitation)
 * [RokkoのPython binding](wiki/RokkoPythonBinding)
 * [Rokkoコーディングルール](wiki/CodingRule)
+* [ソルバ使用上の注意](wiki/NoticeOnUsingSolvers)
 
 ## 固有値解法の情報
 * [固有値解法とソルバ](wiki/EigenvalueAlgorithms)
