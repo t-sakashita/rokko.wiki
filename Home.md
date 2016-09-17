@@ -7,6 +7,7 @@ Welcome to the Rokko wiki!
 * アーキテクチャごとのTips
  * [Mac](wiki/MacSolverInstall)
  * [FX10](wiki/FX10SolverInstall)
+ * [Intel](wiki/IntelSolverInstall)
 * [Rokko付属の固有値ソルバのインストールスクリプトの使い方](wiki/RokkoEigensolverInstallScripts)
 
 ## 必須ライブラリのインストール
