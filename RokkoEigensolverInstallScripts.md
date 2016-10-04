@@ -6,7 +6,7 @@ export PREFIX_ROKKO=$HOME/rokko_solvers
 mkdir ${PREFIX_ROKKO}
 ```
 
-$HOME/.rokkoinstallerにインストール作業用のパスを通す。
+$HOME/.rokkoinstallerで、インストール・作業用ディレクトリを定義する。
 ```
 export PREFIX_ROKKO=$WORK/materiapps-intelmpi
 export SOURCE_DIR=$WORK/source
