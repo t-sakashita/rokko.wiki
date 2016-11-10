@@ -18,3 +18,5 @@ nothing to commit, working directory clean
 ```
 git reset --hard origin/develop
 ```
+
+参考：http://qiita.com/hnw/items/5ac4416c72dd567b263f
