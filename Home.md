@@ -54,6 +54,7 @@ Welcome to the Rokko wiki!
 ## プログラミング全般のTips
 * Git関連
  * [Gitの使い方メモ](wiki/GitUsage)
+ * [Gitのトラブル対処法](wiki/GitTrouble)
  * [Gitコマンドの省略法](GitOmit)
 * Python
  * [scipyのsparseパッケージ](ScipySparse)
