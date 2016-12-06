@@ -25,7 +25,7 @@ Welcome to the Rokko wiki!
     * [Intel](wiki/IntelRokkoInstall)
 
 ## Known issue
-* [EigenExa](wiki/KnownIssueEigenExa)
+* [ArbitraryMPICommunicator](wiki/KnownIssue_ArbitraryMPICommunicator)
 
 ## チュートリアル
 * チュートリアル資料  
