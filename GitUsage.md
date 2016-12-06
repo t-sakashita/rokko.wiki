@@ -44,3 +44,10 @@ git log --graph --branches --pretty=format:"%d [%h] \"%s\""
 git merge --no-commit --no-ff branchname
 git reset --hard HEAD
 ```
+
+httpsプロトコルが使えないスパコンでは、githubのアカウントにPCの公開鍵を登録する。
+（PCからスパコンへのログインは、Forwardagentを使うことが前提）
+sshプロトコルでcloneやfetch、pushを行えばよい。
+```
+git clone ssh://git@github.com/t-sakashita/rokko
+```
