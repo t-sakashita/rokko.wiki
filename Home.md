@@ -24,6 +24,9 @@ Welcome to the Rokko wiki!
     * [FX10](wiki/FX10RokkoInstall)
     * [Intel](wiki/IntelRokkoInstall)
 
+## Known issue
+* [EigenExa](wiki/KnownIssueEigenExa)
+
 ## チュートリアル
 * チュートリアル資料  
   PDFファイル: http://sf.net/projects/rokko-tutorial/files/  
