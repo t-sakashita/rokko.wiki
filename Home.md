@@ -24,8 +24,8 @@ Welcome to the Rokko wiki!
     * [FX10](wiki/FX10RokkoInstall)
     * [Intel](wiki/IntelRokkoInstall)
 
-## Known issue
-* [ArbitraryMPICommunicator](wiki/KnownIssue_ArbitraryMPICommunicator)
+## 制限事項（Known issue）
+* [任意のコミュニケータでの使用](wiki/KnownIssue_ArbitraryMPICommunicator)
 
 ## チュートリアル
 * チュートリアル資料  
