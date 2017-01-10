@@ -51,3 +51,10 @@ sshプロトコルでcloneやfetch、pushを行えばよい。
 ```
 git clone ssh://git@github.com/t-sakashita/rokko
 ```
+
+### 差分の見方
+
+インデントの違いは無視したdiffをとる。
+```
+git diff -w
+```
