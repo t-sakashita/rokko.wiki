@@ -1,5 +1,8 @@
 ## Linuxコマンド
 
+コマンドのインストール
+* [FX100へのインストール](wiki/CommandInstallFX100)
+
 ### ファイルの中の文字列の一斉置換
 ```
 find . -type d -name '.git' -prune -o -type f -print > ~/Downloads/file.txt | xargs sed -i "" 's/parallel_dense_solver/parallel_dense_ev/g'
