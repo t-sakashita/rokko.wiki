@@ -41,3 +41,9 @@ https://www.virtualbox.org/wiki/Downloads
 
 ## Ubuntu16 GUI
 https://gist.github.com/maxivak/c318fd085231b9ab934e631401c876b1
+
+## UbuntuをホストOSとする
+
+```
+sudo apt-get install virtualbox
+```
