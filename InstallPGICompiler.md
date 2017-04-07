@@ -1,5 +1,13 @@
 # PGIコンパイラのインストール
 
+## PGIコンパイラの良い点
+
+* OpenMPIがインストールできる。
+* ScaLAPACK-2.0.2が自動でインストールされる。
+
+## インストール
+
+MPIを使うには、以下のパッケージが必要
 ```
 sudo apt-get install librdmacm-dev
 sudo apt-get install ibacm
