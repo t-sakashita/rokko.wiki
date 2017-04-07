@@ -48,3 +48,9 @@ https://gist.github.com/maxivak/c318fd085231b9ab934e631401c876b1
 sudo apt-get install virtualbox
 sudo apt-get install vagrant
 ```
+
+## VirtualBoxをCUIで使用
+
+```
+http://kk6.hateblo.jp/entry/2012/02/23/013950
+```
