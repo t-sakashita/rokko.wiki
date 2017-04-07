@@ -28,3 +28,6 @@ yum -y install dnf
 ```
 dnf install gcc
 ```
+
+extension packをダウンロードしてインストール
+https://www.virtualbox.org/wiki/Downloads
