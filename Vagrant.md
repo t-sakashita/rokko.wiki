@@ -29,5 +29,11 @@ yum -y install dnf
 dnf install gcc
 ```
 
+## OpenMPIで必要とされるライブラリをインストール
+
+```
+dnf install librdmacm
+```
+
 extension packをダウンロードしてインストール
 https://www.virtualbox.org/wiki/Downloads
