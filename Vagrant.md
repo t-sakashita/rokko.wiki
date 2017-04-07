@@ -46,4 +46,5 @@ https://gist.github.com/maxivak/c318fd085231b9ab934e631401c876b1
 
 ```
 sudo apt-get install virtualbox
+sudo apt-get install vagrant
 ```
