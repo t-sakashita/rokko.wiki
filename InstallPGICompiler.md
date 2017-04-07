@@ -13,6 +13,8 @@ sudo apt-get install librdmacm-dev
 sudo apt-get install ibacm
 ```
 
+仮想マシンにログイン後、公開鍵を作成してauthorized_keysに追加する。
+そうしないと、mpirunでMPIプロセスが走らない。
 
 `Vagrantfile`で、以下のように、メモリを増やす。
 ```
@@ -28,6 +30,14 @@ Vagrant.configure(2) do |config|
        config.ssh.username = "ubuntu"
   end
 
-
 end
 ```
+
+## MPIコマンド
+
+```
+mpirun -np 8 -mca btl ^openib ./main
+```
+`-mca btl ^openib`が必要か？
+
+参考：http://www.olmjo.com/blog/2012/09/30/openmpi-warning/
