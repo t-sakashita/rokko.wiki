@@ -22,3 +22,9 @@ Macでは、コマンドキーでマウスカーソルを止めるか動かす�
 ```
 yum -y install dnf
 ```
+
+## GCCをインストール
+
+```
+dnf install gcc
+```
