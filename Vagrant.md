@@ -14,3 +14,5 @@ vagrant init centos7
 ```
 vagrant up
 ```
+
+Macでは、コマンドキーでマウスカーソルを止めるか動かすかを切り替える。
