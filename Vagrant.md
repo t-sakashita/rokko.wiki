@@ -1,0 +1,9 @@
+# Vagrant
+
+以下より、URLをコピー＆ペーストする。
+http://www.vagrantbox.es
+
+```
+vagrant box add centos7 https://github.com/CommanderK5/packer-centos-template/releases/download/0.7.2/vagrant-centos-7.2.box
+```
+
