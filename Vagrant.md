@@ -51,6 +51,11 @@ sudo apt-get install vagrant
 
 ## VirtualBoxをCUIで使用
 
+以下を使う。
+```
+vagrant ssh
+```
+
 ```
 http://kk6.hateblo.jp/entry/2012/02/23/013950
 ```
