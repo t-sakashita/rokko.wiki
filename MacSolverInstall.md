@@ -3,12 +3,21 @@
 ## 固有値ソルバのインストールスクリプトについて
 sudoが必要かどうかを自動検出
 
-### Veclibについて
-* vecLib用のリンクコマンド`-Wl,-framework -Wl,vecLib`
-* Mac OS X 10.10 (Yosemite) では vecLib Framework はなくなっている。代わりに、リンクオプション`-framework Accelerate`が使える。
-* Mac OS X 10.9 (Mavericks)でも、`-framework Accelerate`が使えることを確認。
-
-→ インストール用スクリプトでは、統一的に`-framework Accelerate`を使うことにする。
+### Accelerate Frameworkについて
+* リンクコマンド`-framework Accelerate`
+* BLAS, CBLAS, LAPACKが含まれる
+  * ただし、 /usr/bin/cc 以外のコンパイラで Accelerate/Accelerate.h を読み込むとエラーになるので、CBLAS は Rokko でコンパイルしたものを利用する (2017-06-14)
+  * (/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/Headers/cblas.h を直接読み込めば成功する)
+  * 再現例
+    ```
+    $ cd rokko/3rd-party/cblas/examples
+    $ echo '#include <Accelerate/Accelerate.h>' > cblas.h
+    $ /usr/bin/cc cblas_example1.c -framework Accelerate # 成功
+    $ /opt/local/bin/gcc cblas_example1.c -framework Accelerate # エラー
+    $ rm -f cblas.h
+    $ /usr/bin/cc -I/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/Headers cblas_example1.c -framework Accelerate # 成功
+    $ /opt/local/bin/gcc -I/System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework/Headers cblas_example1.c -framework Accelerate # 成功
+    ```
 
 ### Clangコンパイラ
 
@@ -43,4 +52,3 @@ MacPortsでslepc-3.6.2インストールした際、configureでエラーとな�
 対策：
 * PETScをuninstallしてcleanしてから、PETScをインストールした。
 * その後、SLEPcをインストールしたら、成功。
-
