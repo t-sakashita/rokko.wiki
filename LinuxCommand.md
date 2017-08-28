@@ -4,6 +4,9 @@
 * [FX100へのインストール](wiki/CommandInstallFX100)
 
 ### ファイルの中の文字列の一斉置換
+
+参考：http://qiita.com/wnoguchi/items/1b5d18118728b62e50fb
+
 ```
 find . -type d -name '.git' -prune -o -type f -print > ~/Downloads/file.txt | xargs sed -i "" 's/parallel_dense_solver/parallel_dense_ev/g'
 ```
