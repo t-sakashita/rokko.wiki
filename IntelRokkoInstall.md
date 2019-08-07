@@ -85,3 +85,5 @@ SGIMPTを使った場合、生成されたコマンド：
 ```
 cmake /home/k0221/k022100/development/rokko -DBUILD_Python_BINDING=OFF -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_CXX_FLAGS=-mt -DCMAKE_C_COMPILER=mpicc -DCMAKE_C_FLAGS=-mt -DCMAKE_Fortran_COMPILER=mpif90 -DCMAKE_Fortran_FLAGS=-mt -DCMAKE_INSTALL_PREFIX=/work/k0221/k022100/build -DELPA_INCLUDE_DIR=/work/k0221/k022100/materiapps-mt/elpa-2015.11.001-1/Release/include/elpa_openmp-2015.11.001/modules -DMPI_CXX_INCLUDE_PATH=/home/app/mpt/mpt-2.12-p11218/include -DMPI_CXX_LIBRARIES=-mt -DMPI_C_INCLUDE_PATH=/home/app/mpt/mpt-2.12-p11218/include -DMPI_C_LIBRARIES=-mt -DMPI_Fortran_INCLUDE_PATH=/home/app/mpt/mpt-2.12-p11218/include -DMPI_Fortran_LIBRARIES=-mt -DROKKO_SOLVER_ROOT=/work/k0221/k022100/materiapps-mt
 ```
+
+## enaga@柏
