@@ -87,3 +87,7 @@ cmake /home/k0221/k022100/development/rokko -DBUILD_Python_BINDING=OFF -DCMAKE_C
 ```
 
 ## enaga@柏
+
+**build.conf**
+
+**build-rokko.conf**
