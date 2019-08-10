@@ -91,14 +91,6 @@ cmake /home/k0221/k022100/development/rokko -DBUILD_Python_BINDING=OFF -DCMAKE_C
 **build.conf**
 ```python
 [option]
-CMAKE_BUILD_TYPE: Debug
-CMAKE_INSTALL_PREFIX: $PREFIX_ROKKO/rokko_install
-BOOST_ROOT: $WORK/materiapps/boost/boost-1.70.0-1
-BUILD_Fortran_BINDING: ON
-BUILD_Python_BINDING: OFF
-BUILD_BENCHMARKS: ON
-[m001601@enaga1 build]$ cat build.conf
-[option]
 CMAKE_CXX_COMPILER: mpicxx
 CMAKE_C_COMPILER: mpicc
 CMAKE_Fortran_COMPILER: mpif90
