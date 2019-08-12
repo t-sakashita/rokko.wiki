@@ -4,11 +4,14 @@
 
 * `PYBIND11_PYTHON_VERSION`でPythonのバージョンを指定できる。
 
-```
+```bash
 cmake .. -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Debug -DPYBIND11_PYTHON_VERSION=3.6
 ```
 
-
+```
+-- Found PythonInterp: /opt/local/bin/python3.6 (found suitable version "3.6.9", minimum required is "3.6") 
+-- Found PythonLibs: /opt/local/Library/Frameworks/Python.framework/Versions/3.6/lib/libpython3.6m.dylib
+```
 
 
 ##（by AICS 前田さん）の使い方
