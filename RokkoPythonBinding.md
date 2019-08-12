@@ -1,4 +1,17 @@
-## RokkoのPython Binding（by AICS 前田さん）の使い方
+# RokkoのPython Binding
+
+## pybind11
+
+* `PYBIND11_PYTHON_VERSION`でPythonのバージョンを指定できる。
+
+```
+cmake .. -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Debug -DPYBIND11_PYTHON_VERSION=3.6
+```
+
+
+
+
+##（by AICS 前田さん）の使い方
 
 ### 準備
 PythonのMPIモジュールをpip等でインストール
