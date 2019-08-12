@@ -14,7 +14,7 @@ cmake .. -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYP
 ```
 
 
-##（by AICS 前田さん）の使い方
+## （by AICS 前田さん）の使い方
 
 ### 準備
 PythonのMPIモジュールをpip等でインストール
