@@ -13,6 +13,11 @@ cmake .. -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYP
 -- Found PythonLibs: /opt/local/Library/Frameworks/Python.framework/Versions/3.6/lib/libpython3.6m.dylib
 ```
 
+pybind11でのMPIの使用
+
+https://github.com/pybind/pybind11/issues/23
+
+
 
 ## （by AICS 前田さん）の使い方
 
