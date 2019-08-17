@@ -35,6 +35,19 @@ boost::anyは、dictに変換できない。
 
 サブモジュールは不要？
 
+テストプログラム
+test_parameters.py
+```python
+import rokko
+
+params = rokko.parameters()
+params.set("a", 22)
+
+keys = params.keys()
+print(keys)
+#map = params.get_map()
+```
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
