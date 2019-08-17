@@ -48,6 +48,11 @@ print(keys)
 #map = params.get_map()
 ```
 
+ビルドが通った：
+```c++
+      .def("diagonalize", static_cast<rokko::parameters (rokko::serial_dense_ev::*)(rokko::localized_matrix<double, rokko::matrix_col_major>&, rokko::localized_vector<double>&)>(&rokko::serial_dense_ev::diagonalize<rokko::matrix_col_major, rokko::localized_vector<double>>));
+```
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
