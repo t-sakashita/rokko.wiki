@@ -24,6 +24,9 @@ https://github.com/pybind/pybind11/issues/1153
 
 戻り値がテンプレートの場合
 
+Eigen3を継承した以下のクラスで、スーパークラスであるEigen3のメンバをそのまま使えるようにする。
+* localized_vector
+* localized_matrix
 
 ## （by AICS 前田さん）の使い方
 
