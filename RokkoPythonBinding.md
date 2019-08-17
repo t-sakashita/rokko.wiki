@@ -19,6 +19,9 @@ https://github.com/pybind/pybind11/issues/23
 
 parametersは、dictと対応させる。
 
+`py::overload_cast`のエラー
+https://github.com/pybind/pybind11/issues/1153
+
 
 ## （by AICS 前田さん）の使い方
 
