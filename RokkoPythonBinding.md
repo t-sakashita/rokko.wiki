@@ -17,6 +17,7 @@ pybind11でのMPIの使用
 
 https://github.com/pybind/pybind11/issues/23
 
+parametersは、dictと対応させる。
 
 
 ## （by AICS 前田さん）の使い方
