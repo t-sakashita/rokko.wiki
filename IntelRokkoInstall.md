@@ -111,3 +111,7 @@ BUILD_BENCHMARKS: ON
 ```bash
 alias cmake-config=$HOME/development/rokko/misc/cmake-generator/cmake-config
 ```
+
+```bash
+cmake-config rokko ~/development/rokko
+```
