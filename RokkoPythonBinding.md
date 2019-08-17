@@ -28,6 +28,8 @@ Eigen3を継承した以下のクラスで、スーパークラスであるEigen
 * localized_vector
 * localized_matrix
 
+サブモジュールは不要？
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
