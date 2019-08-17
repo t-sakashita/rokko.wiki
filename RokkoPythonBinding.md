@@ -28,6 +28,11 @@ Eigen3を継承した以下のクラスで、スーパークラスであるEigen
 * localized_vector
 * localized_matrix
 
+boost::anyは、dictに変換できない。
+```c++
+      .def("get_map", &rokko::parameters::get_map);
+```
+
 サブモジュールは不要？
 
 ## （by AICS 前田さん）の使い方
