@@ -58,6 +58,9 @@ print(keys)
       .def("diagonalize", py::overload_cast<rokko::localized_matrix<double, rokko::matrix_col_major>&, rokko::localized_vector<double>&>(&rokko::serial_dense_ev::diagonalize<rokko::matrix_col_major, rokko::localized_vector<double>>));
 ```
 
+多重定義を楽にするため、入力のparamsを、Python側で省略可能にするか？　デフォルト引数を設定するか？
+
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
