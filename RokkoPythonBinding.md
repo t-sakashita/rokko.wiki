@@ -59,6 +59,11 @@ print(keys)
 ```
 
 多重定義を楽にするため、入力のparamsを、Python側で省略可能にするか？　デフォルト引数を設定するか？
+```python
+, py::arg("params") = parameters()
+```
+参考：https://pybind11.readthedocs.io/en/stable/basics.html#default-args
+
 テンプレート`VEC`の特殊化は、Eigen3と対応する`localized_vector`だけを行えば良さそう。
 
 ## （by AICS 前田さん）の使い方
