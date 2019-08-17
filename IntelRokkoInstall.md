@@ -106,3 +106,8 @@ BUILD_Fortran_BINDING: ON
 BUILD_Python_BINDING: OFF
 BUILD_BENCHMARKS: ON
 ```
+
+~/.bashrcに以下を追記する。
+```bash
+alias cmake-config=$HOME/development/rokko/misc/cmake-generator/cmake-config
+```
