@@ -79,6 +79,7 @@ https://qiita.com/Ushio/items/aadc8de96af0f1d04f1a
 https://faithandbrave.hateblo.jp/entry/20131201/1385824957
 
 majorはキーワード引数とするか？
+* matrix_major=row
 
 ## （by AICS 前田さん）の使い方
 
