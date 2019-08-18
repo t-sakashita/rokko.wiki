@@ -78,6 +78,8 @@ https://qiita.com/Ushio/items/aadc8de96af0f1d04f1a
 `boost::variant`でラムダ式を用いる。
 https://faithandbrave.hateblo.jp/entry/20131201/1385824957
 
+majorはキーワード引数とするか？
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
