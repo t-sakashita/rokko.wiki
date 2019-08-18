@@ -82,6 +82,9 @@ majorはキーワード引数とするか？
 * matrix_major=row
 https://llvm.org/docs/HowToSetUpLLVMStyleRTTI.html
 
+pybind11/docs/advanced/classes.rst
+
+
 
 ## （by AICS 前田さん）の使い方
 
