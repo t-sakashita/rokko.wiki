@@ -73,6 +73,7 @@ https://stackoverflow.com/questions/44925081/how-to-wrap-templated-classes-with-
 
 `boost::variant`を用いる。
 https://rhysd.hatenablog.com/entry/2014/01/03/024421
+https://qiita.com/Ushio/items/aadc8de96af0f1d04f1a
 
 ## （by AICS 前田さん）の使い方
 
