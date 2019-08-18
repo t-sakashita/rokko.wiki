@@ -69,6 +69,8 @@ print(keys)
 テンプレートクラス
 https://stackoverflow.com/questions/47487888/pybind11-template-class-of-many-types
 
+https://stackoverflow.com/questions/44925081/how-to-wrap-templated-classes-with-pybind11
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
