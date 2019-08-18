@@ -85,7 +85,7 @@ https://llvm.org/docs/HowToSetUpLLVMStyleRTTI.html
 以下で紹介されている`polymorphic_type_hook`
 https://github.com/pybind/pybind11/blob/master/docs/advanced/classes.rst
 ダウンロードしたファイルでは、pybind11/docs/advanced/classes.rst
-
+例題は、pybind11/tests/test_tagbased_polymorphic.cppにある。
 
 
 ## （by AICS 前田さん）の使い方
