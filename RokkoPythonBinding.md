@@ -80,6 +80,8 @@ https://faithandbrave.hateblo.jp/entry/20131201/1385824957
 
 majorはキーワード引数とするか？
 * matrix_major=row
+https://llvm.org/docs/HowToSetUpLLVMStyleRTTI.html
+
 
 ## （by AICS 前田さん）の使い方
 
