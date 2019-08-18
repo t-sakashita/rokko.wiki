@@ -66,6 +66,9 @@ print(keys)
 
 テンプレート`VEC`の特殊化は、Eigen3と対応する`localized_vector`だけを行えば良さそう。
 
+テンプレートクラス
+https://stackoverflow.com/questions/47487888/pybind11-template-class-of-many-types
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
