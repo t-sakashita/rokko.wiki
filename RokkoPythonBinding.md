@@ -87,6 +87,7 @@ https://github.com/pybind/pybind11/blob/master/docs/advanced/classes.rst
 ダウンロードしたファイルでは、pybind11/docs/advanced/classes.rst
 例題は、pybind11/tests/test_tagbased_polymorphic.cppにある。
 
+https://github.com/pybind/pybind11/issues/387
 
 ## （by AICS 前田さん）の使い方
 
