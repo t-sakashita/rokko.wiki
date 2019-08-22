@@ -94,6 +94,10 @@ https://github.com/pybind/pybind11/issues/387
     target_link_libraries(pyrokko PRIVATE rokko)
 ```
 
+```python
+map = pyrokko.mapping_bc(pyrokko.matrix_major.row)
+```
+
 
 ## （by AICS 前田さん）の使い方
 
