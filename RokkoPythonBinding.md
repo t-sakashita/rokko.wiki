@@ -147,6 +147,12 @@ pybind11/tests/test_stl.cpp
 
 https://stackoverflow.com/questions/52657173/sharing-an-mpi-communicator-using-pybind11
 
+python3.6にmpi4pyをインストールした。
+```bash
+sudo pip install mpi4py
+```
+
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
