@@ -103,6 +103,8 @@ https://github.com/pybind/pybind11/issues/23
 
 静的であるテンプレートを動的なPythonでどのようにラップするかが難しい。
 
+pybind11の`py::EigenDRef<Eigen::MatrixXd>`のソースコードを読んでみる。
+
 
 ## （by AICS 前田さん）の使い方
 
