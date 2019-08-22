@@ -122,6 +122,7 @@ pybind11/tests/test_stl.cpp
     });
 ```
 
+クラスpy::object:local_row_majorが引数の時、rokko::localized_matrix<matrix_row_major>を返す。
 
 ## （by AICS 前田さん）の使い方
 
