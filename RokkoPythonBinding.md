@@ -108,6 +108,19 @@ pybind11の`py::EigenDRef<Eigen::MatrixXd>`のソースコードを読んでみ�
 https://pybind11.readthedocs.io/en/stable/advanced/cast/stl.html
 visit_helperクラスの特殊化
 
+```c++
+    m.def("load_variant", [](variant<int, std::string, double, std::nullptr_t> v) {
+        return py::detail::visit_helper<variant>::call(visitor(), v);
+    });
+    m.def("load_variant_2pass", [](variant<double, int> v) {
+        return py::detail::visit_helper<variant>::call(visitor(), v);
+    });
+    m.def("cast_variant", []() {
+        using V = variant<int, std::string>;
+        return py::make_tuple(V(5), V("Hello"));
+    });
+```
+
 
 ## （by AICS 前田さん）の使い方
 
