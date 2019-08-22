@@ -124,6 +124,18 @@ pybind11/tests/test_stl.cpp
 
 クラスpy::object:local_row_majorが引数の時、rokko::localized_matrix<matrix_row_major>を返す。
 
+不採用：
+```c++
+    py::class_<matrix_row_major>(m,"matrix_row_major")
+      .def(py::init<>());
+    m.attr("matrix_row_major") = py::cast(matrix_row_major{});
+
+    py::class_<matrix_col_major>(m,"matrix_col_major")
+      .def(py::init<>());
+    m.attr("matrix_col_major") = py::cast(matrix_col_major{});
+```
+
+採用：
 ```c++
     py::enum_<matrix_major_enum>(m, "matrix_major")
       .value("row", matrix_major_enum::row)
