@@ -98,6 +98,9 @@ https://github.com/pybind/pybind11/issues/387
 map = pyrokko.mapping_bc(pyrokko.matrix_major.row)
 ```
 
+mpi4py
+https://github.com/pybind/pybind11/issues/23
+
 
 ## （by AICS 前田さん）の使い方
 
