@@ -101,6 +101,8 @@ map = pyrokko.mapping_bc(pyrokko.matrix_major.row)
 mpi4py
 https://github.com/pybind/pybind11/issues/23
 
+静的であるテンプレートを動的なPythonでどのようにラップするかが難しい。
+
 
 ## （by AICS 前田さん）の使い方
 
