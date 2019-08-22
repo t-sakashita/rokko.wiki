@@ -89,6 +89,12 @@ https://github.com/pybind/pybind11/blob/master/docs/advanced/classes.rst
 
 https://github.com/pybind/pybind11/issues/387
 
+```make
+    pybind11_add_module(pyrokko pyrokko.cpp)
+    target_link_libraries(pyrokko PRIVATE rokko)
+```
+
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
