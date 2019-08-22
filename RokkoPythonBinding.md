@@ -105,6 +105,9 @@ https://github.com/pybind/pybind11/issues/23
 
 pybind11の`py::EigenDRef<Eigen::MatrixXd>`のソースコードを読んでみる。
 
+https://pybind11.readthedocs.io/en/stable/advanced/cast/stl.html
+visit_helper関数
+
 
 ## （by AICS 前田さん）の使い方
 
