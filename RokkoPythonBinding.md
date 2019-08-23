@@ -152,6 +152,9 @@ python3.6にmpi4pyをインストールした。
 sudo pip install mpi4py
 ```
 
+MPIコミュニケータをpybind11で使う。
+https://www.oipapio.com/question-376007
+
 
 ## （by AICS 前田さん）の使い方
 
