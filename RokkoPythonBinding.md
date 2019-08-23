@@ -203,8 +203,8 @@ MPIコミュニケータ自体を扱うクラスを新たに作る必要はな�
        .def("get_comm", &call_get_comm);
 ```
 
+initializeのargcとargv
 
-initializeのargcとargh
 
 ## （by AICS 前田さん）の使い方
 
