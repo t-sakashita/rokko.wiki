@@ -218,6 +218,7 @@ MPIコミュニケータ自体を扱うクラスを新たに作る必要はな�
 ```
 
 initializeのargcとargv
+numpyとEigen3との対応
 
 
 ## （by AICS 前田さん）の使い方
