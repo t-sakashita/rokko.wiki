@@ -157,6 +157,13 @@ https://www.oipapio.com/question-5669526
 https://www.oipapio.com/question-376007
 
 
+```python
+import pyrokko
+import mpi4py.MPI
+
+comm = pyrokko.comm(mpi4py.MPI.COMM_WORLD)
+```
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
