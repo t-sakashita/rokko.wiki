@@ -169,22 +169,36 @@ import pyrokko
 import mpi4py.MPI
 
 dim = 10
-g = pyrokko.grid(mpi4py.MPI.COMM_WORLD, pyrokko.grid_row_major, 0)
-map = pyrokko.mapping_bc(dim, 1, g, pyrokko.matrix_major.col)
-mat = pyrokko.distributed_matrix(map)
-pyrokko.minij_matrix.generate(mat)
-mat.print()
+g = pyrokko.grid(mpi4py.MPI.COMM_WORLD, pyrokko.grid_col_major, 0)
+#g = pyrokko.grid()
 
-solver = pyrokko.parallel_dense_ev()
+print(g.major)
+solver = pyrokko.parallel_dense_ev()#"elpa")
+map = solver.default_mapping(dim, g)
+#map = pyrokko.mapping_bc(dim, 1, g, pyrokko.matrix_major.col)
+mat = pyrokko.distributed_matrix(map)
+eigvecs = pyrokko.distributed_matrix(map)
+pyrokko.minij_matrix.generate(mat)
+
+#mat.print()
+#print(mat)
+print(mat.major)
+
 params = pyrokko.parameters()
 eigvals = pyrokko.localized_vector(dim);
 
-solver.diagonalize(mat, eigvals, params)
+solver.initialize()
+#solver.diagonalize(mat, eigvals, params)
+solver.diagonalize(mat, eigvals, eigvecs, params)
 #print(eigvals)
 
 if (mpi4py.MPI.COMM_WORLD.Get_rank() == 0):
     print("Computed Eigenvalues =\n")
     eigvals.print()
+
+eigvecs.print()
+
+solver.finalize()
 ```
 
 gridのmajorをユーザが確認できるように、Pythonのプロパティとして持つ。
