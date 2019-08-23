@@ -175,6 +175,7 @@ pyrokko.minij_matrix.generate(mat)
 mat.print()
 ```
 
+grid_majorをreadonlyなattrとして持つ。
 
 ## （by AICS 前田さん）の使い方
 
