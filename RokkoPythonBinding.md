@@ -189,6 +189,18 @@ if (mpi4py.MPI.COMM_WORLD.Get_rank() == 0):
 
 grid_majorをreadonlyなattrとして持つ。
 
+MPIコミュニケータ自体を扱うクラスを新たに作る必要はないため、以下は不要。
+```c++
+    py::class_<wrap_communicator>(m, "comm")
+       .def(py::init( []() { return new wrap_communicator(); } ))
+       .def(py::init( [](pybind11::handle const& comm) {
+             const int rc = import_mpi4py();
+             assert(rc==0);
+             return new wrap_communicator(*PyMPIComm_Get(comm.ptr()));
+           } ))
+       .def("get_comm", &call_get_comm);
+```
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
