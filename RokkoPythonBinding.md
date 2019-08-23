@@ -187,7 +187,9 @@ if (mpi4py.MPI.COMM_WORLD.Get_rank() == 0):
     eigvals.print()
 ```
 
-grid_majorをreadonlyなattrとして持つ。
+gridのmajorをユーザが確認できるように、Pythonのプロパティとして持つ。
+pybind11の`def_property_readonly`を使う。
+std::stringはクラスメンバとしては持たずに、アクセスされる度に生成する。
 
 MPIコミュニケータ自体を扱うクラスを新たに作る必要はないため、以下は不要。
 ```c++
