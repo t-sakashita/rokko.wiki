@@ -220,6 +220,8 @@ MPIコミュニケータ自体を扱うクラスを新たに作る必要はな�
 initializeのargcとargv
 numpyとEigen3との対応
 
+localized_matrixは、テンプレートパラメータを意識しなくても良くなるように、wrapしないとダメ。
+
 
 ## （by AICS 前田さん）の使い方
 
