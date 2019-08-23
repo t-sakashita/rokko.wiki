@@ -168,11 +168,23 @@ comm = pyrokko.comm(mpi4py.MPI.COMM_WORLD)
 import pyrokko
 import mpi4py.MPI
 
+dim = 10
 g = pyrokko.grid(mpi4py.MPI.COMM_WORLD, pyrokko.grid_row_major, 0)
-map = pyrokko.mapping_bc(10, 1, g, pyrokko.matrix_major.row)
+map = pyrokko.mapping_bc(dim, 1, g, pyrokko.matrix_major.col)
 mat = pyrokko.distributed_matrix(map)
 pyrokko.minij_matrix.generate(mat)
 mat.print()
+
+solver = pyrokko.parallel_dense_ev()
+params = pyrokko.parameters()
+eigvals = pyrokko.localized_vector(dim);
+
+solver.diagonalize(mat, eigvals, params)
+#print(eigvals)
+
+if (mpi4py.MPI.COMM_WORLD.Get_rank() == 0):
+    print("Computed Eigenvalues =\n")
+    eigvals.print()
 ```
 
 grid_majorをreadonlyなattrとして持つ。
