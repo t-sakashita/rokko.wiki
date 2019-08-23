@@ -171,6 +171,8 @@ import mpi4py.MPI
 g = pyrokko.grid(mpi4py.MPI.COMM_WORLD, pyrokko.grid_row_major, 0)
 map = pyrokko.mapping_bc(10, 1, g, pyrokko.matrix_major.row)
 mat = pyrokko.distributed_matrix(map)
+pyrokko.minij_matrix.generate(mat)
+mat.print()
 ```
 
 
