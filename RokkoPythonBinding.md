@@ -164,6 +164,14 @@ import mpi4py.MPI
 comm = pyrokko.comm(mpi4py.MPI.COMM_WORLD)
 ```
 
+```python
+import pyrokko
+import mpi4py.MPI
+
+grid = pyrokko.grid(mpi4py.MPI.COMM_WORLD, pyrokko.grid_row_major, 0)
+```
+
+
 ## （by AICS 前田さん）の使い方
 
 ### 準備
