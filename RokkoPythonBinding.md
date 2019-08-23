@@ -153,6 +153,7 @@ sudo pip install mpi4py
 ```
 
 MPIコミュニケータをpybind11で使う。
+https://www.oipapio.com/question-5669526
 https://www.oipapio.com/question-376007
 
 
