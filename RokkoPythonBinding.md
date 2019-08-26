@@ -233,9 +233,9 @@ https://www.hiromasa.info/posts/14/
 
 localized_matrixのベースクラスがEigen::MatrixXdであることをpybind11に知らせる：
 ```c++
-    py::class_<Eigen::MatrixXd>(m, "Eigen_Matrix");
+    py::class_<Eigen::MatrixXd>(m, "MatrixXd");
     
-    py::class_<localized_matrix<double>,Eigen::MatrixXd>(m, "MatrixXd")
+    py::class_<localized_matrix<double>,Eigen::MatrixXd>(m, "localized_matrix")
 ```
 上記は、意味がなさそう。
 
