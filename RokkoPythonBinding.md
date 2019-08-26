@@ -235,7 +235,7 @@ localized_matrixのベースクラスがEigen::MatrixXdであることをpybind1
 ```c++
     py::class_<Eigen::MatrixXd>(m, "Eigen_Matrix");
     
-    py::class_<localized_matrix<double>,Eigen::MatrixXd>(m, "localized_matrix")
+    py::class_<localized_matrix<double>,Eigen::MatrixXd>(m, "MatrixXd")
 ```
 上記は不要。
 
