@@ -229,6 +229,20 @@ distributed_matrixがメンバとして持つmapは、shared_ptrとするべき�
 pybind11の情報
 https://www.hiromasa.info/posts/14/
 
+### Eigen3
+
+localized_matrixのベースクラスがEigen::MatrixXdであることをpybind11に知らせる：
+```c++
+    py::class_<Eigen::MatrixXd>(m, "Eigen_Matrix");
+    
+    py::class_<localized_matrix<double>,Eigen::MatrixXd>(m, "localized_matrix")
+```
+上記は不要。
+
+### numpyとの連携
+
+tests/test_buffers.cppを参考にする。
+
 
 ## （by AICS 前田さん）の使い方
 
