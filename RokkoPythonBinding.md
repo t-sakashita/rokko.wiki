@@ -237,7 +237,7 @@ localized_matrixのベースクラスがEigen::MatrixXdであることをpybind1
     
     py::class_<localized_matrix<double>,Eigen::MatrixXd>(m, "MatrixXd")
 ```
-上記は不要。
+上記は、意味がなさそう。
 
 ### numpyとの連携
 
