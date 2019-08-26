@@ -226,6 +226,9 @@ gridのプロパティとして、myrowとmycolはペアにする？
 
 distributed_matrixがメンバとして持つmapは、shared_ptrとするべきか？
 
+pybind11の情報
+https://www.hiromasa.info/posts/14/
+
 
 ## （by AICS 前田さん）の使い方
 
