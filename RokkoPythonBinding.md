@@ -224,6 +224,8 @@ localized_matrixは、テンプレートパラメータを意識しなくても�
 
 gridのプロパティとして、myrowとmycolはペアにする？
 
+distributed_matrixがメンバとして持つmapは、shared_ptrとするべきか？
+
 
 ## （by AICS 前田さん）の使い方
 
