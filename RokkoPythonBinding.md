@@ -222,6 +222,8 @@ numpyとEigen3との対応
 
 localized_matrixは、テンプレートパラメータを意識しなくても良くなるように、wrapしないとダメ。
 
+gridのプロパティとして、myrowとmycolはペアにする？
+
 
 ## （by AICS 前田さん）の使い方
 
