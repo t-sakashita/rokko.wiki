@@ -33,7 +33,11 @@ boost::anyは、dictに変換できない。
       .def("get_map", &rokko::parameters::get_map);
 ```
 
-サブモジュールは不要？
+以下を分けるためのサブモジュールは不要？
+* dense
+ * serial
+ * parallel
+* sparse
 
 テストプログラム
 test_parameters.py
@@ -47,6 +51,9 @@ keys = params.keys()
 print(keys)
 #map = params.get_map()
 ```
+
+parametersにおいて、Pythonの辞書のような代入を可能にする。
+https://qiita.com/icoxfog417/items/83a77a648b71a38a1bd5
 
 ビルドが通った：
 ```c++
@@ -228,7 +235,7 @@ numpyとEigen3との対応
 
 localized_matrixは、テンプレートパラメータを意識しなくても良くなるように、wrapしないとダメ。
 
-gridのプロパティとして、myrowとmycolはペアにする？
+gridのプロパティとして、myrowとmycolのタプルにした。
 
 distributed_matrixがメンバとして持つmapは、shared_ptrとするべきか？
 
