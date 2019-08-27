@@ -70,6 +70,7 @@ boolの方を先に書かないと、bool型が整数に変換されてしまう
       .def("set", &parameters::set<bool>) // needed to place before <int>
       .def("set", &parameters::set<int>)
 ```
+py::arg("value").noconvert()を付けても整数型に変換されてしまった。
 
 多重定義を楽にするため、入力のparamsを、Python側で省略可能にするか？　デフォルト引数を設定するか？
 ```python
