@@ -244,6 +244,14 @@ print(mat.major)
 
 * `wrap_parallel_dense_ev` → `py_parallel_dense_ev`
 
+```
+Traceback (most recent call last):
+  File "heisenberg_crs_mpi.py", line 57, in <module>
+    mat.insert(row, count, cols, values)
+TypeError: insert(): incompatible function arguments. The following argument types are supported:
+    1. (self: pyrokko.distributed_crs_matrix, arg0: int, arg1: List[int], arg2: List[float]) -> None
+```
+
 
 ### Eigen3
 
