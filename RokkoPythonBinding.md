@@ -266,6 +266,13 @@ TypeError: insert(): incompatible function arguments. The following argument typ
     1. (self: pyrokko.distributed_crs_matrix, arg0: int, arg1: List[int], arg2: List[float]) -> None
 ```
 
+クラスparallel_sparse_evの関数insertの引数としてstd::vectorを使用する。
+その際、namespaceの外に書く以下は、不要であった。
+```c++
+PYBIND11_MAKE_OPAQUE(std::vector<int>);
+PYBIND11_MAKE_OPAQUE(std::vector<double>);
+```
+
 
 ### Eigen3
 
