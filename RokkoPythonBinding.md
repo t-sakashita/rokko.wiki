@@ -310,7 +310,31 @@ ImportError: dynamic module does not define module export function (PyInit_rokko
 librokko.dylibの方が優先順位が高いようで、これをimportしようとしてしまうためである。
 そのため、ライブラリ名はpyrokkoのままとする。
 
-* std::vectorがあるから、distributed_vectorは不要か？
+
+以下のSOLVERはテンプレートであるため、wrap_parallel_sparse_solverを受け取ることができる。
+```c++
+  template<typename SOLVER>
+  explicit distributed_crs_matrix(int row_dim, int col_dim, SOLVER& solver_in) {
+```
+そのため、以下のラッパーは不要であった。
+```c++
+class wrap_distributed_crs_matrix : public distributed_crs_matrix {
+public:
+
+  template<typename SOLVER>
+  explicit wrap_distributed_crs_matrix(int row_dim, int col_dim, SOLVER& solver_in) {
+    mat = solver_in.create_distributed_crs_matrix(row_dim, col_dim);
+    solver_name_ = solver_in.get_solver_name();
+  }
+  template<typename SOLVER>
+  explicit wrap_distributed_crs_matrix(int row_dim, int col_dim, int num_entries_per_row, SOLVER& solver_in) {
+    mat = solver_in.create_distributed_crs_matrix(row_dim, col_dim, num_entries_per_row);
+    solver_name_ = solver_in.get_solver_name();
+  }
+};
+```
+
+* std::vectorがあるから、distributed_vectorへのラッパーは不要か？
 
 
 ## （by AICS 前田さん）の使い方
