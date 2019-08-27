@@ -251,7 +251,7 @@ void print(localized_vector<double> const& vec) {
 m.def("print", &print);
 ```
 
-関数printの定義が上書きされて、以下がエラーとなってしまう：
+以上を定義すると、関数printの定義が上書きされて、以下がエラーとなってしまう：
 ```python
 print("abc")
 ```
