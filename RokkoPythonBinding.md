@@ -232,7 +232,6 @@ MPIコミュニケータ自体を扱うクラスを新たに作る必要はな�
 ```
 
 initializeのargcとargv
-numpyとEigen3との対応
 
 localized_matrixは、テンプレートパラメータを意識しなくても良くなるように、wrapしないとダメ。
 
@@ -253,21 +252,8 @@ print(mat.major)
 * `wrap_parallel_dense_ev` → `py_parallel_dense_ev`
 
 
-std::vectorは、Pythonのリストには対応しないようだ。
-```c++
-      .def("insert", py::overload_cast<int, std::vector<int> const&, std::vector<double> const&>(&distributed_crs_matrix::insert))
-```
-エラーとなる：
-```
-Traceback (most recent call last):
-  File "heisenberg_crs_mpi.py", line 57, in <module>
-    mat.insert(row, count, cols, values)
-TypeError: insert(): incompatible function arguments. The following argument types are supported:
-    1. (self: pyrokko.distributed_crs_matrix, arg0: int, arg1: List[int], arg2: List[float]) -> None
-```
-
 クラスparallel_sparse_evの関数insertの引数としてstd::vectorを使用する。
-その際、namespaceの外に書く以下は、不要であった。
+これをPythonのリストに対応させるため、namespaceの外に書く以下は、不要であった。
 ```c++
 PYBIND11_MAKE_OPAQUE(std::vector<int>);
 PYBIND11_MAKE_OPAQUE(std::vector<double>);
