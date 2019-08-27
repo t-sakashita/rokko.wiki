@@ -235,6 +235,13 @@ distributed_matrixがメンバとして持つmapは、shared_ptrとするべき�
 pybind11の情報
 https://www.hiromasa.info/posts/14/
 
+引数のいろいろ：
+```python
+g = pyrokko.grid(mpi4py.MPI.COMM_WORLD, pyrokko.grid_col_major, 0)
+map = pyrokko.mapping_bc(dim, 1, g, pyrokko.matrix_major.col)
+print(mat.major)
+```
+
 ### Eigen3
 
 localized_matrixのベースクラスがEigen::MatrixXdであることをpybind11に知らせる：
