@@ -257,7 +257,7 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 ImportError: dynamic module does not define module export function (PyInit_rokko)
 ```
-librokko.dylibと名前が衝突するためだ。
+librokko.dylibの方が優先順位が高いようで、これをimportしようとしてしまうためである。
 
 
 ## （by AICS 前田さん）の使い方
