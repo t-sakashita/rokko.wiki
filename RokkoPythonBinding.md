@@ -296,6 +296,8 @@ ImportError: dynamic module does not define module export function (PyInit_rokko
 librokko.dylibの方が優先順位が高いようで、これをimportしようとしてしまうためである。
 そのため、ライブラリ名はpyrokkoのままとする。
 
+* std::vectorがあるから、distributed_vectorは不要か？
+
 
 ## （by AICS 前田さん）の使い方
 
