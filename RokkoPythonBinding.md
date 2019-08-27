@@ -244,6 +244,12 @@ print(mat.major)
 
 * `wrap_parallel_dense_ev` → `py_parallel_dense_ev`
 
+
+std::vectorは、Pythonのリストには対応しないようだ。
+```c++
+      .def("insert", py::overload_cast<int, std::vector<int> const&, std::vector<double> const&>(&distributed_crs_matrix::insert))
+```
+エラーとなる：
 ```
 Traceback (most recent call last):
   File "heisenberg_crs_mpi.py", line 57, in <module>
