@@ -242,6 +242,9 @@ map = pyrokko.mapping_bc(dim, 1, g, pyrokko.matrix_major.col)
 print(mat.major)
 ```
 
+* `wrap_parallel_dense_ev` → `py_parallel_dense_ev`
+
+
 ### Eigen3
 
 localized_matrixのベースクラスがEigen::MatrixXdであることをpybind11に知らせる：
