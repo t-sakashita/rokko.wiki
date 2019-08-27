@@ -239,6 +239,23 @@ localized_matrixのベースクラスがEigen::MatrixXdであることをpybind1
 ```
 上記は、意味がなさそう。
 
+#### localized_vector
+
+```c++
+void print(localized_vector<double> const& vec) {
+  vec.print();
+}
+```
+
+```c++
+m.def("print", &print);
+```
+
+関数printの定義が上書きされて、以下がエラーとなってしまう：
+```python
+print("abc")
+```
+
 ### numpyとの連携
 
 tests/test_buffers.cppを参考にする。
