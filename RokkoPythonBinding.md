@@ -58,6 +58,12 @@ print(keys)
       .def("diagonalize", py::overload_cast<rokko::localized_matrix<double, rokko::matrix_col_major>&, rokko::localized_vector<double>&>(&rokko::serial_dense_ev::diagonalize<rokko::matrix_col_major, rokko::localized_vector<double>>));
 ```
 
+boolの方を先に書かないと、bool型が整数に変換されてしまう。
+```c++
+      .def("set", &parameters::set<bool>) // needed to place before <int>
+      .def("set", &parameters::set<int>)
+```
+
 多重定義を楽にするため、入力のparamsを、Python側で省略可能にするか？　デフォルト引数を設定するか？
 ```python
 , py::arg("params") = parameters()
@@ -275,6 +281,7 @@ Traceback (most recent call last):
 ImportError: dynamic module does not define module export function (PyInit_rokko)
 ```
 librokko.dylibの方が優先順位が高いようで、これをimportしようとしてしまうためである。
+そのため、ライブラリ名はpyrokkoのままとする。
 
 
 ## （by AICS 前田さん）の使い方
