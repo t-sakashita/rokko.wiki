@@ -242,6 +242,9 @@ localized_matrixのベースクラスがEigen::MatrixXdであることをpybind1
     py::class_<Eigen::MatrixXd>(m, "MatrixXd");
     
     py::class_<localized_matrix<double>,Eigen::MatrixXd>(m, "localized_matrix")
+      .def(py::init<>())
+      .def("rows", &localized_matrix<double>::rows)
+      .def("print", &localized_matrix<double>::print);
 ```
 上記は、意味がなさそう。
 
