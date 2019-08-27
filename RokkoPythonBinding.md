@@ -243,6 +243,22 @@ localized_matrixのベースクラスがEigen::MatrixXdであることをpybind1
 
 tests/test_buffers.cppを参考にする。
 
+pyrokkoのライブラリ名をrokkoに変更する：
+```cmake
+    set_target_properties(pyrokko PROPERTIES OUTPUT_NAME rokko)
+```
+すると、importでエラーとなる：
+```
+Python 3.6.9 (default, Jul  5 2019, 22:57:13) 
+[GCC 4.2.1 Compatible Apple LLVM 9.1.0 (clang-902.0.39.2)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import rokko
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: dynamic module does not define module export function (PyInit_rokko)
+```
+librokko.dylibと名前が衝突するためだ。
+
 
 ## （by AICS 前田さん）の使い方
 
