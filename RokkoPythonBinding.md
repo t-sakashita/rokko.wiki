@@ -300,6 +300,8 @@ pybind11-2.3.0/tests/test_stl.pyの以下を参考
 mutable
 https://qiita.com/lucidfrontier45/items/183526df954c1d6580ba
 
+https://stackoverflow.com/questions/44659924/returning-numpy-arrays-via-pybind11
+
 
 ### ベクトルの型
 
