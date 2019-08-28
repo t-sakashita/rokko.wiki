@@ -264,6 +264,12 @@ PYBIND11_MAKE_OPAQUE(std::vector<double>);
 クラスのメンバ関数を代入
 https://qiita.com/grainrigi/items/1aeeaf19d75d9827d037
 
+```c++
+  using namespace std::placeholders;
+  std::function<void(std::vector<double>const&,std::vector<double>&)>
+    f = std::bind(&laplacian_op::multiply_d, &mat_orig, _1, _2);
+```
+
 ### Eigen3
 
 localized_matrixのベースクラスがEigen::MatrixXdであることをpybind11に知らせる：
