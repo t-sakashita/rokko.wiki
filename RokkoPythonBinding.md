@@ -35,8 +35,8 @@ boost::anyは、dictに変換できない。
 
 以下を分けるためのサブモジュールは不要？
 * dense
- * serial
- * parallel
+  * serial
+  * parallel
 * sparse
 
 テストプログラム
@@ -259,6 +259,10 @@ PYBIND11_MAKE_OPAQUE(std::vector<int>);
 PYBIND11_MAKE_OPAQUE(std::vector<double>);
 ```
 
+### std::function
+
+クラスのメンバ関数を代入
+https://qiita.com/grainrigi/items/1aeeaf19d75d9827d037
 
 ### Eigen3
 
