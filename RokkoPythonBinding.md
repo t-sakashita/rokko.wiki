@@ -275,6 +275,23 @@ https://qiita.com/grainrigi/items/1aeeaf19d75d9827d037
 void multiply(const double* x, double* y)
 ```
 
+以下のように、double[]としてみた。
+```c++
+  py::class_<distributed_mfree_function>(m, "distributed_mfree")
+    .def(py::init<std::function<void(const double[],double[])>, int, int>());
+```
+すると、Pythonプログラムの実行時に以下のエラーとなる：
+```
+Traceback (most recent call last):
+  File "laplacian_mfree_mpi.py", line 92, in <module>
+    params_out = solver.diagonalize(mat, params)
+  File "laplacian_mfree_mpi.py", line 44, in multiply
+    self.comm.send(x[0], dest=self.myrank-1)
+TypeError: 'float' object is not subscriptable
+```
+std::vectorとすると、変更したものをC++側にどのように反映させる方法がわからない。
+
+
 ### ベクトルの型
 
 Pythonでは倍精度がデフォルトで単精度は使わない。
