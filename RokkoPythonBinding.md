@@ -297,6 +297,10 @@ pybind11-2.3.0/tests/test_stl.pyの以下を参考
     m.def("stl_pass_by_pointer", [](std::vector<int>* v) { return *v; }, "v"_a=nullptr);
 ```
 
+mutable
+https://qiita.com/lucidfrontier45/items/183526df954c1d6580ba
+
+
 ### ベクトルの型
 
 Pythonでは倍精度がデフォルトで単精度は使わない。
