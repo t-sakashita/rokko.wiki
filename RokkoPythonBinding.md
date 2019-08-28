@@ -270,6 +270,17 @@ https://qiita.com/grainrigi/items/1aeeaf19d75d9827d037
     f = std::bind(&laplacian_op::multiply_d, &mat_orig, _1, _2);
 ```
 
+以下もコンストラクタで受け取れるようにしたいが、メンバとして両方を保持する必要があるし、関数の引数の型は自動で変換できない。
+```c++
+void multiply(const double* x, double* y)
+```
+
+### ベクトルの型
+
+Pythonでは倍精度がデフォルトで単精度は使わない。
+よって、Python型でサポートする型（C++ではテンプレート型）はdoubleだけで良い？
+
+
 ### Eigen3
 
 localized_matrixのベースクラスがEigen::MatrixXdであることをpybind11に知らせる：
