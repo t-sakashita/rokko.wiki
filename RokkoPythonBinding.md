@@ -291,6 +291,11 @@ TypeError: 'float' object is not subscriptable
 ```
 std::vectorとすると、変更したものをC++側にどのように反映させる方法がわからない。
 
+pybind11-2.3.0/tests/test_stl.pyの以下を参考
+```
+    // test_stl_pass_by_pointer
+    m.def("stl_pass_by_pointer", [](std::vector<int>* v) { return *v; }, "v"_a=nullptr);
+```
 
 ### ベクトルの型
 
