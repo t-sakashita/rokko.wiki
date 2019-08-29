@@ -368,6 +368,11 @@ print("abc")
 
 ### pybind11/eigen3.h
 
+以下のインクルードを行うと、
+```c++
+#include <pybind11/eigen.h>
+```
+
 localized_vector.hppの以下がエラー
 ```c++
 template<typename T, int ROWS = Eigen::Dynamic>
