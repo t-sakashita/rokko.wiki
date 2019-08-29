@@ -329,6 +329,8 @@ https://stackoverflow.com/questions/42645228/cast-numpy-array-to-from-custom-c-m
 
 https://github.com/tdegeus/pybind11_examples/tree/master/09_numpy_cpp-custom-matrix
 
+https://github.com/pybind/pybind11/issues/1231
+
 
 ```
 Traceback (most recent call last):
