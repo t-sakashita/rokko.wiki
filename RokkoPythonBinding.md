@@ -325,6 +325,9 @@ By exchanging py::buffer with py::array in the above snippet, we can restrict th
     std::cout << "after ptr_y=" << y << " ptr_vec_y=" << vec_y.request().ptr << std::endl;
 ```
 
+https://stackoverflow.com/questions/42645228/cast-numpy-array-to-from-custom-c-matrix-class-using-pybind11
+
+
 ### ベクトルの型
 
 Pythonでは倍精度がデフォルトで単精度は使わない。
