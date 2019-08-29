@@ -327,6 +327,8 @@ By exchanging py::buffer with py::array in the above snippet, we can restrict th
 
 https://stackoverflow.com/questions/42645228/cast-numpy-array-to-from-custom-c-matrix-class-using-pybind11
 
+https://github.com/tdegeus/pybind11_examples/tree/master/09_numpy_cpp-custom-matrix
+
 
 ### ベクトルの型
 
