@@ -302,6 +302,18 @@ https://qiita.com/lucidfrontier45/items/183526df954c1d6580ba
 
 https://stackoverflow.com/questions/44659924/returning-numpy-arrays-via-pybind11
 
+`std::function<void(py::array_t<double> const&,py::array_t<double>)> multiply_;`に対するエラー：
+```
+Users/sakashitatatsuya/development/rokko/rokko/pyrokko_distributed_mfree.hpp:130:5: error: no matching function for call to object of type 'const std::function<void
+      (const py::array_t<double> &, py::array_t<double>)>'
+    multiply_(vec_x, &vec_y);
+    ^~~~~~~~~
+/opt/local/libexec/llvm-6.0/include/c++/v1/functional:1677:9: note: candidate function not viable: no known conversion from 'const std::vector<double>' to
+      'const pybind11::array_t<double, 16>' for 1st argument
+    _Rp operator()(_ArgTypes...) const;
+        ^
+```
+
 
 ### ベクトルの型
 
