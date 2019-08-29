@@ -366,6 +366,14 @@ m.def("print", &print);
 print("abc")
 ```
 
+### pybind11/eigen3.h
+
+localized_vector.hppの以下がエラー
+```c++
+template<typename T, int ROWS = Eigen::Dynamic>
+class localized_vector : public Eigen::Matrix<T, ROWS, 1, Eigen::RowMajor> {
+```
+
 ### numpyとの連携
 
 tests/test_buffers.cppを参考にする。
