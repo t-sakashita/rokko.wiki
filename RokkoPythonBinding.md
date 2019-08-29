@@ -330,6 +330,13 @@ https://stackoverflow.com/questions/42645228/cast-numpy-array-to-from-custom-c-m
 https://github.com/tdegeus/pybind11_examples/tree/master/09_numpy_cpp-custom-matrix
 
 
+```
+Traceback (most recent call last):
+  File "laplacian_mfree_mpi.py", line 101, in <module>
+    params_out = solver.diagonalize(mat, params)
+RuntimeError: make_tuple(): unable to convert argument of type 'Eigen::Ref<Eigen::Matrix<double, 1, -1, 1, 1, -1>, 0, Eigen::InnerStride<1> >' to Python object
+```
+
 ### ベクトルの型
 
 Pythonでは倍精度がデフォルトで単精度は使わない。
