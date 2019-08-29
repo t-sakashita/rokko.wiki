@@ -344,6 +344,11 @@ RuntimeError: make_tuple(): unable to convert argument of type 'Eigen::Ref<Eigen
     Eigen::VectorXd Y = Eigen::Map<MyVec>(y, num_local_rows_);
 ```
 
+```c++
+    MyVec X = Eigen::Map<MyVec>((double*)x, num_local_rows_);
+    MyVec Y = Eigen::Map<MyVec>(y, num_local_rows_);
+```
+
 ### ベクトルの型
 
 Pythonでは倍精度がデフォルトで単精度は使わない。
