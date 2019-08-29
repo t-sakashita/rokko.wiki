@@ -398,6 +398,12 @@ template<typename T, int ROWS = Eigen::Dynamic>
 class localized_vector : public Eigen::Matrix<T, ROWS, 1, Eigen::RowMajor> {
 ```
 
+以下はインクルードガードがない？
+２回インクルードするとエラーとなる。
+```c++
+#include <pybind11/eigen.h>
+```
+
 ### numpyとの連携
 
 tests/test_buffers.cppを参考にする。
