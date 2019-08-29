@@ -314,6 +314,10 @@ Users/sakashitatatsuya/development/rokko/rokko/pyrokko_distributed_mfree.hpp:130
         ^
 ```
 
+https://pybind11.readthedocs.io/en/stable/advanced/pycpp/numpy.html
+```
+By exchanging py::buffer with py::array in the above snippet, we can restrict the function so that it only accepts NumPy arrays (rather than any type of Python object satisfying the buffer protocol).
+```
 
 ### ベクトルの型
 
