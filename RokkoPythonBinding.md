@@ -319,6 +319,12 @@ https://pybind11.readthedocs.io/en/stable/advanced/pycpp/numpy.html
 By exchanging py::buffer with py::array in the above snippet, we can restrict the function so that it only accepts NumPy arrays (rather than any type of Python object satisfying the buffer protocol).
 ```
 
+```c++
+    std::cout << "before ptr_y=" << y << " ptr_vec_y=" << vec_y.request().ptr << std::endl;
+    multiply_(vec_x, vec_y);
+    std::cout << "after ptr_y=" << y << " ptr_vec_y=" << vec_y.request().ptr << std::endl;
+```
+
 ### ベクトルの型
 
 Pythonでは倍精度がデフォルトで単精度は使わない。
