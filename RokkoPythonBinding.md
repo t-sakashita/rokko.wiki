@@ -349,6 +349,13 @@ RuntimeError: make_tuple(): unable to convert argument of type 'Eigen::Ref<Eigen
     MyVec Y = Eigen::Map<MyVec>(y, num_local_rows_);
 ```
 
+using MyVec = Eigen::Matrix<double, 1, Eigen::Dynamic, Eigen::RowMajor>;
+using MyRef = Eigen::Ref<MyVec>;
+`MyRef&`は`MyRef`と同等？
+&は付けても害がない？
+https://stackoverflow.com/questions/21132538/correct-usage-of-the-eigenref-class
+
+
 ### ベクトルの型
 
 Pythonでは倍精度がデフォルトで単精度は使わない。
