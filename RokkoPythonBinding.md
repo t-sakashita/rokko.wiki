@@ -465,6 +465,11 @@ public:
     .def("__repr__", [](wrap_distributed_matrix& mat) { mat.print(); })
 ```
 
+### mpi4py
+
+sendrecv
+https://stackoverflow.com/questions/32278498/usage-of-mpi4py-sendrecv
+
 
 ## （by AICS 前田さん）の使い方
 
