@@ -470,6 +470,15 @@ public:
 sendrecv
 https://stackoverflow.com/questions/32278498/usage-of-mpi4py-sendrecv
 
+### boost::any
+
+以下は活用できなさそう。
+```c++
+  py::bind_map<std::map<std::string, boost::any>>(m, "parameters_map");
+```
+pybin11では、boost::anyに対する変換機能がない。
+つまり、boost::anyに代入したC++オブジェクトをPythonオブジェクトに変換できない。（そのような事がそもそも原理的に可能かも不明。）
+
 
 ## （by AICS 前田さん）の使い方
 
