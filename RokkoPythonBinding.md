@@ -458,12 +458,15 @@ public:
 
 * std::vectorがあるから、distributed_vectorへのラッパーは不要か？
 
+
 ### 残っていること
 
 `__repr__`を以下を定義すること。
 ```c++
     .def("__repr__", [](wrap_distributed_matrix& mat) { mat.print(); })
 ```
+
+https://github.com/pybind/pybind11/issues/1201
 
 ### mpi4py
 
