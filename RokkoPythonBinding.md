@@ -487,6 +487,8 @@ pybin11では、boost::anyに対する変換機能がない。
 from pyrokko import *
 import numpy
 a = numpy.ndarray((2,2), dtype='float', order='F')
+mat = localized_matrix(2,2, matrix_major.row)
+mat.set_ndarray(a)
 ```
 
 ## numpy.ndarrayでの行列major
