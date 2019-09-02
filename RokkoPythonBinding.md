@@ -498,6 +498,21 @@ Traceback (most recent call last):
 ValueError: Cannot set col-major ndarray to row-major localized_matrix
 ```
 
+```
+>>> d = mat.ndarray
+>>> d
+array([[-1.49166815e-154, -1.73059424e-077],
+       [-1.49166815e-154, -1.49166815e-154]])
+>>> d[0,0] = 9
+>>> d
+array([[ 9.00000000e+000, -1.73059424e-077],
+       [-1.49166815e-154, -1.49166815e-154]])
+>>> mat.ndarray
+array([[ 9.00000000e+000, -1.73059424e-077],
+       [-1.49166815e-154, -1.49166815e-154]])
+```
+
+
 ## numpy.ndarrayでの行列major
 
 ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
