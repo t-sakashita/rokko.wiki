@@ -483,6 +483,10 @@ pybin11では、boost::anyに対する変換機能がない。
 つまり、boost::anyに代入したC++オブジェクトをPythonオブジェクトに変換できない。（そのような事がそもそも原理的に可能かも不明。）
 
 
+```python
+from pyrokko import *
+```
+
 ## 古い情報
 
 * [Boost.Pythonを用いたバインディングの使い方](RokkoPythonBinding_Boost)
