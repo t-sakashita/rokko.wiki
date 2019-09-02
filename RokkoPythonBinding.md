@@ -485,7 +485,14 @@ pybin11では、boost::anyに対する変換機能がない。
 
 ```python
 from pyrokko import *
+import numpy
+a = numpy.ndarray((2,2), dtype='float', order='F')
 ```
+
+## numpy.ndarrayでの行列major
+
+ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
+
 
 ## 古い情報
 
