@@ -513,6 +513,9 @@ array([[ 9.00000000e+000, -1.73059424e-077],
 ```
 
 
+https://codeday.me/jp/qa/20190710/1223520.html
+
+
 ## numpy.ndarrayでの行列major
 
 ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
