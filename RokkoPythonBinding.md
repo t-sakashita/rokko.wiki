@@ -515,6 +515,17 @@ array([[ 9.00000000e+000, -1.73059424e-077],
 
 https://codeday.me/jp/qa/20190710/1223520.html
 
+```c++
+  py::object get_object() {
+    Eigen::MatrixXd mat;
+    if (is_col)
+      new (& mat) Eigen::Map<Eigen::Matrix<double, Eigen::Dynamic, Eigen::Dynamic, detail::eigen3_matrix_major<matrix_col_major>::value>,0,Eigen::OuterStride<>>( get_array_pointer<matrix_col_major>(), get_m_local(), get_n_local(), Eigen::OuterStride<Eigen::Dynamic>(get_lld()) );
+    else
+      new (& mat) Eigen::Map<Eigen::Matrix<double, Eigen::Dynamic, Eigen::Dynamic, detail::eigen3_matrix_major<matrix_row_major>::value>,0,Eigen::OuterStride<>>( get_array_pointer<matrix_row_major>(), get_m_local(), get_n_local(), Eigen::OuterStride<Eigen::Dynamic>(get_lld()) );      
+    return py::cast(&mat);
+  }
+```
+
 
 ## numpy.ndarrayでの行列major
 
