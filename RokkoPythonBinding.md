@@ -491,6 +491,13 @@ mat = localized_matrix(2,2, matrix_major.row)
 mat.set_ndarray(a)
 ```
 
+例外が発生するようにした。
+```
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ValueError: Cannot set col-major ndarray to row-major localized_matrix
+```
+
 ## numpy.ndarrayでの行列major
 
 ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
