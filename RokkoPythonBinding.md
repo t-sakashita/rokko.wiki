@@ -526,6 +526,8 @@ https://codeday.me/jp/qa/20190710/1223520.html
   }
 ```
 
+Eigen::Matrixには、ストライドが指定できないので、値がおかしくなる。
+
 
 ## numpy.ndarrayでの行列major
 
