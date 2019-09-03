@@ -527,6 +527,31 @@ https://codeday.me/jp/qa/20190710/1223520.html
 ```
 
 Eigen::Matrixには、ストライドが指定できないので、値がおかしくなる。
+```
+Rank = 0, myrow = 0, mycol = 0
+  1  1
+  1  2
+col
+lld=2
+MAP_c:
+1 1
+1 2
+<class 'numpy.ndarray'>
+  C_CONTIGUOUS : False
+  F_CONTIGUOUS : True
+  OWNDATA : False
+  WRITEABLE : True
+  ALIGNED : True
+  WRITEBACKIFCOPY : False
+  UPDATEIFCOPY : False
+d= [[ 1.49166815e-154 -1.29074124e-231]
+ [ 1.00000000e+000  2.78134232e-309]]
+d2= [[ 1.49166815e-154  1.00000000e+000]
+ [ 1.29074124e-231  2.78134232e-309]]
+Rank = 0, myrow = 0, mycol = 0
+  1.49167e-154  1
+  1.29074e-231  2.78134e-309
+```
 
 
 ## numpy.ndarrayでの行列major
