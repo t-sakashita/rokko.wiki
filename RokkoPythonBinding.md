@@ -574,7 +574,7 @@ py::arrayを使う。
 ```c++
   py::array*const make_array() {
     if (is_col)
-      arr = py::array_t<doublezmhi2448({get_m_local(), get_n_local()}, {8, 8*get_lld()}, get_array_pointer<matrix_col_major>());
+      arr = py::array_t<double({get_m_local(), get_n_local()}, {8, 8*get_lld()}, get_array_pointer<matrix_col_major>());
     else
       arr = py::array_t<double>({get_m_local(), get_n_local()}, {8*get_lld(), 8}, get_array_pointer<matrix_row_major>());
     return &arr;
