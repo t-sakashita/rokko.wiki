@@ -593,6 +593,9 @@ py::arrayを使う。
 https://stackoverflow.com/questions/49179356/pybind11-create-and-return-numpy-array-from-c-side
 
 
+`py::array_t`だけで完結する。
+matrix majorはストライドから判断されるので、テンプレートで与える必要はない。
+そのため、オーバーロードが不要となる。
 ```c++
   py::array_t<double>* get_ndarray() {
     py::array_t<double>* aa;
