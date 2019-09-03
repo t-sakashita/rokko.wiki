@@ -526,6 +526,9 @@ array([[ 9.00000000e+000, -1.73059424e-077],
     .def("get_ndarray_row", &wrap_distributed_matrix::get_eigen_map<matrix_row_major>, py::return_value_policy::reference_internal)
 ```
 
+コピーが作成されてしまい、書き込んだ結果がdistributed_matrixに反映されない。
+
+
 https://codeday.me/jp/qa/20190710/1223520.html
 
 ```c++
