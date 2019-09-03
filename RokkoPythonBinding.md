@@ -553,6 +553,16 @@ Rank = 0, myrow = 0, mycol = 0
   1.29074e-231  2.78134e-309
 ```
 
+py::arrayを使う。
+```c++
+  py::array*const make_array() {
+    if (is_col)
+      arr = py::array_t<doublezmhi2448({get_m_local(), get_n_local()}, {8, 8*get_lld()}, get_array_pointer<matrix_col_major>());
+    else
+      arr = py::array_t<double>({get_m_local(), get_n_local()}, {8*get_lld(), 8}, get_array_pointer<matrix_row_major>());
+    return &arr;
+  }
+```
 
 ## numpy.ndarrayでの行列major
 
