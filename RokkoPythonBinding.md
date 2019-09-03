@@ -569,6 +569,7 @@ https://stackoverflow.com/questions/49179356/pybind11-create-and-return-numpy-ar
 
 ```c++
   py::array_t<double>* make_array() {
+    py::array_t<double>* aa;
     if (is_col)
       aa = new py::array_t<double>({get_m_local(), get_n_local()}, {8, 8*get_lld()}, get_array_pointer<matrix_col_major>());
     else
