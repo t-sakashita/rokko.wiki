@@ -567,6 +567,21 @@ py::arrayを使う。
 https://stackoverflow.com/questions/49179356/pybind11-create-and-return-numpy-array-from-c-side
 
 
+```c++
+  py::array_t<double>* make_array() {
+    if (is_col)
+      aa = new py::array_t<double>({get_m_local(), get_n_local()}, {8, 8*get_lld()}, get_array_pointer<matrix_col_major>());
+    else
+      aa = new py::array_t<double>({get_m_local(), get_n_local()}, {8*get_lld(), 8}, get_array_pointer<matrix_row_major>());
+    return aa;
+  }
+```
+
+```c++
+.def("make_array", &wrap_distributed_matrix::make_array, py::return_value_policy::take_ownership)
+```
+
+
 ## numpy.ndarrayでの行列major
 
 ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
