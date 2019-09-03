@@ -564,17 +564,26 @@ py::arrayを使う。
   }
 ```
 
+```c++
+  template <typename MATRIX_MAJOR>
+  auto const get_eigen_map_ptr() {
+    auto map = new Eigen::Map<Eigen::Matrix<double, Eigen::Dynamic, Eigen::Dynamic, detail::eigen3_matrix_major<MATRIX_MAJOR>::value>,0,Eigen::OuterStride<>>(get_array_pointer<MATRIX_MAJOR>(), get_m_local(), get_n_local(), Eigen::OuterStride<Eigen::Dynamic>(get_lld()));
+    return map;
+  }
+```
+
+
 https://stackoverflow.com/questions/49179356/pybind11-create-and-return-numpy-array-from-c-side
 
 
 ```c++
-  py::array_t<double>* make_array() {
+  py::array_t<double>* get_ndarray() {
     py::array_t<double>* aa;
     if (is_col)
-      aa = new py::array_t<double>({get_m_local(), get_n_local()}, {8, 8*get_lld()}, get_array_pointer<matrix_col_major>());
+      array = new py::array_t<double>({get_m_local(), get_n_local()}, {8, 8*get_lld()}, get_array_pointer<matrix_col_major>());
     else
-      aa = new py::array_t<double>({get_m_local(), get_n_local()}, {8*get_lld(), 8}, get_array_pointer<matrix_row_major>());
-    return aa;
+      array = new py::array_t<double>({get_m_local(), get_n_local()}, {8*get_lld(), 8}, get_array_pointer<matrix_row_major>());
+    return array;
   }
 ```
 
