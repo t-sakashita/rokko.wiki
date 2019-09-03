@@ -564,6 +564,9 @@ py::arrayを使う。
   }
 ```
 
+https://stackoverflow.com/questions/49179356/pybind11-create-and-return-numpy-array-from-c-side
+
+
 ## numpy.ndarrayでの行列major
 
 ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
