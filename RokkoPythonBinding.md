@@ -527,7 +527,8 @@ array([[ 9.00000000e+000, -1.73059424e-077],
 ```
 
 コピーが作成されてしまい、書き込んだ結果がdistributed_matrixに反映されない。
-
+C++では戻り値の型の違いでオーバーロードはできない。
+そのため、get_ndarrayを共通化できない。
 
 https://codeday.me/jp/qa/20190710/1223520.html
 
@@ -604,7 +605,7 @@ https://stackoverflow.com/questions/49179356/pybind11-create-and-return-numpy-ar
 ```
 
 ```c++
-.def("make_array", &wrap_distributed_matrix::make_array, py::return_value_policy::take_ownership)
+.def("get_ndarray", &wrap_distributed_matrix::get_ndarray, py::return_value_policy::take_ownership)
 ```
 
 
