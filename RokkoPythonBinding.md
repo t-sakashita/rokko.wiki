@@ -512,6 +512,19 @@ array([[ 9.00000000e+000, -1.73059424e-077],
        [-1.49166815e-154, -1.49166815e-154]])
 ```
 
+## distributed_matrixの読み書き
+
+```c++
+  template <typename MATRIX_MAJOR>
+  auto get_eigen_map() {
+    return Eigen::Map<Eigen::Matrix<double, Eigen::Dynamic, Eigen::Dynamic, detail::eigen3_matrix_major<MATRIX_MAJOR>::value>,0,Eigen::OuterStride<>>(get_array_pointer<MATRIX_MAJOR>(), get_m_local(), get_n_local(), Eigen::OuterStride<Eigen::Dynamic>(get_lld()));
+  }
+```
+
+```c++
+    .def("get_ndarray_col", &wrap_distributed_matrix::get_eigen_map<matrix_col_major>, py::return_value_policy::reference_internal)
+    .def("get_ndarray_row", &wrap_distributed_matrix::get_eigen_map<matrix_row_major>, py::return_value_policy::reference_internal)
+```
 
 https://codeday.me/jp/qa/20190710/1223520.html
 
