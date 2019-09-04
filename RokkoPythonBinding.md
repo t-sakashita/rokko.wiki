@@ -15,7 +15,7 @@ cmake .. -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYP
 
 ## 開発者向け
 
-* [Pythonバインディングの実装方法（pybind11を使用）](PythonBinding_by_pybind11)
+* [Pythonバインディングの実装方法ーpybind11を使用](PythonBinding_by_pybind11)
 pybind11でのMPIの使用
 
 https://github.com/pybind/pybind11/issues/23
