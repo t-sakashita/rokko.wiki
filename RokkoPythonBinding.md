@@ -611,6 +611,8 @@ matrix majorはストライドから判断されるので、テンプレート�
 .def("get_ndarray", &wrap_distributed_matrix::get_ndarray, py::return_value_policy::take_ownership)
 ```
 
+https://stackoverflow.com/questions/49181258/pybind11-create-numpy-view-of-data
+
 
 ## numpy.ndarrayでの行列major
 
