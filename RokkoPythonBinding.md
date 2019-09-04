@@ -1,6 +1,6 @@
 # RokkoのPython Binding
 
-## pybind11
+## 使い方（pybind11）
 
 * `PYBIND11_PYTHON_VERSION`でPythonのバージョンを指定できる。
 
