@@ -645,6 +645,30 @@ Eigen::Mapを使わず、pybind11の中で完結している。
 ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
 
 
+## 関数diagonalizeの書き方
+
+```c++
+solver.diagonalize(mat, eigval, eigvec, params)
+```
+
+出力するオブジェクトは、左辺に書きたい：
+```c++
+eigval, eigvec = solver.diagonalize(mat, params)
+```
+
+```c++
+eigval = solver.diagonalize(mat, params)
+```
+
+そうしたい理由：
+* eigvalとeigvecの宣言をする必要がない。
+* Pythonらしい。
+
+できない理由： 固有値のみの場合と固有値・固有ベクトルを計算する場合について、内部の処理を分けることができないため。
+* Pythonでは、戻り値の数や型で関数をオーバーロードすることはできない。（この点はC++と同様）
+* 一般に、固有値のみを計算する場合と固有値・固有ベクトルを計算する場合のルーチンは異なる。
+
+
 ## 古い情報
 
 * [Boost.Pythonを用いたバインディングの使い方](RokkoPythonBinding_Boost)
