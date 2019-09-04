@@ -644,6 +644,10 @@ https://stackoverflow.com/questions/49181258/pybind11-create-numpy-view-of-data
     }
   }
 ```
+`py::cast(*this)`がないと、distributed_matrixの成分が変更されない。
+その理由は不明。
+`py::cast(*this)`は、呼び出し元のPython側に寿命を知らせるための物であるから、不要な気がしてしまうのだが。
+
 
 ## numpy.ndarrayでの行列major
 
