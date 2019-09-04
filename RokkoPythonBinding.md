@@ -614,6 +614,20 @@ matrix majorはストライドから判断されるので、テンプレート�
 https://stackoverflow.com/questions/49181258/pybind11-create-numpy-view-of-data
 
 
+```c++
+  void set_ndarray(py::array mat) {
+    py::array_t<double> array;
+    if (is_col)
+      array = py::array_t<double>({get_m_local(), get_n_local()}, {sizeof(double), sizeof(double)*get_lld()}, get_array_pointer<matrix_col_major>());
+    else
+      array = py::array_t<double>({get_m_local(), get_n_local()}, {sizeof(double)*get_lld(), sizeof(double)}, get_array_pointer<matrix_row_major>());
+
+    *array.mutable_data(0,0) = 8.;
+    array = mat;
+  }
+```
+
+
 ## numpy.ndarrayでの行列major
 
 ndarrayを作成してから、order='F'を変えると、行列成分は転置となる。
