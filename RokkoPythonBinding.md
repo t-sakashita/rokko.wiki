@@ -627,6 +627,23 @@ https://stackoverflow.com/questions/49181258/pybind11-create-numpy-view-of-data
   }
 ```
 
+```c++
+  void set_ndarray(py::array_t<double> const& mat) {
+    py::array_t<double> array;
+    if (is_col) {
+      array = py::array_t<double>({get_m_local(), get_n_local()}, {sizeof(double), sizeof(double)*get_lld()}, get_array_pointer<matrix_col_major>(), py::cast(*this));
+    } else {
+      array = py::array_t<double>({get_m_local(), get_n_local()}, {sizeof(double)*get_lld(), sizeof(double)}, get_array_pointer<matrix_row_major>(), py::cast(*this));
+    }
+
+    auto r = array.template mutable_unchecked<2>();
+    for (auto i = 0; i < r.shape(0); ++i) {
+      for (auto j = 0; j < r.shape(1); ++j) {
+        r(i, j) = *mat.data(i, j);
+      }
+    }
+  }
+```
 
 ## numpy.ndarrayでの行列major
 
