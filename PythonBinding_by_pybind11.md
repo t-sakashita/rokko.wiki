@@ -647,11 +647,12 @@ ndarrayを作成してから、order='F'を変えると、行列成分は転置�
 
 ## 関数diagonalizeの書き方
 
+採用したのは、C++版と同じ書き方
 ```c++
 solver.diagonalize(mat, eigval, eigvec, params)
 ```
 
-出力するオブジェクトは、左辺に書きたい：
+出力するオブジェクトは、左辺に書きたかった：
 ```c++
 eigval, eigvec = solver.diagonalize(mat, params)
 ```
