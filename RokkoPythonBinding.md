@@ -650,6 +650,8 @@ https://stackoverflow.com/questions/49181258/pybind11-create-numpy-view-of-data
 
 array_tのコンストラクタで、全ての行列成分をコピーはできなさそうだ。
 少なくても、strideが異なる行列に対しては無理かもしれない。
+Eigen::Mapを使わず、pybind11の中で完結している。
+
 
 ## numpy.ndarrayでの行列major
 
