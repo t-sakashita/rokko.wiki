@@ -65,3 +65,4 @@ Welcome to the Rokko wiki!
 * [Linuxコマンド](LinuxCommand)
 * [ビルド方法（advanced）](RokkoDeveloperBuilding)
 * [CMakeのTips](TipsCMake)
+* [mpirunの実行](Tips_mpirun)
