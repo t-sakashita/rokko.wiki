@@ -18,11 +18,11 @@ Welcome to the Rokko wiki!
 * [動作確認をしたアーキテクチャ](wiki/AvailableArchitectures)
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * Rokko付属のCMake生成スクリプトを用いたコンパイル
- * [手順](wiki/RokkoCMakeGeneratorUsage)
- * アーキテクチャごとの例
-    * [Mac](wiki/MacRokkoInstall)
-    * [FX10](wiki/FX10RokkoInstall)
-    * [Intel](wiki/IntelRokkoInstall)
+  * [手順](wiki/RokkoCMakeGeneratorUsage)
+  * アーキテクチャごとの例
+     * [Mac](wiki/MacRokkoInstall)
+     * [FX10](wiki/FX10RokkoInstall)
+     * [Intel](wiki/IntelRokkoInstall)
 
 ## 制限事項（Known issue）
 * [任意のコミュニケータでの使用](wiki/KnownIssue_ArbitraryMPICommunicator)
