@@ -1,6 +1,6 @@
 ## Boostのインストール
 
-*Rokko ver.5より、Boostのインストールは不要になった。Boostはヘッダファイルのみを用いる。*
+**Rokko ver.5より、Boostのインストールは不要になった。Boostはヘッダファイルのみを用いる。**
 
 ### sekirei@物性研
 
