@@ -61,6 +61,11 @@ Fortranで配列がdeallocateされた場合、`array != nullptr`では判定で
 
 ## パディングの考慮
 
-* m_size（行のパディング（lld））
-* n_size（EigenExaで使われているcol-majorの場合の列のパディングは無視）
-
+distributed_matrixのFortranバインディングの以下のsubroutineにおいて、渡される配列のサイズは異なる。
+* `rokko_distributed_matrix_construct_array`
+  * ユーザから見えない所も含めてサイズを指定
+  * length_arrayを使用
+* `rokko_distributed_matrix_get_array_pointer`
+  * ユーザから見えるサイズを指定
+    * m_size（行のパディング（lld）の時もある。）
+    * n_size（EigenExaで使われているcol-majorの場合の列のパディングは無視）
