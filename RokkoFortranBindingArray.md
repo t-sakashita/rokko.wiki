@@ -38,8 +38,17 @@ Fortranの配列をC言語のポインタとして渡すには、配列のサイ
 
 ## C++でのメモリの解放
 
-Fortranでallocateした配列をC++での解放する。
+deallocateとdestructの順番は、どちらであっても、seg faultにはならない。
+C++側でdestructされた場合に代入されたnullptrは、deallocateでも判定され、解放済みとみなされるから問題ないということか？
+```fortran
+  deallocate(array)
+  call rokko_destruct(mat)
 ```
+
+上記のコードの場合、Fortranでallocateした配列をC++で解放することになる。
+
+C++側のdeleteで呼び出されるデストラクタ：
+```C++
   ~distributed_matrix() {
     if (!array) {
       delete[] array;
@@ -50,9 +59,4 @@ Fortranでallocateした配列をC++での解放する。
 上記のように、判定には、`!array`を用いる。
 Fortranで配列がdeallocateされた場合、`array != nullptr`では判定できなかった。（NULLとなるのか？）
 
-deallocateとdestructの順番は、どちらであっても、seg faultにはならない。
-C++側でdestructされた場合に代入されたnullptrは、deallocateでも判定され、解放済みとみなされるから問題ないということか？
-```fortran
-  deallocate(array)
-  call rokko_destruct(mat)
-```
+
