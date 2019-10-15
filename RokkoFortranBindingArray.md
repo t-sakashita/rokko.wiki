@@ -16,6 +16,7 @@ interfaceは以下の通りである。配列のサイズを`array(dim1, dim2)`�
        double precision, intent(in) :: array(dim1, dim2)
      end subroutine rokko_distributed_matrix_construct_array_sizes
 ```
+dim1とdim2は、C言語側にも渡されるが、C言語側では不要である。
 
 これを呼ぶ以下のラッパーsubroutineが必要である。
 ```fortran
