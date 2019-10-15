@@ -36,7 +36,7 @@ Fortranの配列をC言語のポインタとして渡すには、配列のサイ
   end subroutine rokko_distributed_matrix_construct_array_f
 ```
 
-## C++でのメモリの解放
+## C++側でのメモリの解放
 
 deallocateとdestructの順番は、どちらであっても、seg faultにはならない。
 C++側でdestructされた場合に代入されたnullptrは、deallocateでも判定され、解放済みとみなされるから問題ないということか？
