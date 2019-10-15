@@ -57,6 +57,6 @@ C++側のdeleteで呼び出されるデストラクタ：
   }
 ```
 上記のように、判定には、`!array`を用いる。
-Fortranで配列がdeallocateされた場合、`array != nullptr`では判定できなかった。（NULLとなるのか？）
+Fortranで配列がdeallocateされた場合、`array != nullptr`では判定できなかった。（この場合、array != NULLだと判定できるのか？）
 
 
