@@ -1,9 +1,23 @@
 # Fortranバインディングにおける配列のやりとり
 
-Fortranの配列をC言語のポインタとして渡すには、配列のサイズに(:,:)を使うと、コンパイルは通るが、正しいポインタが渡されない。
-そこで、配列のサイズを指定すれば、正しく渡せる。
-このためのラッパーsubroutineをFortran側で書く必要がある。
+Fortranの配列をC言語のポインタとして渡すには、配列のサイズに`(:,:)`を使うと、コンパイルは通るが、正しいポインタが渡されない。
+配列のサイズを指定すれば、正しく渡せる。
 
+interfaceは以下の通りである。配列のサイズを`array(dim1, dim2)`と指定している。
+```fortran
+     subroutine rokko_distributed_matrix_construct_array_sizes(matrix, map, dim1, dim2, array) &
+          bind(c)
+       use iso_c_binding
+       import rokko_mapping_bc, rokko_distributed_matrix
+       implicit none
+       type(rokko_distributed_matrix), intent(out) :: matrix
+       type(rokko_mapping_bc), value, intent(in) :: map
+       integer(c_int), value, intent(in) :: dim1, dim2
+       double precision, intent(in) :: array(dim1, dim2)
+     end subroutine rokko_distributed_matrix_construct_array_sizes
+```
+
+これを呼ぶ以下のラッパーsubroutineが必要である。
 ```fortran
   subroutine rokko_distributed_matrix_construct_array_f(matrix, map, array) bind(c)
     use iso_c_binding
