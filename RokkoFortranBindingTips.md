@@ -1,3 +1,5 @@
+# Fortranバインディング開発のメモ
+
 ## offset（添字が0か1から始まるか）の問題
 * 内部にoffset_変数を持たせる必要はあるか？
 
@@ -25,7 +27,7 @@
 
 #### CとFortran間の文字列の関数の引数
 * 入力変数：ポインタ。Fortran側ではvalueを付ける。
-* 出力変数：２重ポインタにする。２重ポインタもiso_c_bindingの`type(c_ptr)`で受け取れる。それを受け取れるようなCラッパーを書く。
+* 出力変数：２重ポインタにする。２重ポインタも`iso_c_binding`の`type(c_ptr)`で受け取れる。それを受け取れるようなCラッパーを書く。
 
 ```c
 void rokko_split_solver_name_f(char* str, char** library_ptr, char** routine_ptr) {
