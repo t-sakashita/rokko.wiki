@@ -48,7 +48,7 @@ subroutine rokko_split_solver_name_f (str, library, routine) &
        character(c_char), intent(in) :: str(*)
        type(c_ptr), intent(out) :: library
        type(c_ptr), intent(out) :: routine
-     end subroutine rokko_split_solver_name_f
+end subroutine rokko_split_solver_name_f
 ```
 
 ```c
