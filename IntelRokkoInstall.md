@@ -101,11 +101,12 @@ CMAKE_Fortran_COMPILER: mpif90
 [option]
 CMAKE_BUILD_TYPE: Debug
 CMAKE_INSTALL_PREFIX: $PREFIX_ROKKO/rokko_install
-BOOST_ROOT: $WORK/materiapps/boost/boost-1.70.0-1
+BOOST_ROOT: $WORK/source/boost_1_71_0
 BUILD_Fortran_BINDING: ON
 BUILD_Python_BINDING: OFF
 BUILD_BENCHMARKS: ON
 ```
+ここで、`BOOST_ROOT`は、Boostソースファイルを解凍したディレクトリを指している。
 
 ~/.bashrcに以下を追記する。
 ```bash
