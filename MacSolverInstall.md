@@ -52,3 +52,17 @@ MacPortsでslepc-3.6.2インストールした際、configureでエラーとな�
 対策：
 * PETScをuninstallしてcleanしてから、PETScをインストールした。
 * その後、SLEPcをインストールしたら、成功。
+
+## MacPortでScaLAPACKをインストールした場合
+
+動的ライブラリのリンクエラーが出る：
+```
+dyld: Library not loaded: @rpath/libscalapack.dylib
+  Referenced from: /Users/sakashitatatsuya/rokko/eigenexa-2.4b-2/Debug/lib/libEigenExa.dylib
+  Reason: image not found
+```
+
+解決法：.bashrcや.zshrcに以下を追記する。
+```bash
+export LD_LIBRARY_PATH=/opt/local/lib:$LD_LIBRARY_PATH 
+```
