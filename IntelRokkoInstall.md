@@ -2,7 +2,7 @@
 *環境変数の設定*
 
 CMake, Boost, Pythonのパスの設定
-```
+```bash
 source /global/app/materiapps/tool/env.sh
 ```
 上記で、以下が実行される。
@@ -11,7 +11,7 @@ source /global/app/materiapps/tool/env.sh
 * /home/materiapps/env.d/pythonvars.sh
 
 *固有値ソルバごとのインストール先の環境変数の設定*
-```
+```bash
 source /home/materiapps/rokko/rokkoenv.sh
 ```
 
@@ -28,7 +28,7 @@ OpenMP_C_FLAGS:  -openmp
 ```
 
 *build-rokko.conf*
-```
+```python
 [option]
 CMAKE_BUILD_TYPE: Debug
 SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_intelmpi_lp64 -mkl=parallel"
