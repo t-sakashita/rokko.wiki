@@ -17,7 +17,7 @@ source /home/materiapps/rokko/rokkoenv.sh
 
 
 *build.conf*
-```
+```python
 [option]
 CMAKE_CXX_COMPILER: mpicxx
 CMAKE_C_COMPILER: mpicc
@@ -58,7 +58,7 @@ CMAKE_Fortran_COMPILER: mpif90
 ```
 
 **build-rokko.conf**
-```
+```python
 [default]
 BUILD_Python_BINDING: OFF
 CMAKE_INSTALL_PREFIX: $WORK/materiapps-intelmpi/rokko
