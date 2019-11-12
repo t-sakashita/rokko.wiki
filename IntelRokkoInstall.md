@@ -120,5 +120,6 @@ cmake-config rokko ~/development/rokko
 
 生成されたコマンド：
 ```bash
-cmake ~/development/rokko -DBOOST_ROOT=$WORK/build/boost_1_71_0 -DBUILD_BENCHMARKS=ON -DBUILD_Fortran_BINDING=ON -DBUILD_Python_BINDING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_C_COMPILER=mpicc -DCMAKE_Fortran_COMPILER=mpif90 -DCMAKE_INSTALL_PREFIX=$PREFIX_ROKKO/rokko_install
+cmake /home/k0010/k001007/development/rokko -DBOOST_ROOT=$WORK/build/boost_1_71_0 -DBUILD_BENCHMARKS=ON -DBUILD_Fortran_BINDING=ON -DBUILD_Python_BINDING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_C_COMPILER=mpicc -DCMAKE_Fortran_COMPILER=mpif90 -DCMAKE_INSTALL_PREFIX=$PREFIX_ROKKO/rokko_install -DSCALAPACK_LIB="-lmkl_scalapack_lp64 -lmkl_blacs_sgimpt_lp64 -mkl=parallel"
 ```
+
