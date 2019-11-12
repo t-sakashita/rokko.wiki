@@ -101,6 +101,7 @@ CMAKE_Fortran_COMPILER: mpif90
 [option]
 CMAKE_BUILD_TYPE: Debug
 CMAKE_INSTALL_PREFIX: $PREFIX_ROKKO/rokko_install
+SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_sgimpt_lp64 -mkl=parallel"
 BOOST_ROOT: $WORK/build/boost_1_71_0
 BUILD_Fortran_BINDING: ON
 BUILD_Python_BINDING: OFF
