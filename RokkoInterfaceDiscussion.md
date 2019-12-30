@@ -5,8 +5,8 @@
 * [密行列（逐次版）](RokkoInterfaceSerialDenseSolvers)
 * [密行列（MPI並列版）](RokkoInterfaceParallelDenseSolvers)
 * [疎行列](RokkoInterfaceSparseSolvers)
- * [Matfree](RokkoInterfaceSparseSolversMatfree)
- * [任意のMPIコミュニケータ](RokkoInterfaceSparseSolversArbitratyMPICommnunicator)
+  * [Matfree](RokkoInterfaceSparseSolversMatfree)
+  * [任意のMPIコミュニケータ](RokkoInterfaceSparseSolversArbitratyMPICommnunicator)
 
 ## Rokkoのラッパー実装の検討
 
