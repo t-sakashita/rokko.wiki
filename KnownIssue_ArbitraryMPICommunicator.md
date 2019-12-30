@@ -1,5 +1,5 @@
 # 制限事項
-## 任意のコミュニケータでの使用
+## 密行列向けの任意のコミュニケータでの使用
 
 `MPI_COMM_NULL`への対応：
 - ハングアップする（ユーザ側ではじく必要がある）：Elemental, EigenExa, ScaLAPCKのpdsyevx
