@@ -11,7 +11,7 @@
 対策
 * 受け取った添字をFortranバインディングの中で1を足す。
 
-`localized_matrix`や`distributed_matrix`については、配列のポインタを取り出せるようにする。（Issue #209）
+`localized_matrix`や`distributed_matrix`については、配列のポインタを取り出せるようにする。（Issue #209 ）
 オーバーヘッドを嫌うユーザは、このポインタを介して直接アクセスすれば良い。
 
 ### CRSの場合
