@@ -15,3 +15,7 @@ https://github.com/trilinos/Trilinos_tutorial/wiki/EpetraLesson01
 共通化したrokko::mapping_1dを復活させ、そのメンバ関数
 * num_local_rows
 
+## 共通のmapping_1dクラスの作成
+
+SLEPcでは、CRSを作った後でなければ、サイズの情報が入手できない。
+* MatGetOwnershipRange
