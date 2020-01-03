@@ -11,3 +11,7 @@ MPIコミュニケータの渡し方
 https://github.com/trilinos/Trilinos_tutorial/wiki/EpetraLesson01
 
 * distributed_vectorは、ライブラリにもコミュニケータにも依存していない。
+
+共通化したrokko::mapping_1dを復活させ、そのメンバ関数
+* num_local_rows
+
