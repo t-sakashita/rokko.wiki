@@ -17,5 +17,29 @@ https://github.com/trilinos/Trilinos_tutorial/wiki/EpetraLesson01
 
 ## 共通のmapping_1dクラスの作成
 
+mapping_1dのメンバ関数：
+```c++
+  int get_dim() const {
+    return dim_;
+  }
+  int num_local_rows() const {
+    return num_local_rows_;
+  }
+  int start_row() const {
+    return start_row_;
+  }
+  int end_row() const {
+    return end_row_;
+  }
+```
+
+distributes_crs_matrixのメンバ関数：
+```c++
+  int get_nnz() const {
+    return matrix_->NumGlobalNonzeros();
+  }
+```
+
+
 SLEPcでは、CRSを作った後でなければ、サイズの情報が入手できない。
 * MatGetOwnershipRange
