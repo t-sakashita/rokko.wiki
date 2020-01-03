@@ -88,7 +88,13 @@ num_entries_per_rowは、行列によって異なる。
 
 mpi_vectorとの類似性
 
+## 作業記録
+
 ```c++
   explicit distributed_crs_matrix(rokko::mapping_1d const& map) : map_(static_cast<const rokko::anasazi::mapping_1d*>(&map)) {
 ```
 
+constを付ける：
+```c++
+  const mapping_1d* map_;
+```
