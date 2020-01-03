@@ -86,7 +86,7 @@ num_entries_per_rowは、行列によって異なる。
 * rokko::anasazi::mapping_1d
 * rokko::slepc::mapping_1d
 
-parallel_sparse_evのメンバsolver_nameにより、AnasaziかSLEPcかを判断する。
+distributed_crs_matrixのコンストラクタでは、parallel_sparse_evのメンバsolver_nameにより、AnasaziかSLEPcかを判断する。
 
 ```c++
   explicit distributed_crs_matrix(rokko::mapping_1d const& map, int num_entries_per_row) : map_(static_cast<const rokko::anasazi::mapping_1d*>(&map)) {
