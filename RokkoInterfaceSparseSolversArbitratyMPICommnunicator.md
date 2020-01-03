@@ -77,7 +77,8 @@ Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideす
 
 ## mfreeとの対応
 
-CRSでも、get_local_offset()は必要か？
+* CRSでも、get_local_offset()は必要か？
+* get_nnz()は必須か？
 
 
 
