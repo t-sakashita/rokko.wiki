@@ -76,6 +76,11 @@ CRSでの行の分割は、決まっているので、共通化できるはず�
 その場合、純粋仮想ではなく、実装することになる。
 Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideするか？
 
+## distributed_crs_matrix
+
+num_entries_per_rowは、行列によって異なる。
+そのため、mapping_1dではなく、distributed_crs_matrixのコンストラクタ引数として与えるべき。
+
 ## mfreeとの対応
 
 * CRSでも、get_local_offset()は必要か？
