@@ -85,6 +85,11 @@ num_entries_per_rowは、行列によって異なる。
 
 * CRSでも、get_local_offset()は必要か？
 
+CRSと異なり、mfreeでは、ライブラリ依存の情報はユーザは全く意識せずに、呼び出すことができる。
+```c++
+  rokko::heisenberg_mfree mat(L, lattice);
+  rokko::parameters info = solver.diagonalize(mat, params);
+```
 
 ## そのほか
 
