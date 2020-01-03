@@ -18,6 +18,7 @@ https://github.com/trilinos/Trilinos_tutorial/wiki/EpetraLesson01
 ## 共通のmapping_1dクラスの作成
 
 mapping_1dのメンバ関数とすべき：
+純粋仮想関数とする。
 ```c++
   int get_dim() const {
     return dim_;
