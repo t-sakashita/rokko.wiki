@@ -86,6 +86,13 @@ num_entries_per_rowは、行列によって異なる。
 * rokko::anasazi::mapping_1d
 * rokko::slepc::mapping_1d
 
+```c++
+  explicit distributed_crs_matrix(rokko::mapping_1d const& map, int num_entries_per_row) : map_(static_cast<const rokko::anasazi::mapping_1d*>(&map)) {
+    matrix_ = Teuchos::rcp(new Epetra_CrsMatrix(Copy, map_->get_epetra_map(), num_entries_per_row));
+    set_sizes();
+  }
+```
+
 ## mfreeとの対応
 
 * CRSでも、get_local_offset()は必要か？
