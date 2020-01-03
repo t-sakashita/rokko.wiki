@@ -142,3 +142,9 @@ constを付ける：
 その理由：
 * ファクトリでは、実行時に型が追加される。
 * boost::variantは静的
+
+## ファクトリの作成
+
+```c++
+ROKKO_REGISTER_PARALLEL_SPARSE_CRS(rokko::anasazi::distributed_crs_matrix, "anasazi", 40)
+```
