@@ -62,3 +62,7 @@ SLEPcでは、CRSを作った後でなければ、サイズの情報が入手で
 
 とりあえず、SLEPcでも、mapでstart_row, end_row, get_num_local_rowsを実装する。
 メインプログラムで使うのは、matのメンバ関数のままで、実装・検証を進めていく。
+
+## mfreeとの対応
+
+CRSでも、get_local_offset()は必要か？
