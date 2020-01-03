@@ -81,4 +81,5 @@ Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideす
 * CRSでも、get_local_offset()は必要か？
 
 
+mpi_vectorとの類似性
 
