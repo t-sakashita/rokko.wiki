@@ -127,3 +127,9 @@ constを付ける：
   virtual rokko::detail::distributed_crs_matrix_base* create_distributed_crs_matrix(int row_dim,
 										  int col_dim, int num_entries_per_row) = 0;
 ```
+
+現状では、SLEPc向けに作成したCRSをAnasaziで使ってもあらわなエラーとはならないはず。
+そこで、キャストが失敗した場合を検出する。
+```c++
+    A = reinterpret_cast<slepc::distributed_crs_matrix*>(mat.get_matrix())->get_matrix();
+```
