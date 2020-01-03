@@ -17,7 +17,7 @@ https://github.com/trilinos/Trilinos_tutorial/wiki/EpetraLesson01
 
 ## 共通のmapping_1dクラスの作成
 
-mapping_1dのメンバ関数：
+mapping_1dのメンバ関数とすべき：
 ```c++
   int get_dim() const {
     return dim_;
@@ -32,6 +32,7 @@ mapping_1dのメンバ関数：
     return end_row_;
   }
 ```
+継承したクラスにおいて定義し、AnasaziやSLEPcの関数を呼び出す。
 
 distributes_crs_matrixのメンバ関数：
 ```c++
