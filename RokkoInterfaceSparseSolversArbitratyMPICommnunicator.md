@@ -55,3 +55,7 @@ explicit distributed_crs_matrix(rokko::mapping_1d const& map)
 
 SLEPcでは、CRSを作った後でなければ、サイズの情報が入手できない。
 * MatGetOwnershipRange
+* SLEPcでも、mfreeでは、自分でサイズを指定する。
+```c++
+  MatCreateShell(PETSC_COMM_WORLD, mat->get_num_local_rows(), mat->get_num_local_rows(), mat->get_dim(), mat->get_dim(), mat, A);
+```
