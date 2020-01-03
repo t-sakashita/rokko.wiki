@@ -86,6 +86,8 @@ num_entries_per_rowは、行列によって異なる。
 * CRSでも、get_local_offset()は必要か？
 
 
+## そのほか
+
 mpi_vectorとの類似性
 
 ## 作業記録
