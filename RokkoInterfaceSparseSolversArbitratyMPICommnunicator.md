@@ -60,5 +60,5 @@ SLEPcでは、CRSを作った後でなければ、サイズの情報が入手で
   MatCreateShell(PETSC_COMM_WORLD, mat->get_num_local_rows(), mat->get_num_local_rows(), mat->get_dim(), mat->get_dim(), mat, A);
 ```
 
-とりあえず、SLEPcでも、mapでstart_row, end_row, num_local_rowsを実装する。
+とりあえず、SLEPcでも、mapでstart_row, end_row, get_num_local_rowsを実装する。
 メインプログラムで使うのは、matのメンバ関数のままで、実装・検証を進めていく。
