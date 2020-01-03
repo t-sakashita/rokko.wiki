@@ -76,10 +76,15 @@ CRSでの行の分割は、決まっているので、共通化できるはず�
 その場合、純粋仮想ではなく、実装することになる。
 Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideするか？
 
-## distributed_crs_matrix
+## distributed_crs_matrixのコンストラクタ
 
 num_entries_per_rowは、行列によって異なる。
 そのため、mapping_1dではなく、distributed_crs_matrixのコンストラクタ引数として与えるべき。
+
+引数の型は共通のrokko::mapping_1dでは判別できない。
+以下の引数を多重定義する。
+* rokko::anasazi::mapping_1d
+* rokko::slepc::mapping_1d
 
 ## mfreeとの対応
 
