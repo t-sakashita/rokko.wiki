@@ -34,6 +34,8 @@ mapping_1dのメンバ関数とすべき：
   }
 ```
 継承したクラスにおいて定義し、AnasaziやSLEPcの関数を呼び出す。
+その理由：
+* 繰り返し使われる場合に、AnasaziまたはSLEPc用のオブジェクトを毎度、生成するのは時間がかかる。
 
 distributes_crs_matrixのメンバ関数：
 ```c++
