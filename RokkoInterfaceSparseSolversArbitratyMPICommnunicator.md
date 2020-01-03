@@ -148,3 +148,5 @@ constを付ける：
 ```c++
 ROKKO_REGISTER_PARALLEL_SPARSE_CRS(rokko::anasazi::distributed_crs_matrix, "anasazi", 40)
 ```
+
+これで、if文による場合分けが不要となる。
