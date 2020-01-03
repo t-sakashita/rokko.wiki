@@ -44,8 +44,11 @@ distributes_crs_matrixのメンバ関数：
 explicit distributed_crs_matrix(rokko::mapping_1d const& map)
 ```
 
-```
-auto solver.default_mapping(dim, comm);
+呼び出し側の書き方：
+```c++
+  rokko::parallel_sparse_ev solver(library);
+  auto map = solver.default_mapping(dim, comm);
+  rokko::distributed_crs_matrix mat(map);
 ```
 
 SLEPcでは、CRSを作った後でなければ、サイズの情報が入手できない。
