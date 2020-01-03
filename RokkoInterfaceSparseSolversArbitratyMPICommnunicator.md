@@ -44,5 +44,9 @@ distributes_crs_matrixのメンバ関数：
 explicit distributed_crs_matrix(rokko::mapping_1d const& map)
 ```
 
+```
+auto solver.default_mapping(dim, comm);
+```
+
 SLEPcでは、CRSを作った後でなければ、サイズの情報が入手できない。
 * MatGetOwnershipRange
