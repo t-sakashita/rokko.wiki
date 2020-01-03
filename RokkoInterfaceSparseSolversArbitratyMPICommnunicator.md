@@ -135,3 +135,10 @@ constを付ける：
 ```c++
     A = reinterpret_cast<slepc::distributed_crs_matrix*>(mat.get_matrix())->get_matrix();
 ```
+
+## boost::variantの使用は検討しない。
+
+ライブラリの判別（SLEPcか？　Anasaziか？）には、boost::variantは使用できない。
+その理由：
+* ファクトリでは、実行時に型が追加される。
+* boost::variantは静的
