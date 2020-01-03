@@ -128,6 +128,8 @@ constを付ける：
 										  int col_dim, int num_entries_per_row) = 0;
 ```
 
+## diagonalize関数
+
 現状では、SLEPc向けに作成したCRSをAnasaziで使ってもあらわなエラーとはならないはず。
 そこで、キャストが失敗した場合を検出する。
 ```c++
