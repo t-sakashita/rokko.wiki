@@ -98,3 +98,11 @@ constを付ける：
 ```c++
   const mapping_1d* map_;
 ```
+
+新インターフェスの完成後、以下を削除する。
+```c++
+  virtual rokko::detail::distributed_crs_matrix_base* create_distributed_crs_matrix(int row_dim,
+										    int col_dim) = 0;
+  virtual rokko::detail::distributed_crs_matrix_base* create_distributed_crs_matrix(int row_dim,
+										  int col_dim, int num_entries_per_row) = 0;
+```
