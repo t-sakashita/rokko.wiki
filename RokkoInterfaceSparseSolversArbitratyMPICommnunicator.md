@@ -154,3 +154,10 @@ ROKKO_REGISTER_PARALLEL_SPARSE_CRS(rokko::anasazi::distributed_crs_matrix, "anas
 mapping_1dもソルバによって異なるので、ファクトリにより生成するようにするべきかもしれない。
 
 ファクトリにより生成すると、ポインタアクセスになるので、コストがかかりそう。
+
+戻り値がAnasaziのオブジェクトなので、ファクトリ化できない。
+```c++
+  Teuchos::RCP<Epetra_CrsMatrix> get_matrix() {
+    return matrix_;
+  }
+```
