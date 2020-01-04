@@ -95,6 +95,14 @@ distributed_crs_matrixのコンストラクタでは、parallel_sparse_evのメ�
   }
 ```
 
+上記の方法ではダメ。
+* rokko::mapping_1dが基底型。
+* rokko::mapping_1d map = solver.default_mapping(dim, comm)で受け取る。
+* オブジェクトmapを作成する際に、派生型（rokko::anasazi::mapping_1dとrokko::slepc::mapping_1d）の情報が失われてしまう。
+
+* crs_impl_の型は、rokko::anasazi::mapping_1dまたはrokko::slepc::mapping_1d
+* 決め打ちで使いたい場合は、これらの派生型をdistributed_crs_matrixのコンストラクタに渡せば良い。
+
 ## mfreeとの対応
 
 * CRSでも、get_local_offset()は必要か？
