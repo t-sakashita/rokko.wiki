@@ -12,9 +12,9 @@ http://www.mcs.anl.gov/petsc/petsc-current/docs/manualpages/Mat/MatSetValues.htm
 ### Anasazi
 `InsertGlobalValues`と`InsertGlobalValues`
 * 自プロセスが持っていない行が与えられたとき無視される。通信はされない。
-* complete時に既にある値に足し込まれる。
- * `InsertGlobalValues` : 引数rowとcolsのインデックスがローカル
- * `InsertMyValues` : 引数rowとcolsのインデックスがグローバル
+* complete実行時に既にある値に足し込まれる。
+  * `InsertGlobalValues` : 引数rowとcolsのインデックスがローカル
+  * `InsertMyValues` : 引数rowとcolsのインデックスがグローバル
 
 https://trilinos.org/docs/dev/packages/epetra/doc/html/classEpetra__CrsMatrix.html
 
