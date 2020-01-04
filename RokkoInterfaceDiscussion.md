@@ -19,8 +19,8 @@
 ## 分散行列のリファクタリング
 * [密行列（MPI並列版）](RokkoRefactorMPIDenseSolvers)
 
-## Parametersクラス全般
-* [Parametersクラスについてのメモ](RokkoParameterClass)
+## parametersクラス全般
+* [parametersクラスについてのメモ](RokkoParameterClass)
 
 ## Fortran binding
 * [Fortran Binding作成上のメモ](RokkoFortranBindingTips)
