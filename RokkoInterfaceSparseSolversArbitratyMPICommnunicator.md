@@ -150,3 +150,5 @@ ROKKO_REGISTER_PARALLEL_SPARSE_CRS(rokko::anasazi::distributed_crs_matrix, "anas
 ```
 
 これで、if文による場合分けが不要となる。
+
+mapping_1dもソルバによって異なるので、ファクトリにするべきかもしれない。
