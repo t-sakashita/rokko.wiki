@@ -161,3 +161,8 @@ mapping_1dもソルバによって異なるので、ファクトリにより生�
     return matrix_;
   }
 ```
+
+ファクトリ化できなくても、これまで通り、Anasazi用のラッパーにて以下のように取り出せる。
+```c++
+    problem_ = Teuchos::rcp(new eigenproblem_t(reinterpret_cast<anasazi::distributed_crs_matrix*>(mat.get_matrix())->get_matrix(), multivector));
+```
