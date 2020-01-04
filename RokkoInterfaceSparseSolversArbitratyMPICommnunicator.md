@@ -76,7 +76,7 @@ CRSでの行の分割は、決まっているので、共通化できるはず�
 その場合、純粋仮想ではなく、実装することになる。
 Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideするか？
 
-## distributed_crs_matrixのコンストラクタ
+## 共通のdistributed_crs_matrixのコンストラクタ
 
 num_entries_per_rowは、行列によって異なる。
 そのため、mapping_1dではなく、distributed_crs_matrixのコンストラクタ引数として与えるべき。
@@ -103,6 +103,18 @@ distributed_crs_matrixのコンストラクタでは、parallel_sparse_evのメ�
 * crs_impl_の型は、rokko::anasazi::mapping_1dまたはrokko::slepc::mapping_1d。
 * 決め打ちで使いたい場合は、これらの派生型を直接作成し、distributed_crs_matrixのコンストラクタに渡せば良い。
 よって、mapping_1dもファクトリで生成するべき
+
+## 各ソルバ向けのdistributed_crs_matrix
+
+Anasazi向け
+```c++
+class distributed_crs_matrix : public rokko::detail::distributed_crs_matrix_base {
+public:
+  explicit distributed_crs_matrix(rokko::anasazi::mapping_1d const& map, int num_entries_per_row) : map_(dynamic_cast<const rokko::anasazi::mapping_1d*>(&map)) {
+    matrix_ = Teuchos::rcp(new Epetra_CrsMatrix(Copy, map_->get_epetra_map(), num_entries_per_row));
+    set_sizes();
+  }
+```
 
 ## mfreeとの対応
 
