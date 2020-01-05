@@ -243,3 +243,12 @@ public:
     return solver_impl_.diagonalize(static_cast<crs_type&>(mat.get_matrix()), params);
   }
 ```
+
+## メインプログラムの書き方
+
+Anasazi専用
+```c++
+  rokko::anasazi::solver solver;
+  rokko::anasazi::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD});
+  rokko::anasazi::distributed_crs_matrix mat(map, 10);
+```
