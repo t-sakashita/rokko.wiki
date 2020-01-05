@@ -218,3 +218,10 @@ mapping_1dもソルバによって異なるので、ファクトリにより生�
 ```c++
     problem_ = Teuchos::rcp(new eigenproblem_t(reinterpret_cast<anasazi::distributed_crs_matrix*>(mat.get_matrix())->get_matrix(), multivector));
 ```
+
+AnasaziおよびSLEPcのラッパーで、rokko::distributed_crs_matrixをそれぞれの型に変換する関数をオーバーロードした。
+```c++
+  parameters diagonalize(rokko::distributed_crs_matrix& mat, rokko::parameters const& params) {
+    return diagonalize(static_cast<rokko::slepc::distributed_crs_matrix&>(mat.get_matrix()), params);
+  }
+```
