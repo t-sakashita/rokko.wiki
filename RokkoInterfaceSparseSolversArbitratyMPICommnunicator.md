@@ -76,6 +76,18 @@ CRSでの行の分割は、決まっているので、共通化できるはず�
 その場合、純粋仮想ではなく、実装することになる。
 Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideするか？
 
+## 各ソルバのmapping_1d
+
+solver_nameで処理を分ける。
+```cxx
+  explicit mapping_1d(int dim, mpi_comm const& mpi_comm_in)
+    : dim_(dim), mpi_comm_(mpi_comm_in), num_local_rows_(calculate_num_local_rows()) {
+    rokko::mapping_1d::set_solver_name("slpec");
+  }
+```
+
+変換の失敗のNULLや例外の検出で対応できるならば、そうしたい。
+
 ## 共通のdistributed_crs_matrixのコンストラクタ
 
 num_entries_per_rowは、行列によって異なる。
