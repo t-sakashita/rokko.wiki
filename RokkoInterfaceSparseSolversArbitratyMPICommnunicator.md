@@ -116,6 +116,21 @@ public:
   }
 ```
 
+SLEPc向け
+```c++
+class distributed_crs_matrix : public rokko::detail::distributed_crs_matrix_base {
+public:
+  distributed_crs_matrix() {}
+  ~distributed_crs_matrix() {}
+
+  explicit distributed_crs_matrix(rokko::slepc::mapping_1d const& map, int num_entries_per_row) : map_(dynamic_cast<const rokko::slepc::mapping_1d*>(&map)) {
+    initialize(map_->get_dim(), map_->get_dim(), num_entries_per_row);
+  }
+
+private:
+  const rokko::slepc::mapping_1d* map_;
+```
+
 ## mfreeとの対応
 
 * CRSでも、get_local_offset()は必要か？
