@@ -227,3 +227,19 @@ AnasaziおよびSLEPcのラッパーで、rokko::distributed_crs_matrixをそれ
 ```
 
 CRSのtraitsは要らない。
+
+以下は、ダメだった。巡回参照が引き起こすため、リンクがうまくいかない。
+```c++
+template<typename SOLVER>
+class ps_ev_wrapper : public ps_ev_base {
+  using solver_type = SOLVER;
+  using crs_type = rokko::crs_t<solver_type>;
+public:
+  ps_ev_wrapper() : solver_impl_() {}
+  virtual ~ps_ev_wrapper() {}
+  void initialize(int& argc, char**& argv) { solver_impl_.initialize(argc, argv); }
+  void finalize() { solver_impl_.finalize(); }
+  parameters diagonalize(rokko::distributed_crs_matrix& mat, rokko::parameters const& params) {
+    return solver_impl_.diagonalize(static_cast<crs_type&>(mat.get_matrix()), params);
+  }
+```
