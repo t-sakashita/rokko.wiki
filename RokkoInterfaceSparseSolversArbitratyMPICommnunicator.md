@@ -263,3 +263,12 @@ SLEPc専用
 
   rokko::parameters info = solver.diagonalize(mat, params);
 ```
+
+```c++
+  explicit distributed_crs_matrix(rokko::mapping_1d const& map, int num_entries_per_row) : map_(dynamic_cast<const rokko::slepc::mapping_1d*>(&map)) {
+    initialize(map_->get_dim(), map_->get_dim(), num_entries_per_row);
+  }
+  explicit distributed_crs_matrix(rokko::slepc::mapping_1d const& map, int num_entries_per_row) : map_(dynamic_cast<const rokko::slepc::mapping_1d*>(&map)) {
+    initialize(map_->get_dim(), map_->get_dim(), num_entries_per_row);
+  }
+```
