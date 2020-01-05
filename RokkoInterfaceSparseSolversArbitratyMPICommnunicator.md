@@ -225,3 +225,5 @@ AnasaziおよびSLEPcのラッパーで、rokko::distributed_crs_matrixをそれ
     return diagonalize(static_cast<rokko::slepc::distributed_crs_matrix&>(mat.get_matrix()), params);
   }
 ```
+
+CRSのtraitsは要らない。
