@@ -251,6 +251,8 @@ Anasazi専用
   rokko::anasazi::solver solver;
   rokko::anasazi::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD});
   rokko::anasazi::distributed_crs_matrix mat(map, 10);
+
+  rokko::parameters info = solver.diagonalize(mat, params);
 ```
 
 SLEPc専用
@@ -258,4 +260,6 @@ SLEPc専用
   rokko::slepc::solver solver;
   rokko::slepc::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD});
   rokko::slepc::distributed_crs_matrix mat(map, 10);
+
+  rokko::parameters info = solver.diagonalize(mat, params);
 ```
