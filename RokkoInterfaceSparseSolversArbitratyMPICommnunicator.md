@@ -114,6 +114,9 @@ public:
     matrix_ = Teuchos::rcp(new Epetra_CrsMatrix(Copy, map_->get_epetra_map(), num_entries_per_row));
     set_sizes();
   }
+
+private:
+  const rokko::anasazi::mapping_1d* map_;
 ```
 
 SLEPc向け
