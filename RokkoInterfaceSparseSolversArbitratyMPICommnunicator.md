@@ -78,7 +78,7 @@ Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideす
 
 ## 各ソルバのmapping_1d
 
-solver_nameで処理を分ける。
+SLEPc向け：
 ```cxx
   explicit mapping_1d(int dim, mpi_comm const& mpi_comm_in)
     : dim_(dim), mpi_comm_(mpi_comm_in), num_local_rows_(calculate_num_local_rows()) {
@@ -86,6 +86,7 @@ solver_nameで処理を分ける。
   }
 ```
 
+solver_nameで処理を分ける。
 変換の失敗のNULLや例外の検出で対応できるならば、そうしたい。
 
 ## 共通のdistributed_crs_matrixのコンストラクタ
