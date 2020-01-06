@@ -272,3 +272,5 @@ SLEPc専用
     initialize(map_->get_dim(), map_->get_dim(), num_entries_per_row);
   }
 ```
+
+solverクラスで、名前を返すsolver_name()を利用する。
