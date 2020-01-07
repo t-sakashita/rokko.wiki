@@ -275,9 +275,17 @@ SLEPc専用
 
 solverクラスで、名前を返すsolver_name()を利用する。
 
-ファクトリを使う場合、以下の継承は不要である。
+
+結果的に、以下のように、基底クラスを共通化した。
+
+rokko/mapping_1d.hpp
 ```c++
-class mapping_1d : public rokko::mapping_1d {
+class ps_mapping_1d_wrapper : public ps_mapping_1d_base {
+```
+
+rokko/anasazi/mapping_1d.hpp
+```c++
+class mapping_1d : public ps_mapping_1d_base { // ファクトリを使用するので、この継承は不要である。ポインタをダウンキャストするために必要。
 ```
 
 std：：shared_ptrのキャストには、std::dynamic_pointer_castを使う。
