@@ -292,3 +292,8 @@ rokko::mapping_1dでファクトリを使用した。
   rokko::parallel_sparse_ev solver(library);
   rokko::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD}, solver);
 ```
+
+以下は、rokko::parallel_sparse_evが巡回依存になるため、コンパイルできない。
+```c++
+  mapping_1d(int dim, mpi_comm const& mpi_comm_in) : mapping_1d(dim, mpi_comm_in, rokko::parallel_sparse_ev::default_solver()) {}
+```
