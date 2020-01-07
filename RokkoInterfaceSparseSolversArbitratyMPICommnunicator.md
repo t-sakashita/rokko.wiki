@@ -228,7 +228,7 @@ AnasaziおよびSLEPcのラッパーで、rokko::distributed_crs_matrixをそれ
 
 CRSのtraitsは要らない。
 
-以下は、ダメだった。巡回参照が引き起こすため、リンクがうまくいかない。
+以下は、ダメだった。巡回参照を引き起こすため、リンクがうまくいかない。
 ```c++
 template<typename SOLVER>
 class ps_ev_wrapper : public ps_ev_base {
