@@ -315,3 +315,5 @@ creator_pointer_type(std::make_shared<creator<PRODUCT>>());
 ```c++
 return std::shared_ptr<BASE>(std::make_shared<PRODUCT>());
 ```
+
+https://stackoverflow.com/questions/29141629/c-generic-factory-that-can-call-any-constructor/29154449
