@@ -305,3 +305,8 @@ rokko::mapping_1dでファクトリを使用した。
 ```c++
   mapping_1d(int dim, mpi_comm const& mpi_comm_in) : mapping_1d(dim, mpi_comm_in, rokko::parallel_sparse_ev::default_solver()) {}
 ```
+
+factoryクラスの以下を、std::static_pointer_castを用いて書き直す。
+```c++
+creator_pointer_type(std::make_shared<creator<PRODUCT>>());
+```
