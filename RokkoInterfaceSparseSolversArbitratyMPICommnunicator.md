@@ -279,3 +279,5 @@ solverクラスで、名前を返すsolver_name()を利用する。
 ```c++
 class mapping_1d : public rokko::mapping_1d {
 ```
+
+std：：shared_ptrのキャストには、std::dynamic_pointer_castを使う。
