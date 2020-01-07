@@ -282,6 +282,7 @@ class mapping_1d : public rokko::mapping_1d {
 
 std：：shared_ptrのキャストには、std::dynamic_pointer_castを使う。
 
+std::shared_ptrから生ポインタを取り出す。
 ```c++
   explicit distributed_crs_matrix(rokko::mapping_1d const& map, int num_entries_per_row) : map_(dynamic_cast<rokko::slepc::mapping_1d*>(map.get_impl().get())) {
 ```
