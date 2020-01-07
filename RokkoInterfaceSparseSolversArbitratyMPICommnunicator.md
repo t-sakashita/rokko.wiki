@@ -286,3 +286,9 @@ std::shared_ptrから生ポインタを取り出す。
 ```c++
   explicit distributed_crs_matrix(rokko::mapping_1d const& map, int num_entries_per_row) : map_(dynamic_cast<rokko::slepc::mapping_1d*>(map.get_impl().get())) {
 ```
+
+rokko::mapping_1dでファクトリを使用した。
+```c++
+  rokko::parallel_sparse_ev solver(library);
+  rokko::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD}, solver);
+```
