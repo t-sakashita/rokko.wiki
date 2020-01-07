@@ -274,3 +274,8 @@ SLEPc専用
 ```
 
 solverクラスで、名前を返すsolver_name()を利用する。
+
+ファクトリを使う場合、以下の継承は不要である。
+```c++
+class mapping_1d : public rokko::mapping_1d {
+```
