@@ -319,3 +319,13 @@ return std::shared_ptr<BASE>(std::make_shared<PRODUCT>());
 https://stackoverflow.com/questions/29141629/c-generic-factory-that-can-call-any-constructor/29154449
 
 https://stackoverflow.com/questions/23012621/pure-virtual-and-stdshared-ptr
+
+```
+In file included from /Users/sakashitatatsuya/development/rokko/rokko/anasazi/core.hpp:19:
+/Users/sakashitatatsuya/development/rokko/rokko/anasazi/mapping_1d.hpp:30:12: error: constructor for
+      'rokko::anasazi::mapping_1d' must explicitly initialize the member 'map_' which does not have a default constructor
+  explicit mapping_1d(int dim, mpi_comm const& mpi_comm_in) {
+           ^
+/Users/sakashitatatsuya/development/rokko/rokko/anasazi/mapping_1d.hpp:63:14: note: member is declared here
+  Epetra_Map map_;
+```
