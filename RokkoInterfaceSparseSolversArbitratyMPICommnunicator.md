@@ -317,3 +317,5 @@ return std::shared_ptr<BASE>(std::make_shared<PRODUCT>());
 ```
 
 https://stackoverflow.com/questions/29141629/c-generic-factory-that-can-call-any-constructor/29154449
+
+https://stackoverflow.com/questions/23012621/pure-virtual-and-stdshared-ptr
