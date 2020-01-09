@@ -343,3 +343,9 @@ In file included from /Users/sakashitatatsuya/development/rokko/rokko/anasazi/co
     return matrix_;
   }
 ```
+
+Epetra_MpiCommとEpetra_Mapにはデフォルトコンストラクタがない。
+そのため、ファクトリにより、rokko::anasazi::mapping_1dやrokko::slepc::mapping_1dを生成する際に困るはず。
+```c++
+ep_comm_(new Epetra_MpiComm(mpi_comm_in.get_comm())), map_(new Epetra_Map(dim_, 0, *ep_comm_))
+```
