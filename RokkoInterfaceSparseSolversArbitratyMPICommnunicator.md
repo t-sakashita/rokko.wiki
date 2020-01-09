@@ -366,3 +366,10 @@ ep_comm_(new Epetra_MpiComm(mpi_comm_in.get_comm())), map_(new Epetra_Map(dim_, 
 rokko::mapping_1dのメンバとして、sovler_name_を持つ。
 rokko::anasazi::mapping_1dやrokko::slepc::mapping_1dのメンバとして持つと、間接アクセスで呼び出せるように、get_solver_name()をこれらのクラス全てで定義するのが面倒。
 
+rokko::distributed_crs_matrixでget_solver_name()を定義し、その中で、rokko::anasazi::mapping_1dを定義する。
+
+solver.diagonalizeでソルバ名が一致するかをチェックする。
+* solverクラスのget_solver_name()
+* rokko::distributed_crs_matrixの
+
+
