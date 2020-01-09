@@ -389,4 +389,4 @@ rokko::mapping_1dを生成する方法：
 ## やるべきこと
 
 * solverのメンバ関数default_mappingを定義する。
-* std::shared_ptrを用いる。
+* メンバとして保持するポインタには、std::shared_ptrを用いる。
