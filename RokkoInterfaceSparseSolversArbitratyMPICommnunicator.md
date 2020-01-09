@@ -329,3 +329,9 @@ In file included from /Users/sakashitatatsuya/development/rokko/rokko/anasazi/co
 /Users/sakashitatatsuya/development/rokko/rokko/anasazi/mapping_1d.hpp:63:14: note: member is declared here
   Epetra_Map map_;
 ```
+
+ポインタのキャストが失敗していないかをチェックする：
+```c++
+    rokko::anasazi::distributed_crs_matrix* ptr = dynamic_cast<rokko::anasazi::distributed_crs_matrix*>(mat.get_ptr().get());
+    if (ptr == NULL)  std::cout << "NULL" << std::endl;
+```
