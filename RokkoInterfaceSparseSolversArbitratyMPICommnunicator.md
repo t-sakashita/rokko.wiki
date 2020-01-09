@@ -386,7 +386,10 @@ rokko::mapping_1dを生成する方法：
   rokko::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD}, solver);
 ```
 
-## やるべきこと
+## 済
 
 * solverのメンバ関数default_mappingを定義する。
+
+## やるべきこと
+
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
