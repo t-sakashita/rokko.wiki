@@ -372,3 +372,8 @@ solver.diagonalizeでソルバ名が一致するかをチェックする。
 * solverクラスのget_solver_name()
 * rokko::distributed_crs_matrixのget_solver_name()
 このチェックをすれば、dynamic_castがnullptrになるかをチェックしなくても良い。
+
+## やるべきこと
+
+* solverのメンバ関数default_mappingを定義する。
+* std::shared_ptrを用いる。
