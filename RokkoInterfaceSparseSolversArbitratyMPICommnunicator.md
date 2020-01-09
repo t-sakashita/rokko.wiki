@@ -362,3 +362,7 @@ ep_comm_(new Epetra_MpiComm(mpi_comm_in.get_comm())), map_(new Epetra_Map(dim_, 
     //rokko::anasazi::distributed_crs_matrix& m = *ptr;
     return diagonalize(*ptr, params);
 ```
+
+rokko::mapping_1dのメンバとして、sovler_name_を持つ。
+rokko::anasazi::mapping_1dやrokko::slepc::mapping_1dのメンバとして持つと、間接アクセスで呼び出せるように、get_solver_name()をこれらのクラス全てで定義するのが面倒。
+
