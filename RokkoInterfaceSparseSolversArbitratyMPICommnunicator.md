@@ -393,5 +393,5 @@ rokko::mapping_1dを生成する方法：
 ## やるべきこと
 
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
-* mapping_1dの基底クラスを汎用化。SLEPcで用いる。
-
+* mapping_1dの基底クラスの計算を汎用化。SLEPcで用いる。
+* Anasaziではoveride
