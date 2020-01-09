@@ -370,6 +370,5 @@ rokko::distributed_crs_matrixでget_solver_name()を定義し、その中で、r
 
 solver.diagonalizeでソルバ名が一致するかをチェックする。
 * solverクラスのget_solver_name()
-* rokko::distributed_crs_matrixの
-
-
+* rokko::distributed_crs_matrixのget_solver_name()
+このチェックをすれば、dynamic_castがnullptrになるかをチェックしなくても良い。
