@@ -349,3 +349,8 @@ Epetra_MpiCommとEpetra_Mapにはデフォルトコンストラクタがない�
 ```c++
 ep_comm_(new Epetra_MpiComm(mpi_comm_in.get_comm())), map_(new Epetra_Map(dim_, 0, *ep_comm_))
 ```
+
+以下は不要：
+```c++
+  const rokko::anasazi::mapping_1d& get_map_obj() const { return *map_; }
+```
