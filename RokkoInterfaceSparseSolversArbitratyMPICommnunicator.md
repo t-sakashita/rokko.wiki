@@ -354,3 +354,11 @@ ep_comm_(new Epetra_MpiComm(mpi_comm_in.get_comm())), map_(new Epetra_Map(dim_, 
 ```c++
   const rokko::anasazi::mapping_1d& get_map_obj() const { return *map_; }
 ```
+
+ポインタから参照を作る。
+```c++
+    rokko::anasazi::distributed_crs_matrix* ptr = dynamic_cast<rokko::anasazi::distributed_crs_matrix*>(mat.get_ptr()->get_impl());
+    if (ptr == nullptr)  std::cout << "nullptr" << std::endl;
+    //rokko::anasazi::distributed_crs_matrix& m = *ptr;
+    return diagonalize(*ptr, params);
+```
