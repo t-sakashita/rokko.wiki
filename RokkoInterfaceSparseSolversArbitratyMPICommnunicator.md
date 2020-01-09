@@ -373,6 +373,19 @@ solver.diagonalizeでソルバ名が一致するかをチェックする。
 * rokko::distributed_crs_matrixのget_solver_name()
 このチェックをすれば、dynamic_castがnullptrになるかをチェックしなくても良い。
 
+
+rokko::mapping_1dを生成する方法：
+```c++
+  rokko::mapping_1d map = solver.default_mapping(dim, rokko::mpi_comm{MPI_COMM_WORLD});
+```
+```c++
+  rokko::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD}, std::string("anasazi"));
+```
+以下は、不採用：
+```c++
+  rokko::mapping_1d map(dim, rokko::mpi_comm{MPI_COMM_WORLD}, solver);
+```
+
 ## やるべきこと
 
 * solverのメンバ関数default_mappingを定義する。
