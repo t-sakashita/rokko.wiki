@@ -335,3 +335,11 @@ In file included from /Users/sakashitatatsuya/development/rokko/rokko/anasazi/co
     rokko::anasazi::distributed_crs_matrix* ptr = dynamic_cast<rokko::anasazi::distributed_crs_matrix*>(mat.get_ptr().get());
     if (ptr == NULL)  std::cout << "NULL" << std::endl;
 ```
+
+以下の関数にconstを付けて良いか？
+スマートポインタが戻り値である。
+```c++
+  Teuchos::RCP<Epetra_CrsMatrix> get_matrix() const {
+    return matrix_;
+  }
+```
