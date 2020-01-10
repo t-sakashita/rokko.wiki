@@ -399,3 +399,8 @@ rokko::mapping_1dを生成する方法：
 
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
 * MPIコミュニケータを任意にする。
+
+* デフォルトソルバの扱い。（空文字""の場合で対応するか？）
+```c++
+  //mapping_1d(int dim, mpi_comm const& mpi_comm_in) : mapping_1d(dim, mpi_comm_in, rokko::parallel_sparse_ev::default_solver()) {}
+```
