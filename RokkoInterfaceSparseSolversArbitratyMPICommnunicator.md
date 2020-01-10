@@ -390,6 +390,7 @@ rokko::mapping_1dを生成する方法：
 
 * solverのメンバ関数default_mappingを定義する。
 * mapping_1dの基底クラスでのサイズ・添字計算を汎用化。SLEPcで用いる。
+* rokko::mpi_comm mpi_comm_は、anasaziとslepcの継承クラスで定義する。
 * 以下は取りやめ。
   * Anasaziではoveride
   * 基底クラスps_mapping_1d_baseは純粋仮想ではなく、num_local_rows_やdim_を持つ。
