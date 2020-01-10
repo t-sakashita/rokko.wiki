@@ -415,5 +415,9 @@ solver.diagonalizeでソルバ名が一致するかをチェックする。
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
 * MPIコミュニケータを任意にする。
 
-PETSC_VIEWER_STDOUT_WORLDの書き換え
+* solverクラスにおいて、MPI_Commを保持
+
+* 引数int row_dim, int col_dimをstd::arrayとする。
+
+* PETSC_VIEWER_STDOUT_WORLDの書き換え
 
