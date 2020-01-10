@@ -429,3 +429,6 @@ rokko::anasazi::mapping_1d const*に帰着させる。
   void initialize(rokko::anasazi::mapping_1d const& map, int num_entries_per_row) {
 ```
 
+distributed_mfreeで、mapping_1dを使う。
+任意のコミュニケータは対応済
+
