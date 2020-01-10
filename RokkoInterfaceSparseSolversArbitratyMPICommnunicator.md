@@ -432,3 +432,8 @@ rokko::anasazi::mapping_1d const*に帰着させる。
 distributed_mfreeで、mapping_1dを使う。
 任意のコミュニケータは対応済
 
+廃止するか？
+* anasaziのdistributed_crs_matrixのset_sizes()
+* private: int num_local_rows_, start_row_, end_row_;を廃止するか？
+
+
