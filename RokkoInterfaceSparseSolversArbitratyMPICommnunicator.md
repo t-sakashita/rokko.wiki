@@ -436,4 +436,7 @@ distributed_mfreeで、mapping_1dを使う。
 * anasaziのdistributed_crs_matrixのset_sizes()
 * private: int num_local_rows_, start_row_, end_row_;を廃止するか？
 
-
+以下は不要：
+```c++
+  //void init(int dim, mpi_comm const& mpi_comm_in) { map_impl_->init(dim, mpi_comm_in); }
+```
