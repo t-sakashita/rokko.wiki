@@ -362,17 +362,6 @@ ep_comm_(new Epetra_MpiComm(mpi_comm_in.get_comm())), map_(new Epetra_Map(dim_, 
     return diagonalize(*ptr, params);
 ```
 
-rokko::mapping_1dのメンバとして、sovler_name_を持つ。
-rokko::anasazi::mapping_1dやrokko::slepc::mapping_1dのメンバとして持つと、間接アクセスで呼び出せるように、get_solver_name()をこれらのクラス全てで定義するのが面倒。
-
-rokko::distributed_crs_matrixでget_solver_name()を定義し、その中で、rokko::anasazi::mapping_1dを定義する。
-
-solver.diagonalizeでソルバ名が一致するかをチェックする。
-* solverクラスのget_solver_name()
-* rokko::distributed_crs_matrixのget_solver_name()
-このチェックをすれば、dynamic_castがnullptrになるかをチェックしなくても良い。
-
-
 rokko::mapping_1dを生成する方法：
 ```c++
   rokko::mapping_1d map = solver.default_mapping(dim, rokko::mpi_comm{MPI_COMM_WORLD});
@@ -405,6 +394,20 @@ rokko::mapping_1dを生成する方法：
 ps_mapping_1d_base : public rokko::mpi_comm
 ```
 has-aの関係になるように、基底クラスps_mapping_1d_baseのメンバとして持たせた。
+
+rokko::mapping_1dのメンバとして、sovler_name_を持つ。
+rokko::anasazi::mapping_1dやrokko::slepc::mapping_1dのメンバとして持つと、間接アクセスで呼び出せるように、get_solver_name()をこれらのクラス全てで定義するのが面倒。
+
+rokko::distributed_crs_matrixでget_solver_name()を定義し、その中で、rokko::anasazi::mapping_1dを定義する。
+
+solver.diagonalizeでソルバ名が一致するかをチェックする。
+* solverクラスのget_solver_name()
+* rokko::distributed_crs_matrixのget_solver_name()
+このチェックをすれば、dynamic_castがnullptrになるかをチェックしなくても良い。
+```c++
+  parameters diagonalize(rokko::distributed_crs_matrix& mat, rokko::parameters const& params) {
+    assert( get_solver_name() == mat.get_solver_name() );
+```
 
 
 ## やるべきこと
