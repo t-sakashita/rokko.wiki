@@ -389,9 +389,12 @@ rokko::mapping_1dを生成する方法：
 ## 済
 
 * solverのメンバ関数default_mappingを定義する。
+* mapping_1dの基底クラスでのサイズ・添字計算を汎用化。SLEPcで用いる。
+* 以下は取りやめ。
+  * Anasaziではoveride
+  * 基底クラスps_mapping_1d_baseは純粋仮想ではなく、num_local_rows_やdim_を持つ。
+  * num_local_rows_やdim_の初期化には、継承コンストラクタを用いる。（基底クラスでprotected属性がついていても、派生クラスでメンバ初期化を行うことはできない。）→コンストラクタに与える変数の順序を覚えなければならない。
 
 ## やるべきこと
 
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
-* mapping_1dの基底クラスでのサイズ・添字計算を汎用化。SLEPcで用いる。
-* Anasaziではoveride
