@@ -424,3 +424,8 @@ solver.diagonalizeでソルバ名が一致するかをチェックする。
 
 * PETSC_VIEWER_STDOUT_WORLDの書き換え
 
+rokko::anasazi::mapping_1d const*に帰着させる。
+```c++
+  void initialize(rokko::anasazi::mapping_1d const& map, int num_entries_per_row) {
+```
+
