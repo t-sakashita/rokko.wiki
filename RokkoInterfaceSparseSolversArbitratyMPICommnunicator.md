@@ -440,3 +440,5 @@ distributed_mfreeで、mapping_1dを使う。
 ```c++
   //void init(int dim, mpi_comm const& mpi_comm_in) { map_impl_->init(dim, mpi_comm_in); }
 ```
+
+laplacian_crs_mpiでのチェック
