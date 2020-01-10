@@ -409,6 +409,9 @@ solver.diagonalizeでソルバ名が一致するかをチェックする。
     assert( get_solver_name() == mat.get_solver_name() );
 ```
 
+```c++
+    A = const_cast<Mat*>(mat.get_matrix());
+```
 
 ## やるべきこと
 
