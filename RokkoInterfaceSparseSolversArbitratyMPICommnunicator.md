@@ -395,19 +395,21 @@ rokko::mapping_1dを生成する方法：
   * 基底クラスps_mapping_1d_baseは純粋仮想ではなく、num_local_rows_やdim_を持つ。
   * num_local_rows_やdim_の初期化には、継承コンストラクタを用いる。（基底クラスでprotected属性がついていても、派生クラスでメンバ初期化を行うことはできない。）→コンストラクタに与える変数の順序を覚えなければならない。
 
+* デフォルトソルバを扱い。（空文字""を書く必要はない。）
+```c++
+  mapping_1d(int dim, mpi_comm const& mpi_comm_in) : mapping_1d(dim, mpi_comm_in, detail::ps_mapping_1d_factory::instance()->default_product_name()) {}
+```
+
+以下の継承をやめた。
+```c++
+ps_mapping_1d_base : public rokko::mpi_comm
+```
+has-aの関係になるように、基底クラスps_mapping_1d_baseのメンバとして持たせた。
+
+
 ## やるべきこと
 
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
 * MPIコミュニケータを任意にする。
 
-* デフォルトソルバの扱い。（空文字""の場合で対応するか？）
-```c++
-  //mapping_1d(int dim, mpi_comm const& mpi_comm_in) : mapping_1d(dim, mpi_comm_in, rokko::parallel_sparse_ev::default_solver()) {}
-```
 
-以下の継承をやめる。
-```c++
-ps_mapping_1d_base : public rokko::mpi_comm
-```
-has-aの関係になるように、メンバとして持つ：
-基底クラスであるps_mapping_1d_baseに持たせる。
