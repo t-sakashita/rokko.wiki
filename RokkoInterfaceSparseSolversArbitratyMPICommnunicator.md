@@ -405,3 +405,8 @@ rokko::mapping_1dを生成する方法：
 ```c++
   //mapping_1d(int dim, mpi_comm const& mpi_comm_in) : mapping_1d(dim, mpi_comm_in, rokko::parallel_sparse_ev::default_solver()) {}
 ```
+
+継承をやめて、メンバとして持つ：
+```c++
+ps_mapping_1d_base : public rokko::mpi_comm
+```
