@@ -74,7 +74,6 @@ CRSでの行の分割は、決まっているので、共通化できるはず�
 上記の計算を行うメンバ関数を持つデフォルト版のクラスが欲しい。
 これは、基底クラスrokko::mapping_1dとするか？
 その場合、純粋仮想ではなく、実装することになる。
-Anasazi、SLEPc向けの継承クラスでは、これらの関数をoverrideするか？
 
 ## 各ソルバのmapping_1d
 
@@ -392,7 +391,7 @@ rokko::mapping_1dを生成する方法：
 * mapping_1dの基底クラスでのサイズ・添字計算を汎用化。SLEPcで用いる。
 * rokko::mpi_comm mpi_comm_は、anasaziとslepcの継承クラスで定義する。
 * 以下は取りやめ。
-  * Anasaziではoveride
+  * Anasaziではoverride
   * 基底クラスps_mapping_1d_baseは純粋仮想ではなく、num_local_rows_やdim_を持つ。
   * num_local_rows_やdim_の初期化には、継承コンストラクタを用いる。（基底クラスでprotected属性がついていても、派生クラスでメンバ初期化を行うことはできない。）→コンストラクタに与える変数の順序を覚えなければならない。
 
