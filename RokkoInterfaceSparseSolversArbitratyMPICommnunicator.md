@@ -447,3 +447,7 @@ Epetra_CrsMatrixは長方行列に対応している。
 出力
 * ソルバの進捗情報はデフォルトoff
 * root_proc = 0をconstexprで定義
+
+## 検討
+
+std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
