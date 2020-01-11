@@ -444,9 +444,9 @@ rokko::anasazi::mapping_1d const*に帰着させる。
 distributed_mfreeで、mapping_1dを使う。
 任意のコミュニケータは対応済
 
-Epetra_CrsMatrixが長方行列なのか？
+Epetra_CrsMatrixは長方行列に対応している。
+* NumEntriesPerRowをcol_dimとするのは正しいか？
 
 出力
 * ソルバの進捗情報はデフォルトoff
-* rank_rootをconstexprで定義
-
+* root_proc = 0をconstexprで定義
