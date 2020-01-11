@@ -420,6 +420,10 @@ laplacian_crs_mpiでのチェック
   //void init(int dim, mpi_comm const& mpi_comm_in) { map_impl_->init(dim, mpi_comm_in); }
 ```
 
+廃止した。
+* anasaziのdistributed_crs_matrixのset_sizes()
+* AnasaziとSLEPcのdistributed_crs_matrixのprivate: int num_local_rows_, start_row_, end_row_;を廃止するか？
+
 
 ## やるべきこと
 
@@ -439,8 +443,4 @@ rokko::anasazi::mapping_1d const*に帰着させる。
 
 distributed_mfreeで、mapping_1dを使う。
 任意のコミュニケータは対応済
-
-廃止するか？
-* anasaziのdistributed_crs_matrixのset_sizes()
-* AnasaziとSLEPcのdistributed_crs_matrixのprivate: int num_local_rows_, start_row_, end_row_;を廃止するか？
 
