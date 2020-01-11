@@ -447,6 +447,9 @@ distributed_mfreeで、mapping_1dを使う。
 Epetra_CrsMatrixは長方行列に対応している。
 * NumEntriesPerRowをcol_dimとするのは正しいか？
 
+* insert関数は、INSERT_VALUESに対応。
+* ADD_VALUESに対応する関数を作成する。
+
 出力
 * ソルバの進捗情報はデフォルトoff
 * root_proc = 0をconstexprで定義
