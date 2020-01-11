@@ -444,3 +444,7 @@ rokko::anasazi::mapping_1d const*に帰着させる。
 distributed_mfreeで、mapping_1dを使う。
 任意のコミュニケータは対応済
 
+出力
+* ソルバの進捗情報はデフォルトoff
+* rank_rootをconstexprで定義
+
