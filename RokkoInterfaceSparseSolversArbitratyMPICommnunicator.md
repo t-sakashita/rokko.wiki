@@ -287,7 +287,7 @@ rokko/anasazi/mapping_1d.hpp
 class mapping_1d : public ps_mapping_1d_base { // ファクトリを使用するので、この継承は不要である。ポインタをダウンキャストするために必要。
 ```
 
-std：：shared_ptrのキャストには、std::dynamic_pointer_castを使う。
+std::shared_ptrのキャストには、std::dynamic_pointer_castを使う。
 
 std::shared_ptrから生ポインタを取り出す。
 ```c++
