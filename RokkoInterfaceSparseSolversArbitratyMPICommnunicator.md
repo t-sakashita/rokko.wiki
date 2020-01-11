@@ -424,6 +424,9 @@ laplacian_crs_mpiでのチェック
 * anasaziのdistributed_crs_matrixのset_sizes()
 * AnasaziとSLEPcのdistributed_crs_matrixのprivate: int num_local_rows_, start_row_, end_row_;を廃止するか？
 
+AnasaziとSLEPcのmapping_1dから、num_local_rows_を削除した。
+その場で計算するか、ライブラリの関数を呼び出す。
+
 
 ## やるべきこと
 
