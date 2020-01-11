@@ -430,7 +430,7 @@ AnasaziとSLEPcのmapping_1dから、num_local_rows_を削除した。
 
 * PETSC_VIEWER_STDOUT_WORLDの書き換え
 
-rokko::anasazi::mapping_1d const*に帰着させる。
+関数をrokko::anasazi::mapping_1d const*に帰着させる。
 ```c++
   void initialize(rokko::anasazi::mapping_1d const& map, int num_entries_per_row) {
 ```
@@ -447,6 +447,9 @@ Epetra_CrsMatrixは長方行列に対応している。
 出力
 * ソルバの進捗情報はデフォルトoff
 * root_proc = 0をconstexprで定義
+
+エイリアスを止める。rokko::detail::distributed_crs_matrix_base
+
 
 ## 検討
 
