@@ -413,6 +413,14 @@ solver.diagonalizeでソルバ名が一致するかをチェックする。
     A = const_cast<Mat*>(mat.get_matrix());
 ```
 
+laplacian_crs_mpiでのチェック
+
+以下は不要：
+```c++
+  //void init(int dim, mpi_comm const& mpi_comm_in) { map_impl_->init(dim, mpi_comm_in); }
+```
+
+
 ## やるべきこと
 
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
@@ -434,11 +442,5 @@ distributed_mfreeで、mapping_1dを使う。
 
 廃止するか？
 * anasaziのdistributed_crs_matrixのset_sizes()
-* private: int num_local_rows_, start_row_, end_row_;を廃止するか？
+* AnasaziとSLEPcのdistributed_crs_matrixのprivate: int num_local_rows_, start_row_, end_row_;を廃止するか？
 
-以下は不要：
-```c++
-  //void init(int dim, mpi_comm const& mpi_comm_in) { map_impl_->init(dim, mpi_comm_in); }
-```
-
-laplacian_crs_mpiでのチェック
