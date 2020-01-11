@@ -451,3 +451,7 @@ Epetra_CrsMatrixは長方行列に対応している。
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
+
+継承することの是非を検討する：
+* mapping_1d : public detail::ps_mapping_1d_base
+* class distributed_crs_matrix : public rokko::detail::distributed_crs_matrix_base
