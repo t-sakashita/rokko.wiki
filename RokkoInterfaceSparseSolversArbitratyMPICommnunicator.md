@@ -401,6 +401,17 @@ solver.diagonalizeでソルバ名が一致するかをチェックする。
     assert( get_solver_name() == mat.get_solver_name() );
 ```
 
+文字列を比較する。
+エラーメッセージを詳しくできる。
+```c++
+  parameters diagonalize(const rokko::distributed_crs_matrix& mat, rokko::parameters const& params) {
+    if (mat.get_solver_name() != "slepc") {
+      throw std::invalid_argument("SLEPc's diagonalize() : " + mat.get_solver_name() + "'s distributed_crs_matrix is given.");
+    }
+    return diagonalize(*static_cast<const rokko::slepc::distributed_crs_matrix*>(mat.get_ptr()->get_impl()), params);
+  }
+```
+
 ```c++
     A = const_cast<Mat*>(mat.get_matrix());
 ```
