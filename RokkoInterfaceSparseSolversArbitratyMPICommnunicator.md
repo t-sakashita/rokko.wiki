@@ -322,12 +322,13 @@ In file included from /Users/sakashitatatsuya/development/rokko/rokko/anasazi/co
 
 ポインタのキャストが失敗していないかをチェックする：
 ```c++
-    rokko::anasazi::distributed_crs_matrix* ptr = dynamic_cast<rokko::anasazi::distributed_crs_matrix*>(mat.get_ptr().get());
-    if (ptr == NULL)  std::cout << "NULL" << std::endl;
+    const rokko::slepc::distributed_crs_matrix* ptr = dynamic_cast<const rokko::slepc::distributed_crs_matrix*>(mat.get_ptr()->get_impl());
+    if (ptr == nullptr)
+      throw std::invalid_argument("SLEPc's diagonalize() : Not SLEPc's distributed_crs_matrix is given.");
 ```
 
 以下の関数にconstを付けて良いか？
-スマートポインタが戻り値である。
+独自のスマートポインタが戻り値である。ポインタはコピーされるか？
 ```c++
   Teuchos::RCP<Epetra_CrsMatrix> get_matrix() const {
     return matrix_;
