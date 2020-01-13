@@ -451,8 +451,6 @@ https://stackoverflow.com/questions/49652710/overload-class-member-function-mark
 
 * 引数int row_dim, int col_dimをstd::arrayとする。
 
-* PETSC_VIEWER_STDOUT_WORLDの書き換え
-
 関数をrokko::anasazi::mapping_1d const*に帰着させる。
 ```c++
   void initialize(rokko::anasazi::mapping_1d const& map, int num_entries_per_row) {
