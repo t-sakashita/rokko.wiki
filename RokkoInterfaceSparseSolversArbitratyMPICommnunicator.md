@@ -432,6 +432,8 @@ AnasaziとSLEPcのmapping_1dから、num_local_rows_を削除した。
 
 エイリアスを止める。rokko::detail::distributed_crs_matrix_base
 
+* root_proc = 0をconstexprで定義
+
 
 ## やるべきこと
 
@@ -460,7 +462,8 @@ Epetra_CrsMatrixは長方行列に対応している。
 
 出力
 * ソルバの進捗情報はデフォルトoff
-* root_proc = 0をconstexprで定義
+
+「ポインタの参照渡し」が使えるか？
 
 
 ## 検討
