@@ -481,6 +481,8 @@ CRSの行を取り出すインターフェース関数を取り出す。
 ```
 引数{100,100}を渡すと、std::tuple<int,int>とstd::array<int,2>のどちらのオーバーロードを使うかが曖昧なため、エラーとなる。
 
+関数create_distributed_crs_matrixはstaticにできない。
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
