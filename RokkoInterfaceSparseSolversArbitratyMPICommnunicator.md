@@ -469,6 +469,10 @@ mapping_1dは１次元なので、col_dimは扱えない。
 
 CRSの行を取り出すインターフェース関数を取り出す。
 
+以下の仮引数をconstにしても、呼び出し元には制約は課されないはず。
+```c++
+  void insert(int row, int col_size, int* cols, double* const values) {
+```
 
 ## 検討
 
