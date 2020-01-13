@@ -474,6 +474,8 @@ CRSの行を取り出すインターフェース関数を取り出す。
   void insert(int row, int col_size, int* cols, double* const values) {
 ```
 
+https://stackoverflow.com/questions/49652710/overload-class-member-function-marked-const
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
