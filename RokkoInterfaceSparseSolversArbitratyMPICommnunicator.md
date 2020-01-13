@@ -483,6 +483,9 @@ CRSの行を取り出すインターフェース関数を取り出す。
 
 関数create_distributed_crs_matrixはstaticにできない。
 
+py::initでラムダ関数が使える。
+https://stackoverflow.com/questions/52657173/sharing-an-mpi-communicator-using-pybind11
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
