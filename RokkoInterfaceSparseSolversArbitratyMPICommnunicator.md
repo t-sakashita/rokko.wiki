@@ -435,6 +435,13 @@ AnasaziとSLEPcのmapping_1dから、num_local_rows_を削除した。
 * root_proc = 0をconstexprで定義
 
 
+以下の仮引数のポインタをconstにしても、呼び出し元には制約は課されないはず。
+```c++
+  void insert(int row, int col_size, int* cols, double* const values) {
+```
+
+https://stackoverflow.com/questions/49652710/overload-class-member-function-marked-const
+
 ## やるべきこと
 
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
@@ -469,12 +476,6 @@ mapping_1dは１次元なので、col_dimは扱えない。
 
 CRSの行を取り出すインターフェース関数を取り出す。
 
-以下の仮引数のポインタをconstにしても、呼び出し元には制約は課されないはず。
-```c++
-  void insert(int row, int col_size, int* cols, double* const values) {
-```
-
-https://stackoverflow.com/questions/49652710/overload-class-member-function-marked-const
 
 ## 検討
 
