@@ -457,6 +457,8 @@ distributed_mfreeで、mapping_1dを使う。
 Epetra_CrsMatrixは長方行列に対応している。
 * NumEntriesPerRowをcol_dimとするのは正しいか？
 
+mapping_1dは１次元なので、col_dimは扱えない。
+
 * insert関数は、INSERT_VALUESに対応。
 * ADD_VALUESに対応する関数を作成する。
 
