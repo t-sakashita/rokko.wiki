@@ -474,6 +474,10 @@ mapping_1dは１次元なので、col_dimは扱えない。
 
 CRSの行を取り出すインターフェース関数を取り出す。
 
+```c++
+  template<typename SOLVER>
+  distributed_crs_matrix(std::tuple<int,int> const& dims, SOLVER& solver_in) : distributed_crs_matrix(rokko::to_array(dims), solver_in) {}
+```
 
 ## 検討
 
