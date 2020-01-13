@@ -430,6 +430,8 @@ laplacian_crs_mpiでのチェック
 AnasaziとSLEPcのmapping_1dから、num_local_rows_を削除した。
 その場で計算するか、ライブラリの関数を呼び出す。
 
+エイリアスを止める。rokko::detail::distributed_crs_matrix_base
+
 
 ## やるべきこと
 
@@ -459,8 +461,6 @@ Epetra_CrsMatrixは長方行列に対応している。
 出力
 * ソルバの進捗情報はデフォルトoff
 * root_proc = 0をconstexprで定義
-
-エイリアスを止める。rokko::detail::distributed_crs_matrix_base
 
 
 ## 検討
