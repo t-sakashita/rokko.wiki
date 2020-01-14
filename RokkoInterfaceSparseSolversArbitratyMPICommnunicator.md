@@ -488,6 +488,16 @@ https://stackoverflow.com/questions/52657173/sharing-an-mpi-communicator-using-p
 
 Pythonのwrap_communicatorを、rokko::mpi_commの継承で書き直す。
 
+```c++
+    .def(py::init([](int dim, pybind11::handle const& comm_handle, std::string const& solver_name)  {
+          const int rc = import_mpi4py();
+          assert(rc==0);
+          wrap_communicator wrap_comm(*PyMPIComm_Get(comm_handle.ptr()));
+          MPI_Comm comm = wrap_comm.get_comm();
+          return new mapping_1d(dim, rokko::mpi_comm{comm}, solver_name);
+        }))
+```
+
 
 ## 検討
 
