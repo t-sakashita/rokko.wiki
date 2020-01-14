@@ -1,2 +1,10 @@
 # mapping_1dの設計のやり直し
 
+local_offset_の廃止
+
+```c++
+  void eigenvector(int k, distributed_vector<double>& vec) const {
+    vec.initialize(dimension_, offset_local_, offset_local_ + num_local_rows_);
+    eigenvector(k, vec.get_storage());
+  }
+```
