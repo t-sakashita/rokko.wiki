@@ -445,7 +445,17 @@ https://stackoverflow.com/questions/49652710/overload-class-member-function-mark
 * 引数int row_dim, int col_dimをstd::arrayとした。
 bc2c1b1ffd35bf63cbb16f2222011fec3b318e6c
 
+委譲コンストラクタを書いてみた。
+```c++
+  template<typename SOLVER>
+  distributed_crs_matrix(std::tuple<int,int> const& dims, SOLVER& solver_in) : distributed_crs_matrix(rokko::to_array(dims), solver_in) {}
+```
+引数{100,100}を渡すと、std::tuple<int,int>とstd::array<int,2>のどちらのオーバーロードを使うかが曖昧なため、エラーとなる。
+そのため、Python専用ラッパーを書くことで対応する。
+
 Pythonのwrap_communicatorを、rokko::mpi_commの継承で書き直した。
+
+関数create_distributed_crs_matrixはconstとした。staticにはできない。
 
 
 ## やるべきこと
@@ -478,15 +488,6 @@ mapping_1dは１次元なので、col_dimは扱えない。
 「ポインタの参照渡し」が使えるか？
 
 CRSの行を取り出すインターフェース関数を取り出す。
-
-委譲コンストラクタを書いてみた。
-```c++
-  template<typename SOLVER>
-  distributed_crs_matrix(std::tuple<int,int> const& dims, SOLVER& solver_in) : distributed_crs_matrix(rokko::to_array(dims), solver_in) {}
-```
-引数{100,100}を渡すと、std::tuple<int,int>とstd::array<int,2>のどちらのオーバーロードを使うかが曖昧なため、エラーとなる。
-
-関数create_distributed_crs_matrixはstaticにできない。
 
 py::initでラムダ関数が使える。
 https://stackoverflow.com/questions/52657173/sharing-an-mpi-communicator-using-pybind11
