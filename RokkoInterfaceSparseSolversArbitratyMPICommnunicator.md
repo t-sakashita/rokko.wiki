@@ -502,6 +502,12 @@ https://stackoverflow.com/questions/52657173/sharing-an-mpi-communicator-using-p
         }))
 ```
 
+以下を追加する：
+```c++
+  virtual MPI_Comm get_comm() const { return MPI_COMM_WORLD; }
+```
+他のコミュニケータを使いたい場合は、overrideする。
+
 
 ## 検討
 
