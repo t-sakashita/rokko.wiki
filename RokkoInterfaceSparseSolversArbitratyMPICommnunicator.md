@@ -506,7 +506,9 @@ https://stackoverflow.com/questions/52657173/sharing-an-mpi-communicator-using-p
 ```c++
   virtual MPI_Comm get_comm() const { return MPI_COMM_WORLD; }
 ```
+rokko::mpi_commの方が良いか？
 他のコミュニケータを使いたい場合は、overrideする。
+overrideを付けると、pure virtualも含めて）オーバーライドする全てのメンバ関数に、overrideをつけないと警告が出る。
 
 
 ## 検討
