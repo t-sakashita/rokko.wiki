@@ -442,6 +442,12 @@ AnasaziとSLEPcのmapping_1dから、num_local_rows_を削除した。
 
 https://stackoverflow.com/questions/49652710/overload-class-member-function-marked-const
 
+* 引数int row_dim, int col_dimをstd::arrayとした。
+bc2c1b1ffd35bf63cbb16f2222011fec3b318e6c
+
+Pythonのwrap_communicatorを、rokko::mpi_commの継承で書き直した。
+
+
 ## やるべきこと
 
 * メンバとして保持するポインタには、std::shared_ptrを用いる。
@@ -449,7 +455,6 @@ https://stackoverflow.com/questions/49652710/overload-class-member-function-mark
 
 * solverクラスにおいて、MPI_Commを保持
 
-* 引数int row_dim, int col_dimをstd::arrayとする。
 
 関数をrokko::anasazi::mapping_1d const*に帰着させる。
 ```c++
@@ -485,8 +490,6 @@ CRSの行を取り出すインターフェース関数を取り出す。
 
 py::initでラムダ関数が使える。
 https://stackoverflow.com/questions/52657173/sharing-an-mpi-communicator-using-pybind11
-
-Pythonのwrap_communicatorを、rokko::mpi_commの継承で書き直す。
 
 ```c++
     .def(py::init([](int dim, pybind11::handle const& comm_handle, std::string const& solver_name)  {
