@@ -15,3 +15,8 @@ rokko::distributed_vectorでは、rokko::skel::mapping_1dを継承するか、�
 ```c++
   virtual void multiply(const double *const x, double *const y) const = 0;
 ```
+
+## CRSとmfreeとで共通化することの是非
+
+同じ基底クラスを継承することで共通化する。
+すると、diagonalize関数にmapping_1dを誤って与えたときに、mfreeと解釈されてしまう。
