@@ -8,3 +8,5 @@ local_offset_の廃止
     eigenvector(k, vec.get_storage());
   }
 ```
+
+rokko::distributed_vectorでは、rokko::skel::mapping_1dを継承するか、メンバとするか？
