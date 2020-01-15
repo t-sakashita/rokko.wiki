@@ -10,3 +10,8 @@ local_offset_の廃止
 ```
 
 rokko::distributed_vectorでは、rokko::skel::mapping_1dを継承するか、メンバとするか？
+
+以下のみが未定義のdistributed_mfree_defaultを用いることを推奨する。
+```
+  virtual void multiply(const double *const x, double *const y) const = 0;
+```
