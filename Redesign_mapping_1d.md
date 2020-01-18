@@ -39,6 +39,8 @@ C/Fortranバインディングにおいて、commを渡すか？
 ```
 Cではオーバーロードやデフォルト引数が使用できないので、MPI_COMM_WORLDを渡すことにする。
 
+コミュニケータは、vars->commが渡される。
+
 引数として、dimとcommを含むmapping_1dを渡すことにするか？
 * CやFortranでは、mapping_1dの継承ができない。
 * mapping_1dをユーザプログラムの中でも使う。
