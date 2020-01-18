@@ -33,3 +33,12 @@ mat = distributed_mfree(op.multiply, op.dim, op.num_local_rows)
 PythonでC++で書いたクラスを継承する。
 dimやnum_local_rowsを親クラスのプロパティとして読み出せるようにできるか？
 
+C/Fortranバインディングにおいて、commを渡すか？
+```c
+    call rokko_distributed_mfree_construct(mat, multiply, dim)
+```
+Cではオーバーロードやデフォルト引数が使用できないので、MPI_COMM_WORLDを渡すことにする。
+
+引数として、dimとcommを含むmapping_1dを渡すことにするか？
+* CやFortranでは、mapping_1dの継承ができない。
+* mapping_1dをユーザプログラムの中でも使う。
