@@ -40,7 +40,7 @@ C/Fortranバインディングにおいて、commを渡すか？
 Cではオーバーロードやデフォルト引数が使用できないので、MPI_COMM_WORLDを渡すことにする。
 
 コミュニケータは、vars->commにより渡される。
-だが、varsはvoid*であり、distributed_mfree_cの初期化関数では型がわかないためキャストできないため、commを取り出せない。
+だが、varsはvoid*であり、distributed_mfree_cの初期化関数では型がわかないためキャストできないので、commを取り出せない。
 
 引数として、dimとcommを含むmapping_1dを渡すことにするか？
 * CやFortranでは、mapping_1dの継承ができない。
