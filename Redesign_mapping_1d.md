@@ -25,13 +25,13 @@ rokko::distributed_vectorでは、rokko::skel::mapping_1dを継承するか、�
 * rokko/distributed_mfree_c.cpp
 * rokko/distributed_mfree_f.cpp
 
-Pythonバインディングにおいても、`op.dim, op.num_local_rows`を渡さなくて良いようにする。
+Pythonバインディングにおいても、`op.dim, op.num_local_rows`を渡さなくて良いようにした。
 ```python
 mat = distributed_mfree(op.multiply, op.dim, op.num_local_rows)
 ```
 
-PythonでC++で書いたクラスを継承する。
-dimやnum_local_rowsを親クラスのプロパティとして読み出せるようにできるか？
+PythonでC++で書いたクラスを継承した。
+dimやnum_local_rowsを親クラスのプロパティとして読み出せるようにできた。
 
 C/Fortranバインディングにおいて、commを渡すか？
 ```c
