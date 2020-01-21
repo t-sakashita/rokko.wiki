@@ -510,6 +510,7 @@ rokko::mpi_commの方が良いか？
 他のコミュニケータを使いたい場合は、overrideする。
 overrideを付けると、pure virtualも含めて）オーバーライドする全てのメンバ関数に、overrideをつけないと警告が出る。
 
+Fortran用の1始まりのstart_row、end_rowのgeneric_nameを作る。
 
 ## 検討
 
