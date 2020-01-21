@@ -45,3 +45,17 @@ Cではオーバーロードやデフォルト引数が使用できないので�
 引数として、dimとcommを含むmapping_1dを渡すことにするか？
 * CやFortranでは、mapping_1dの継承ができない。
 * mapping_1dをユーザプログラムの中でも使う。
+
+Fortran/Cラッパーは、共通化しない方が良い。
+以下のように、引数の型が異なるため。
+
+Cラッパーでは、値渡し
+```c
+int rokko_distributed_mfree_num_local_rows(struct rokko_distributed_mfree matrix) {
+```
+
+Fortranラッパーでは、ポインタ渡し
+```c
+int rokko_distributed_mfree_f_num_local_rows(struct rokko_distributed_mfree* matrix) {
+```
+
