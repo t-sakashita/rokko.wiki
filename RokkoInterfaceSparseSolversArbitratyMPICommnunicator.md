@@ -514,6 +514,8 @@ overrideを付けると、pure virtualも含めて）オーバーライドする
 
 mapping_1dのC/Fortranバインディングを作成する。
 
+任意のMPIコミュニケータでのテスト
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
