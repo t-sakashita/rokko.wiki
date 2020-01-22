@@ -26,22 +26,22 @@ CRSの場合は、Rokkoインターフェースを用いてCRSにアクセスす
 
 Fortran用バインディングでは、２種類用意する。
 * C++/C方式に準拠
- * 0〜99
- * start_row=0, end_row = 100
- * Heisenberg模型のように、C言語向け添字が便利な場合もある。）
- * `_c`を末尾につけた関数名。
-   * `rokko_distributed_crs_matrix_start_row_c`
-   * `rokko_distributed_crs_matrix_end_row_c`
-   * `rokko_distributed_crs_matrix_insert_c`
+  * 0〜99
+  * start_row=0, end_row = 100
+  * Heisenberg模型のように、C言語向け添字が便利な場合もある。）
+  * `_c`を末尾につけた関数名。
+    * `rokko_distributed_crs_matrix_start_row_c`
+    * `rokko_distributed_crs_matrix_end_row_c`
+    * `rokko_distributed_crs_matrix_insert_c`
 
 * Fortran方式
- * 1〜100
- * start_row=1, end_row = 100
- * `_c`なしの関数名。Fortran版のデフォルト版の意味。
-   * `rokko_distributed_crs_matrix_start_row`
-   * `rokko_distributed_crs_matrix_end_row`
-   * `rokko_distributed_crs_matrix_insert`
- * `rokko_distributed_crs_matrix_insert`の中では、配列colsの全成分について、0スタートの添字となるように1を引いている。このオーバーヘッドがある。
+  * 1〜100
+  * start_row=1, end_row = 100
+  * `_c`なしの関数名。Fortran版のデフォルト版の意味。
+    * `rokko_distributed_crs_matrix_start_row`
+    * `rokko_distributed_crs_matrix_end_row`
+    * `rokko_distributed_crs_matrix_insert`
+  * `rokko_distributed_crs_matrix_insert`の中では、配列colsの全成分について、0スタートの添字となるように1を引いている。このオーバーヘッドがある。
 
 ### matrix-freeの場合
 * Fortranバインディングにおいて、`start_row`, `end_row`に1を足せばよいだけ。これも、C風とFortran風を用意する。
