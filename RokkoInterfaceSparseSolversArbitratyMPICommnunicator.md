@@ -514,6 +514,9 @@ overrideを付けると、pure virtualも含めて）オーバーライドする
 
 mapping_1dのC/Fortranバインディングを作成する。
 
+Pythonバインディングにおいて、mat.start_rowを、map.start_rowに書き換える。
+他の言語でも同様。
+
 任意のMPIコミュニケータでのテスト
 
 ## 検討
