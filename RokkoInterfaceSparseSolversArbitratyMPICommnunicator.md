@@ -457,6 +457,8 @@ Pythonのwrap_communicatorを、rokko::mpi_commの継承で書き直した。
 
 関数create_distributed_crs_matrixはconstとした。staticにはできない。
 
+mfreeに対して、Fortran用の1始まりのstart_row、end_rowのgeneric nameを定義した。
+
 
 ## やるべきこと
 
@@ -510,7 +512,6 @@ rokko::mpi_commの方が良いか？
 他のコミュニケータを使いたい場合は、overrideする。
 overrideを付けると、pure virtualも含めて）オーバーライドする全てのメンバ関数に、overrideをつけないと警告が出る。
 
-Fortran用の1始まりのstart_row、end_rowのgeneric nameを定義する。
 
 ## 検討
 
