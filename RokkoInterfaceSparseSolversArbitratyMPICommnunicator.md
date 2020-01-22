@@ -517,6 +517,13 @@ mapping_1dのC/Fortranバインディングを作成する。
 Pythonバインディングにおいて、mat.start_rowを、map.start_rowに書き換える。
 他の言語でも同様。
 
+* 出力のmapが最後の引数となる。
+* コンストラクタでは、出力であるmatを先頭に書く。
+```fortran
+  call rokko_default_mapping(solver, dim, mpi_comm_world, map)
+  call rokko_construct(mat, map, L+1)
+```
+
 任意のMPIコミュニケータでのテスト
 
 ## 検討
