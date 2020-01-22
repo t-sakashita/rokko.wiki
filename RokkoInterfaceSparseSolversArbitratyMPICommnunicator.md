@@ -481,7 +481,7 @@ Epetra_CrsMatrixは長方行列に対応している。
 
 mapping_1dは１次元なので、col_dimは扱えない。
 
-* insert関数は、INSERT_VALUESに対応。
+* insert関数は、INSERT_VALUESに対応させる。
 * ADD_VALUESに対応する関数を作成する。
 
 出力
@@ -512,6 +512,7 @@ rokko::mpi_commの方が良いか？
 他のコミュニケータを使いたい場合は、overrideする。
 overrideを付けると、pure virtualも含めて）オーバーライドする全てのメンバ関数に、overrideをつけないと警告が出る。
 
+mapping_1dのC/Fortranバインディングを作成する。
 
 ## 検討
 
