@@ -526,6 +526,13 @@ Pythonバインディングにおいて、mat.start_rowを、map.start_rowに書
 
 任意のMPIコミュニケータでのテスト
 
+Pythonインターフェースでは、std::functionからmfreeを作成する。
+C++インターフェースにおいても、std::fucntionからmfreeを作成できるようにするか？
+```c++
+  distributed_mfree(std::function<const double*, double*> const& multiply, int dim, MPI_Comm comm)
+```
+引数として渡すと、継承することができない。
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
