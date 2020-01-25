@@ -531,6 +531,7 @@ C++インターフェースにおいても、std::fucntionからmfreeを作成�
 ```c++
   distributed_mfree(std::function<const double*, double*> const& multiply, int dim, MPI_Comm comm)
 ```
+std::vectorやEigen::Vector版も作成するか？
 引数として渡すと、メンバとして保持し、呼び出すことになる。
 クラスとして継承することができない。
 ユーザがmfreeを定義した方が実行効率が良い。
