@@ -546,7 +546,7 @@ dim, commはmapping_1dを作成するようにするか？
     rokko::heisenberg_hamiltonian::multiply(MPI_COMM_WORLD, L, lattice, x, y, const_cast<double*>(buffer.data()));
   };
 ```
-
+キャプチャしたbufferのポインタには、const_castが必要だった。
 
 ## 検討
 
