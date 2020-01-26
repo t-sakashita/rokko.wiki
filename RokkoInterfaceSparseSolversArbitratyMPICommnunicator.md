@@ -538,6 +538,16 @@ std::vectorやEigen::Vector版も作成するか？
 dim, commはmapping_1dを作成するようにするか？
 ただし、そのように作成したmapping_1dは、multiplyから参照できないから、勿体無い。
 
+```c++
+  const int dim = 1 << L;
+  rokko::skel::mapping_1d map{dim, rokko::mpi_comm{MPI_COMM_WORLD}};
+  std::vector<double> buffer(map.get_num_local_rows());
+  std::function<void(const double *const x, double *const)> multiply = [&, L, lattice, buffer](const double *const x, double *const y) {
+    rokko::heisenberg_hamiltonian::multiply(MPI_COMM_WORLD, L, lattice, x, y, const_cast<double*>(buffer.data()));
+  };
+```
+
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
