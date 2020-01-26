@@ -548,6 +548,10 @@ dim, commはmapping_1dを作成するようにするか？
 ```
 キャプチャしたbufferのポインタには、const_castが必要だった。
 
+```c++
+  rokko::distributed_mfree_adaptor mat(multiply, rokko::mapping_1d(dim, rokko::mpi_comm{MPI_COMM_WORLD}));
+```
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
