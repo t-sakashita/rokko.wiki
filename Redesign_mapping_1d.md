@@ -48,10 +48,6 @@ class wrap_distributed_mfree_default : public distributed_mfree_default {
 };
 ```
 
-なぜ、参照ではなく、ポインタで渡すのか？
-```c++
-  wrap_parameters diagonalize(distributed_mfree* mat, wrap_parameters const& params) {
-```
 
 ## CRSとmfreeとで共通化することの是非
 
