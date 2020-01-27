@@ -16,13 +16,31 @@ rokko::distributed_vectorでは、rokko::skel::mapping_1dを継承するか、�
   virtual void multiply(const double *const x, double *const y) const = 0;
 ```
 
-純粋仮想関数が呼び出されてしまう？
+純粋仮想関数の`multiply`が呼び出されてしまう？
 ```c++
   py::class_<rokko::heisenberg_mfree, rokko::distributed_mfree>(m, "mfree")
     .def(py::init<int, const std::vector<std::pair<int, int>>&>())
     .def_property_readonly("dim", &rokko::distributed_mfree_default::get_dim)
     .def_property_readonly("num_local_rows", &rokko::distributed_mfree_default::get_num_local_rows)
 ```
+
+heisenberg_mfreeクラスのmultiply関数は、Python側に晒されてはいない。
+よって、C++内部の問題である。
+
+以下は不要
+pyrokko_distributed_mfree.cpp
+```c++
+  /*wrap_parameters diagonalize(distributed_mfree_default& mat, wrap_parameters const& params) {
+    return parallel_sparse_ev::diagonalize(mat, parameters(params));
+    }*/
+```
+
+pyrokko.cpp
+```c++
+    //.def("diagonalize", py::overload_cast<distributed_mfree_default&, wrap_parameters const&>(&wrap_parallel_sparse_ev::diagonalize),
+    //     py::arg("mat"), py::arg("params") = wrap_parameters())
+```
+
 
 ## CRSとmfreeとで共通化することの是非
 
