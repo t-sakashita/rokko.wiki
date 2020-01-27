@@ -558,6 +558,8 @@ C++インターフェースにおいても、std::fucntionからmfreeを作成�
   rokko::distributed_mfree_adaptor mat(multiply, rokko::mapping_1d(dim, rokko::mpi_comm{MPI_COMM_WORLD}));
 ```
 
+https://stackoverflow.com/questions/4665117/c-virtual-function-return-type
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
