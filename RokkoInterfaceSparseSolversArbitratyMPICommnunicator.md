@@ -531,13 +531,13 @@ C++インターフェースにおいても、std::fucntionからmfreeを作成�
 ```c++
   distributed_mfree(std::function<const double*, double*> const& multiply, int dim, MPI_Comm comm)
 ```
-Eigen::Vector版も作成した。
-std::vector版は作成できない。（std::vectorにポインタを割りつけることができないため。）
-引数として渡すと、std::fucntion型のメンバとして保持し、呼び出すことになる。（この呼び出しの実行効率は良いか？　インライン化はされるか？）
-クラスとして継承することができない。
-ユーザがmfreeを定義した方が実行効率は良いだろう。
-dim, commはskel::mapping_1dで束ねて作成するようにするか？
-ただし、そのように作成したmapping_1dは、multiplyから参照できないから、勿体無い。
+* Eigen::Vector版も作成した。
+* std::vector版は作成できない。（std::vectorにポインタを割りつけることができないため。）
+* 引数として渡すと、std::fucntion型のメンバとして保持し、継承したmultiply関数の中で呼び出すことにした。（この呼び出しの実行効率は良いか？　インライン化はされるか？）
+* クラスとして継承することができない。
+* ユーザがmfreeを定義した方が実行効率は良いだろう。
+* dim, commはskel::mapping_1dで束ねて作成するようにした。
+ただし、そのように作成したmapping_1dは、multiplyから参照できないため、勿体無い。
 
 ```c++
   const int dim = 1 << L;
