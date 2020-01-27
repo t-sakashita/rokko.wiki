@@ -41,6 +41,13 @@ pyrokko.cpp
     //     py::arg("mat"), py::arg("params") = wrap_parameters())
 ```
 
+以下のtrampoline classも不要
+```
+class wrap_distributed_mfree_default : public distributed_mfree_default {
+  using distributed_mfree_default::distributed_mfree_default;
+};
+```
+
 なぜ、参照ではなく、ポインタで渡すのか？
 ```c++
   wrap_parameters diagonalize(distributed_mfree* mat, wrap_parameters const& params) {
