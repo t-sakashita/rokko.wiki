@@ -16,6 +16,13 @@ rokko::distributed_vectorでは、rokko::skel::mapping_1dを継承するか、�
   virtual void multiply(const double *const x, double *const y) const = 0;
 ```
 
+```c++
+  py::class_<rokko::heisenberg_mfree, rokko::distributed_mfree>(m, "mfree")
+    .def(py::init<int, const std::vector<std::pair<int, int>>&>())
+    .def_property_readonly("dim", &rokko::distributed_mfree_default::get_dim)
+    .def_property_readonly("num_local_rows", &rokko::distributed_mfree_default::get_num_local_rows)
+```
+
 ## CRSとmfreeとで共通化することの是非
 
 同じ基底クラスを継承することで共通化する。
