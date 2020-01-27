@@ -538,6 +538,11 @@ C++インターフェースにおいても、std::fucntionからmfreeを作成�
 * ユーザがmfreeを定義した方が実行効率は良いだろう。
 * dim, commはskel::mapping_1dで束ねて作成するようにした。
 ただし、そのように作成したmapping_1dは、multiplyから参照できないため、勿体無い。
+そのようなmapping_1dはskel::mapping_1dに限らなくても良い。
+利点はなく、その必要もないが、以下も使えるようにできる：
+* rokko::anasazi::mapping_1d
+* rokko::slepc::mapping_1d
+* rokko::mapping_1d（パラメータにより選べる。）
 
 ```c++
   const int dim = 1 << L;
