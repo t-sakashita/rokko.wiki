@@ -16,6 +16,7 @@ rokko::distributed_vectorでは、rokko::skel::mapping_1dを継承するか、�
   virtual void multiply(const double *const x, double *const y) const = 0;
 ```
 
+純粋仮想関数が呼び出されてしまう？
 ```c++
   py::class_<rokko::heisenberg_mfree, rokko::distributed_mfree>(m, "mfree")
     .def(py::init<int, const std::vector<std::pair<int, int>>&>())
