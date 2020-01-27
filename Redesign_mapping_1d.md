@@ -41,6 +41,10 @@ pyrokko.cpp
     //     py::arg("mat"), py::arg("params") = wrap_parameters())
 ```
 
+なぜ、参照ではなく、ポインタで渡すのか？
+```c++
+  wrap_parameters diagonalize(distributed_mfree* mat, wrap_parameters const& params) {
+```
 
 ## CRSとmfreeとで共通化することの是非
 
