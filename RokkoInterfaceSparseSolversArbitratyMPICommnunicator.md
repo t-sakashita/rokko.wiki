@@ -526,12 +526,13 @@ Pythonバインディングにおいて、mat.start_rowを、map.start_rowに書
 
 任意のMPIコミュニケータでのテスト
 
-Pythonインターフェースでは、std::functionからmfreeを作成する。
-C++インターフェースにおいても、std::fucntionからmfreeを作成できるようにするか？
+Pythonインターフェースでは、std::functionからmfreeを作成した。
+C++インターフェースにおいても、std::fucntionからmfreeを作成できるようにした。
 ```c++
   distributed_mfree(std::function<const double*, double*> const& multiply, int dim, MPI_Comm comm)
 ```
-std::vectorやEigen::Vector版も作成するか？
+Eigen::Vector版も作成した。
+std::vector版は作成できない。（std::vectorにポインタを割りつけることができないため。）
 引数として渡すと、メンバとして保持し、呼び出すことになる。
 クラスとして継承することができない。
 ユーザがmfreeを定義した方が実行効率が良い。
