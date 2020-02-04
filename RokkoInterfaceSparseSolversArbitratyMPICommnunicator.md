@@ -565,6 +565,18 @@ https://stackoverflow.com/questions/4665117/c-virtual-function-return-type
 std::function<void(const double *const x, double *const y)
 ```
 
+キャストすべき型を、distributed_mfreeからdistributed_mfree_cへ変更する。
+```c++
+struct rokko_parameters rokko_parallel_sparse_ev_diagonalize_distributed_mfree(struct rokko_parallel_sparse_ev solver,
+									       struct rokko_distributed_mfree mat,
+									       struct rokko_parameters params) {
+  struct rokko_parameters params_out;
+  rokko_parameters_construct(&params_out);
+  std::cout << "MFFFFREEEE" << std::endl;
+  *static_cast<rokko::parameters*>(params_out.ptr) = static_cast<rokko::parallel_sparse_ev*>(solver.ptr)->diagonalize(*static_cast<distributed_mfree_c*>(mat.ptr),
+```
+distributed_mfree_cやdistributed_mfree_fをヘッダファイルに収める。
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
