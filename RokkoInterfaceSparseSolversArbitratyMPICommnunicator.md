@@ -560,6 +560,11 @@ C++インターフェースにおいても、std::fucntionからmfreeを作成�
 
 https://stackoverflow.com/questions/4665117/c-virtual-function-return-type
 
+不要なxとyを除く：
+```c++
+std::function<void(const double *const x, double *const y)
+```
+
 ## 検討
 
 std::shared_ptrからget()関数で生ポインタを取り出すのは、避けることができた。
