@@ -126,3 +126,8 @@ int rokko_distributed_mfree_f_num_local_rows(struct rokko_distributed_mfree* mat
 -  const rokko::slepc::mapping_1d* get_map() const { return map_; }
 +  const map_type* get_map() const { return map_; }
 ```
+
+上記のように、AnasaziとSLEPcのそれぞれの型をmapping_1dを返すようにしても、rokko::distributed_crs_matrixでのget_mapの戻り値は基底型であるため、AnasaziとSLEPc向けに継承したメンバは失われてしまう。
+```c++
+  const ps_mapping_1d_base* get_map() const { return crs_impl_.get_map(); }
+```
