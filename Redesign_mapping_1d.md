@@ -92,3 +92,24 @@ Fortranラッパーでは、ポインタ渡し
 int rokko_distributed_mfree_f_num_local_rows(struct rokko_distributed_mfree* matrix) {
 ```
 
+## distributed_crs_matrixにおいて、AnasaziとSLEPcとで持つmapping_1d
+
+```diff
+--- a/rokko/slepc/distributed_crs_matrix.hpp
++++ b/rokko/slepc/distributed_crs_matrix.hpp
+@@ -26,6 +26,8 @@ namespace slepc {
+ 
+ class distributed_crs_matrix : public rokko::detail::ps_crs_base {
+ public:
++  using map_type = rokko::slepc::mapping_1d;
++
+   distributed_crs_matrix() = default;
+   ~distributed_crs_matrix() = default;
+ 
+@@ -166,7 +168,7 @@ public:
+     }
+   }
+ 
+-  const rokko::slepc::mapping_1d* get_map() const { return map_; }
++  const map_type* get_map() const { return map_; }
+```
