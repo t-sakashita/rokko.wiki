@@ -95,6 +95,19 @@ int rokko_distributed_mfree_f_num_local_rows(struct rokko_distributed_mfree* mat
 ## distributed_crs_matrixにおいて、AnasaziとSLEPcとで持つmapping_1d
 
 ```diff
+--- a/rokko/distributed_crs_matrix.hpp
++++ b/rokko/distributed_crs_matrix.hpp
+@@ -43,6 +43,7 @@ public:
+ template<typename CRS>
+ class ps_crs_wrapper : public ps_crs_base {
+   using crs_type = CRS;
++  using map_type = typename CRS::map_type;
+ public:
+   ps_crs_wrapper() : crs_impl_() {}
+   virtual ~ps_crs_wrapper() = default;
+```
+
+```diff
 --- a/rokko/slepc/distributed_crs_matrix.hpp
 +++ b/rokko/slepc/distributed_crs_matrix.hpp
 @@ -26,6 +26,8 @@ namespace slepc {
