@@ -1,13 +1,14 @@
 ## Rokko付属の固有値ソルバのインストールスクリプトの使い方
 
 ### 準備：ソルバのインストール先のディレクトリの作成
-```
+
+```sh
 export PREFIX_ROKKO=$HOME/rokko_solvers
 mkdir ${PREFIX_ROKKO}
 ```
 
 $HOME/.rokkoinstallerで、インストール・作業用ディレクトリを定義する。
-```
+```sh
 export PREFIX_ROKKO=$WORK/materiapps-intelmpi
 export SOURCE_DIR=$WORK/source
 export BUILD_DIR=$WORK/build-intelmpi
