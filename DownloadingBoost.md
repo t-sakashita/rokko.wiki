@@ -11,12 +11,12 @@ tar xvf boost_1_72_0.tar.bz2
 
 ## githubでは、だめ
 ```bash
-wget https://github.com/boostorg/boost/archive/boost-1.71.0.zip
+wget https://github.com/boostorg/boost/archive/boost-1.72.0.zip
 ```
 
 解凍：
 ```bash
-unzip boost-1.71.0.zip
+unzip boost-1.72.0.zip
 ```
 
 ## 不要となった情報
