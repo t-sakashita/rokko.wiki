@@ -19,6 +19,11 @@ export BUILD_DIR=$WORK/build-intelmpi
 ```
 上記は環境変数でも設定できる。（同名であれば環境設定の方が優先順位が高い。）
 
+```bash
+cd development/rokko/3rd-party/install/00_env
+bash default.sh
+```
+
 ### スクリプトの仕様
 [3rd-party/install](https://github.com/t-sakashita/rokko/tree/develop/3rd-party/install)に、ソルバごとに以下のように同じ名前のスクリプトがある。
 
