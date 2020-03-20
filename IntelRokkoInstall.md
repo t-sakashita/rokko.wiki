@@ -102,7 +102,7 @@ CMAKE_Fortran_COMPILER: mpif90
 CMAKE_BUILD_TYPE: Debug
 CMAKE_INSTALL_PREFIX: $PREFIX_ROKKO/rokko_install
 SCALAPACK_LIB: "-lmkl_scalapack_lp64 -lmkl_blacs_sgimpt_lp64 -mkl=parallel"
-BOOST_ROOT: $WORK/build/boost_1_71_0
+BOOST_ROOT: $WORK/build/boost_1_72_0
 BUILD_Fortran_BINDING: ON
 BUILD_Python_BINDING: OFF
 BUILD_BENCHMARKS: ON
@@ -120,6 +120,6 @@ cmake-config rokko ~/development/rokko
 
 生成されたコマンド：
 ```bash
-cmake /home/k0010/k001007/development/rokko -DBOOST_ROOT=$WORK/build/boost_1_71_0 -DBUILD_BENCHMARKS=ON -DBUILD_Fortran_BINDING=ON -DBUILD_Python_BINDING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_C_COMPILER=mpicc -DCMAKE_Fortran_COMPILER=mpif90 -DCMAKE_INSTALL_PREFIX=$PREFIX_ROKKO/rokko_install -DSCALAPACK_LIB="-lmkl_scalapack_lp64 -lmkl_blacs_sgimpt_lp64 -mkl=parallel"
+cmake /home/k0010/k001007/development/rokko -DBOOST_ROOT=$WORK/build/boost_1_72_0 -DBUILD_BENCHMARKS=ON -DBUILD_Fortran_BINDING=ON -DBUILD_Python_BINDING=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_C_COMPILER=mpicc -DCMAKE_Fortran_COMPILER=mpif90 -DCMAKE_INSTALL_PREFIX=$PREFIX_ROKKO/rokko_install -DSCALAPACK_LIB="-lmkl_scalapack_lp64 -lmkl_blacs_sgimpt_lp64 -mkl=parallel"
 ```
 
