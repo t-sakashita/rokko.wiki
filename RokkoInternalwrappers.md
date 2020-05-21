@@ -6,3 +6,7 @@
 * C
   * subroutineのinfoを戻り値とする。
 * Fortran77
+
+## 検討事項
+
+Fortran77のFortran95/2003化は必要か？
