@@ -17,6 +17,8 @@
 * [密行列（MPI並列版）](RokkoWrapperParallelDenseSolvers)
 * [疎行列](RokkoWrapperSparseSolvers)
 
+* [internal wrappersの階層](RokkoInternalwrappers)
+
 * [添字の食い違いの問題](IndicesProblems)
 
 ## 分散行列のリファクタリング
