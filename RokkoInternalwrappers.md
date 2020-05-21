@@ -1,2 +1,7 @@
 # internal wrappersの階層
 
+* C++
+ * 第１段階：ポインタ*から参照&にラップする。オーバーロードによる名前の統一。
+* C
+ * subroutineのinfoを戻り値とする。
+* Fortran
