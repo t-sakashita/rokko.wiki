@@ -11,10 +11,12 @@ LAPACKはFortan77で書かれているため、all possible argumentsを含む�
     * 引数をテンプレート化。ベクトルはVEC
     * static_assert。
     * オーバーロード。不要なパラメータの省略。
-    　　* 固有値のみの場合。
+      * 固有値のみの場合。
+      * work spaceを自動確保する場合の省略
   
 * C
   * subroutineのinfoを戻り値とする。
+  * work spaceの自動確保を行う関数を準備する。
 * Fortran77
 
 ## 検討事項
