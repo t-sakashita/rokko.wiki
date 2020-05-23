@@ -2,10 +2,10 @@
 
 LAPACKはFortran77で書かれているため、all possible argumentsを含む必要があった。
 
-* Fortran77とCの間
+* Fortran77とCの間(LAPACKEと同様)
   * Fortranの外部関数宣言。underscoreのmangling
 
-* C(LAPACKEと同様)
+* C向けの簡単化(LAPACKEと同様)
   * subroutineのinfoを戻り値とする。
   * work spaceの自動確保を行う関数を準備する。
   * 読み込み専用のスカラー変数（int, double, float型）は、値渡し。
@@ -13,7 +13,7 @@ LAPACKはFortran77で書かれているため、all possible argumentsを含む�
   * 読み込み専用のポインタ宣言には、constを付ける。
   * 複素数型の変換
 
-* C++
+* Cラッパーに被せるC++ラッパー
   * 第１段階：ポインタ*から参照&にラップする。float / double、complexの有無のオーバーロードによる名前の統一。
   * 第２段階
     * 引数をテンプレート化。ベクトルはVEC
