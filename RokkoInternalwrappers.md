@@ -15,7 +15,7 @@ LAPACKはFortan77で書かれているため、all possible argumentsを含む�
   * 第１段階：ポインタ*から参照&にラップする。float / double、complexの有無のオーバーロードによる名前の統一。
   * 第２段階
     * 引数をテンプレート化。ベクトルはVEC
-    * static_assert。
+    * static_assertによる、コンパイル時の型チェック。
     * オーバーロード。不要なパラメータの省略。
       * 固有値のみの場合。
       * work spaceを自動確保する場合の省略
