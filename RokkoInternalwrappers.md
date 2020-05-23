@@ -2,6 +2,9 @@
 
 LAPACKはFortran77で書かれているため、all possible argumentsを含む必要があった。
 
+* Fortran77(ソルバそのもの)
+  * characterによる動作指定
+
 * Fortran77とCの間(LAPACKEと同様)
   * Fortranの外部関数宣言。underscoreのmangling
 
