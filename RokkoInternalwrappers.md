@@ -10,6 +10,9 @@ LAPACKはFortan77で書かれているため、all possible argumentsを含む�
 * C
   * subroutineのinfoを戻り値とする。
   * work spaceの自動確保を行う関数を準備する。
+  * Fortranの外部関数宣言。underscoreのmangling
+  * ポインタの受け渡し。読み込み専用には、constを付ける。
+  * 複素数型の変換
 
 * C++
   * 第１段階：ポインタ*から参照&にラップする。float / double、complexの有無のオーバーロードによる名前の統一。
