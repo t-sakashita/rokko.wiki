@@ -8,7 +8,9 @@ LAPACKはFortran77で書かれているため、all possible argumentsを含む�
   * subroutineのinfoを戻り値とする。
   * work spaceの自動確保を行う関数を準備する。
   * Fortranの外部関数宣言。underscoreのmangling
-  * ポインタの受け渡し。読み込み専用には、constを付ける。
+  * 読み込み専用のスカラー変数（int, double, float型）は、値渡し。
+  * 書き込み変数は、ポインタの受け渡し。
+  * 読み込み専用のポインタ宣言には、constを付ける。
   * 複素数型の変換
 
 * C++
