@@ -4,7 +4,7 @@ LAPACKはFortran77で書かれているため、all possible argumentsを含む�
 
 * Fortran77
 
-* C
+* C(LAPACKEと同様)
   * subroutineのinfoを戻り値とする。
   * work spaceの自動確保を行う関数を準備する。
   * Fortranの外部関数宣言。underscoreのmangling
