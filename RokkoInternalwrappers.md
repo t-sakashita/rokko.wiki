@@ -6,7 +6,10 @@ LAPACKはFortan77で書かれているため、all possible argumentsを含む�
 * メンバ関数data()があるクラスは、何でも受け入れられる。
 
 * Fortran77
-  * 上記の全てのオーバーロードをユーザが使用できるようにした。
+
+* C
+  * subroutineのinfoを戻り値とする。
+  * work spaceの自動確保を行う関数を準備する。
 
 * C++
   * 第１段階：ポインタ*から参照&にラップする。float / double、complexの有無のオーバーロードによる名前の統一。
@@ -16,10 +19,7 @@ LAPACKはFortan77で書かれているため、all possible argumentsを含む�
     * オーバーロード。不要なパラメータの省略。
       * 固有値のみの場合。
       * work spaceを自動確保する場合の省略
-
-* C
-  * subroutineのinfoを戻り値とする。
-  * work spaceの自動確保を行う関数を準備する。
+  * 上記の全てのオーバーロードをユーザが使用できるようにした。
 
 
 ## 検討事項
