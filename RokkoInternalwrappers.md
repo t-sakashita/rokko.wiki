@@ -1,6 +1,6 @@
 # internal wrappersの階層
 
-LAPACKはFortan77で書かれているため、all possible argumentsを含む必要があった。
+LAPACKはFortran77で書かれているため、all possible argumentsを含む必要があった。
 
 ベクトル型
 * メンバ関数data()があるクラスは、何でも受け入れられる。
