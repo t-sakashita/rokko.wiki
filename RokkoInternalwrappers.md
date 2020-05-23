@@ -2,9 +2,6 @@
 
 LAPACKはFortran77で書かれているため、all possible argumentsを含む必要があった。
 
-ベクトル型
-* メンバ関数data()があるクラスは、何でも受け入れられる。
-
 * Fortran77
 
 * C
@@ -28,3 +25,6 @@ LAPACKはFortran77で書かれているため、all possible argumentsを含む�
 ## 検討事項
 
 Fortran77のFortran95/2003化は必要か？
+
+ベクトル型
+* メンバ関数data()があるクラスは、何でも受け入れられる。
