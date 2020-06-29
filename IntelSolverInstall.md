@@ -1,7 +1,7 @@
 ## Sekirei（物性研システムB）
 
 .rokkoinstaller
-```
+```bash
 #export PREFIX_ROKKO=$WORK/materiapps-intelmpi
 #export SOURCE_DIR=$WORK/source
 #export BUILD_DIR=$WORK/build-intelmpi
