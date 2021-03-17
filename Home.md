@@ -11,7 +11,7 @@ Welcome to the Rokko wiki!
 * [Rokko付属の固有値ソルバのインストールスクリプトの使い方](wiki/RokkoEigensolverInstallScripts)
 
 ## 必須ライブラリのインストール
-* [Boostのダウンロード](wiki/DownloadingBoost)（インストールは不要）
+* [（不要）Boostのダウンロード](wiki/DownloadingBoost)（ヘッダファイルもインストールも不要）
 * [Python関連のインストール](wiki/InstallingPython)
 
 ## Rokkoのビルド
