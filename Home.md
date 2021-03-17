@@ -16,6 +16,7 @@ Welcome to the Rokko wiki!
 
 ## Rokkoのビルド
 * [動作確認をしたアーキテクチャ](wiki/AvailableArchitectures)
+* [Rokkoをcloneする（ダウンロード）](wiki/DownloadRokko)
 * [Rokkoのコンパイル方法](wiki/RokkoCompile)
 * Rokko付属のCMake生成スクリプトを用いたコンパイル
   * [手順](wiki/RokkoCMakeGeneratorUsage)
