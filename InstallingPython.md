@@ -4,13 +4,13 @@
 Rokko本体とmpi4pyのインストールで使用するMPIは同じでなければならない。
 
 OpenMPIを使ったインストール方法
-```
+```bash
 sudo port install py27-mpi4py +openmpi
 ```
 
 Ubuntuの場合
 
-```
+```bash
 sudo pip numpy
 ```
 
