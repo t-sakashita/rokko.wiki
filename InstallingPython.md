@@ -3,9 +3,14 @@
 ### Macの場合
 Rokko本体とmpi4pyのインストールで使用するMPIは同じでなければならない。
 
-OpenMPIを使ったインストール方法
+Macにおいて、OpenMPIを使ったインストール方法
 ```bash
 sudo port install py27-mpi4py +openmpi
+```
+
+Macにおいて、pipを用いたインストール方法
+```bash
+sudo pip-3.9 install mpi4py
 ```
 
 Ubuntuの場合
