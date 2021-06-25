@@ -27,6 +27,13 @@ end
 sudo apt-get update && sudo apt-get -y install build-essential cmake gfortran mpi-default-dev libboost-all-dev libopenblas-dev liblapack-dev liblapacke-dev libscalapack-mpi-dev trilinos-all-dev
 ```
 
+### PETScのインストール
+
+```bash
+cd repo/rokko/3rd-party/install/PETSc
+bash default.sh
+```
+
 
 ## Rokkoのビルド
 
