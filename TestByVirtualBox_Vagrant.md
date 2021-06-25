@@ -42,3 +42,8 @@ mkdir -p build && cd build && source rokko/rokkoenv.sh && cmake -DCMAKE_CXX_COMP
 make
 ctest
 ```
+
+デバッグモードでビルド
+```bash
+cmake -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_C_COMPILER=mpicc -DCMAKE_Fortran_COMPILER=mpif90 -DCMAKE_BUILD_TYPE=Debug -DMPIEXEC_PREFLAGS="--oversubscribe" ~/repo/rokko
+```
