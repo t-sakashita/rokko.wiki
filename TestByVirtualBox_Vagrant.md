@@ -1,6 +1,7 @@
 # 仮想環境(VirtualBoxとVagrant)によるテスト
 
-Macでの再現環境の作り方
+## Macでの再現環境の作り方
+
 1. VirtualBox と Vagrant のインストール: https://github.com/cmsi/MateriAppsLive/wiki/DebianLiveSetup#virtualbox-vagrant-packerのインストール-macos
 2. 適当なディレクトリに移動し、以下の内容の Vagrantfile を作成
 ```
