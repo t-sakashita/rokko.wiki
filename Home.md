@@ -53,6 +53,7 @@ Welcome to the Rokko wiki!
 * [Rokkoリリース前チェックリスト](wiki/CheckListForRelease)
 * [ソルバの使い方メモ](wiki/MemoUsageSolver)
  * [Anasazi](wiki/MemoUsageAnasazi)
+* [仮想環境(VirtualBoxとVagrant)によるテスト](TestByVirtualBox_Vagrant)
 * [雑多な思いつき](wiki/UnsortedIdeas)
 
 ## プログラミング全般のTips
