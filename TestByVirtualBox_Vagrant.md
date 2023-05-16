@@ -6,8 +6,8 @@
 2. 適当なディレクトリに移動し、以下の内容の Vagrantfile を作成
 ```
 Vagrant.configure("2") do |config|
-  config.vm.box = "ubuntu/bionic64"
-  config.vm.hostname = "bionic18"
+  config.vm.box = "ubuntu/focal64"
+  config.vm.hostname = "focal22"
   config.vm.synced_folder ENV["HOME"], "/home/vagrant/host"
   config.vm.provider "virtualbox" do |vb|
     vb.memory = "4096"
