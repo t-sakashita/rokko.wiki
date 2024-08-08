@@ -77,3 +77,16 @@ export LD_LIBRARY_PATH=/opt/local/lib:$LD_LIBRARY_PATH
 
 Accelerate.frameworkのありか：
 /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Accelerate.framework/
+
+
+```
+Processing enabled external package/TPL: BLAS (enabled by Xpetra, disable with -DTPL_ENABLE_BLAS=OFF)
+-- BLAS_LIBRARY_NAMES='blas blas_win32'
+-- TPL_BLAS_LIBRARIES='-framework Accelerate'
+-- NOTE: Moving the general link argument '-framework Accelerate' in TPL_BLAS_LIBRARIES forward on the link line which may change the link and break the link!
+Processing enabled external package/TPL: LAPACK (enabled by Xpetra, disable with -DTPL_ENABLE_LAPACK=OFF)
+-- LAPACK_LIBRARY_NAMES='lapack lapack_win32'
+-- TPL_LAPACK_LIBRARIES='-framework Accelerate'
+-- NOTE: Moving the general link argument '-framework Accelerate' in TPL_LAPACK_LIBRARIES forward on the link line which may change the link and break the link!
+Processing enabled external package/TPL: DLlib (enabled explicitly, disable with -DTPL_ENABLE_DLlib=OFF
+```
