@@ -74,3 +74,6 @@ export LD_LIBRARY_PATH=/opt/local/lib:$LD_LIBRARY_PATH
 ```bash
     -DCMAKE_C_FLAGS="-Wl,-ld_classic" -DCMAKE_CXX_FLAGS="-Wl,-ld_classic" \                                                      
 ```
+
+Accelerate.frameworkのありか：
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Accelerate.framework/
