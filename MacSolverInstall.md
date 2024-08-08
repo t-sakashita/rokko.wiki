@@ -90,3 +90,9 @@ Processing enabled external package/TPL: LAPACK (enabled by Xpetra, disable with
 -- NOTE: Moving the general link argument '-framework Accelerate' in TPL_LAPACK_LIBRARIES forward on the link line which may change the link and break the link!
 Processing enabled external package/TPL: DLlib (enabled explicitly, disable with -DTPL_ENABLE_DLlib=OFF
 ```
+
+```bash
+    -DTrilinos_EXTRA_LINK_FLAGS="-Wl,-ld_classic" \
+    -DTPL_BLAS_LIBRARIES:STRING="-framework Accelerate" -DTPL_LAPACK_LIBRARIES:STRING="-framework Accelerate" \
+    -DCMAKE_EXE_LINKER_FLAGS="-Wl,-ld_classic"  -DCMAKE_MODULE_LINKER_FLAGS="-Wl,-ld_classic" \
+```
