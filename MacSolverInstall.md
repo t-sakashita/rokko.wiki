@@ -66,3 +66,11 @@ dyld: Library not loaded: @rpath/libscalapack.dylib
 ```bash
 export LD_LIBRARY_PATH=/opt/local/lib:$LD_LIBRARY_PATH 
 ```
+
+
+## Apple M3でのTrilinosのビルド
+
+以下は不要？
+```bash
+    -DCMAKE_C_FLAGS="-Wl,-ld_classic" -DCMAKE_CXX_FLAGS="-Wl,-ld_classic" \                                                      
+```
